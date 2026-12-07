@@ -1,0 +1,8 @@
+# Local test database: holds students' names and emails, never commit it
+server/data/
+
+# Server settings and secrets (copy server/.env.example)
+server/.env
+
+# Local Claude/editor helpers
+.claude/

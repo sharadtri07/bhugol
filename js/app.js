@@ -1,0 +1,384 @@
+/*!
+ * भूगोल अध्ययन | Geography Study
+ * Created by Dr. Sharad Tripathi, Assistant Professor, Department of Geography,
+ * SDM PG College, Doiwala, Dehradun
+ *
+ * Fully static single-page app: hash routing (#home, #paper-<id>, #quiz),
+ * no backend, no localStorage/cookies. All state lives in memory for the visit.
+ * Data comes from js/data/*.js, which set window.BHUGOL.*
+ */
+(function(){
+'use strict';
+var D = window.BHUGOL || {};
+if (!D.DATA || !D.T || !D.SYL || !D.TOPICS || !D.EXTRA){
+  document.getElementById('app').textContent = 'Data files failed to load. / डेटा फ़ाइलें लोड नहीं हो सकीं।';
+  return;
+}
+var DATA = D.DATA, T = D.T, SYL = D.SYL, TOPICS = D.TOPICS, EXTRA = D.EXTRA;
+var SEEN = new Set(); // question ids shown this visit (memory only)
+
+var B = DATA, byId = {}, total = 0;
+var PLACE = {};
+SYL.levels.forEach(function(L){ L.sems.forEach(function(sm){ sm.p.forEach(function(x){ (PLACE[x[0]] = PLACE[x[0]] || []).push({lv:L, sem:sm.n, sm:sm, type:x[1]}); }); }); });
+B.forEach(function(b){ if (EXTRA[b.id]) b.q = b.q.concat(EXTRA[b.id]); });
+Object.keys(EXTRA).forEach(function(k){ if (!B.some(function(b){ return b.id === k; })) B.push({id:k, hi:'', en:'', notes:{hi:[], en:[]}, q:EXTRA[k]}); });
+B.forEach(function(b){ byId[b.id] = b; total += b.q.length; });
+var CONTENT = {pg:'physical', geo:'geomorph', cli:'climate', oce:'ocean', hum:'human', pop:'population', set:'settlement', tho:'thought', ind:'india', urbm:'urb'};
+Object.keys(SYL.papers).forEach(function(p){ if (!CONTENT[p] && byId[p]) CONTENT[p] = p; });
+var PAPER_OF = {}; Object.keys(CONTENT).forEach(function(p){ PAPER_OF[CONTENT[p]] = p; var b = byId[CONTENT[p]]; if (b){ b.hi = SYL.papers[p].hi; b.en = SYL.papers[p].en; } });
+function semName(sm){ return sm.name ? sm.name[lang] : t().sem + ' ' + sm.n; }
+function contentOf(pid){ return CONTENT[pid] ? byId[CONTENT[pid]] : null; }
+var ORDER = []; SYL.levels.forEach(function(L){ L.sems.forEach(function(sm){ sm.p.forEach(function(x){ if (ORDER.indexOf(x[0]) < 0) ORDER.push(x[0]); }); }); });
+var lang = 'hi';
+var quiz = null;
+var curLv = 'ba';
+var app = document.getElementById('app');
+var KEYS = { hi:['क','ख','ग','घ'], en:['A','B','C','D'] };
+
+function t(){ return T[lang]; }
+function h(tag, attrs){
+  var el = document.createElement(tag), kids = Array.prototype.slice.call(arguments, 2);
+  if (attrs) Object.keys(attrs).forEach(function(k){
+    var v = attrs[k];
+    if (k === 'class') el.className = v;
+    else if (k.slice(0,2) === 'on') el.addEventListener(k.slice(2), v);
+    else el.setAttribute(k, v);
+  });
+  (function add(list){ list.forEach(function(c){
+    if (c == null || c === false) return;
+    if (Array.isArray(c)) return add(c);
+    el.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  }); })(kids);
+  return el;
+}
+function put(){ var f = h('div', null, Array.prototype.slice.call(arguments)); while (f.firstChild) app.append(f.firstChild); }
+function shuffle(a){ a = a.slice(); for (var i = a.length - 1; i > 0; i--){ var j = Math.floor(Math.random() * (i + 1)); var x = a[i]; a[i] = a[j]; a[j] = x; } return a; }
+function getQ(id){
+  var p = id.split(':'), b = byId[p[0]], q = b.q[+p[1]];
+  return { b:b, text: lang === 'hi' ? q[0] : q[2], opts: lang === 'hi' ? q[1] : q[3], c: q[4] };
+}
+function wordCount(b){ return b.notes[lang].reduce(function(s, x){ return s + (x[0] + ' ' + x[1]).split(/\s+/).length; }, 0); }
+
+function pick(scope){
+  var pool = [];
+  B.forEach(function(b){ if (scope === 'all' || b.id === scope) b.q.forEach(function(_, i){ pool.push(b.id + ':' + i); }); });
+  var seen = SEEN;
+  var ROUND = 50; // questions per quiz round
+  var n = Math.min(ROUND, pool.length);
+  var fresh = shuffle(pool.filter(function(id){ return !seen.has(id); }));
+  if (fresh.length < n){
+    var old = shuffle(pool.filter(function(id){ return seen.has(id); }));
+    pool.forEach(function(id){ seen.delete(id); });
+    fresh = fresh.concat(old);
+  }
+  var chosen = fresh.slice(0, n);
+  chosen.forEach(function(id){ seen.add(id); });
+  return chosen;
+}
+function startQuiz(scope){
+  var ids = pick(scope);
+  quiz = { scope:scope, ids:ids, perm: ids.map(function(){ return shuffle([0,1,2,3]); }), i:0, ans:[], done:false };
+  if (location.hash !== '#quiz') location.hash = 'quiz'; else render();
+}
+
+function viewHome(){
+  var L = t();
+  var msg = h('p', {class:'flash', role:'status'});
+  var lv = SYL.levels.filter(function(x){ return x.id === curLv; })[0] || SYL.levels[0];
+  put(
+    h('section', {class:'hero'},
+      h('h1', null, L.big),
+      h('div', {class:'actions'}, h('a', {class:'btn', href:'#quiz'}, L.start), h('button', {class:'btn ghost', type:'button', 'aria-haspopup':'dialog', onclick:openPicker}, L.read))),
+    lv.sub ? h('p', {class:'small'}, lv.sub[lang]) : null,
+    h('div', {class:'tabs', id:'papers', role:'group', 'aria-label':L.syl}, SYL.levels.map(function(x){
+      return h('button', {class:'tab', type:'button', 'aria-pressed': String(x === lv), onclick:function(){
+        curLv = x.id; render(false);
+        var el = document.getElementById('papers'); if (el) el.scrollIntoView();
+      }}, x[lang]);
+    })),
+    lv.sems.map(function(sm){
+      return [h('h3', {class:'sem'}, semName(sm)),
+        sm.missing ? h('p', {class:'syl-note'}, lv.missingNote[lang]) : null,
+        sm.p.length ? h('ul', {class:'branches'}, sm.p.map(function(x){
+        var b = contentOf(x[0]), pp = SYL.papers[x[0]];
+        return h('li', null, h('a', {href:'#paper-' + x[0]},
+          h('span', {class:'name'}, pp[lang] + (x[2] === 1 ? ' (' + x[1] + ')' : x[2] ? ' (' + x[2][lang] + ')' : '')),
+          h('span', {class:'meta'}, lv.old ? [TOPICS[x[0]] ? L.topicsN(TOPICS[x[0]].length) : '', b ? L.qcount(b.q.length) : ''].filter(Boolean).join(' · ') :L.typesShort[x[1]] + ' · ' + (b ? L.qcount(b.q.length) + (TOPICS[x[0]] || b.notes[lang].length ? '' : ' · ' + L.soon) : TOPICS[x[0]] ? L.topicsN(TOPICS[x[0]].length) : L.soon))));
+      })) : null];
+    }),
+    h('p', {class:'small'}, L.bank(total)),
+    h('div', {class:'actions'},
+      h('button', {class:'btn ghost small', type:'button', onclick:function(){ share(msg); }}, L.share)),
+    msg
+  );
+}
+/* "पढ़ाई शुरू करें": सभी प्रश्नपत्रों की सूची (पाठ्यक्रम → सेमेस्टर), खोज सहित; चुनते ही वह प्रश्नपत्र खुलता है। */
+var PK = null;
+function closePicker(){
+  if (!PK) return;
+  var p = PK; PK = null;
+  document.removeEventListener('keydown', p.key);
+  document.body.style.overflow = p.ov;
+  p.el.remove();
+  if (p.prev && document.contains(p.prev)) p.prev.focus();
+}
+function openPicker(){
+  closePicker();
+  var L = t(), list = h('div', {class:'pk-list'});
+  var find = h('input', {class:'pk-find', type:'search', placeholder:L.pickFind, 'aria-label':L.pickFind, autocomplete:'off'});
+  function fill(){
+    var q = find.value.trim().toLowerCase(), any = false;
+    list.replaceChildren();
+    SYL.levels.forEach(function(lv){
+      var secs = [];
+      lv.sems.forEach(function(sm){
+        var seen = {};
+        var items = sm.p.filter(function(x){
+          if (seen[x[0]]) return false; seen[x[0]] = 1;
+          var pp = SYL.papers[x[0]];
+          return !q || (pp.hi + ' ' + pp.en + ' ' + (pp.code || '')).toLowerCase().indexOf(q) >= 0;
+        });
+        if (!items.length) return;
+        secs.push(h('h4', {class:'pk-sem'}, semName(sm) + (sm.t ? ' · ' + sm.t[lang] : '')),
+          h('ul', {class:'branches'}, items.map(function(x){
+            var pp = SYL.papers[x[0]];
+            return h('li', null, h('a', {href:'#paper-' + x[0], onclick:function(){ if (location.hash === '#paper-' + x[0]) closePicker(); }},
+              h('span', {class:'name'}, pp[lang] + (x[2] && x[2] !== 1 ? ' (' + x[2][lang] + ')' : '')),
+              h('span', {class:'meta'}, (lv.old && pp.code ? pp.code + ' · ' : '') + L.typesShort[x[1]])));
+          })));
+      });
+      if (secs.length){ any = true; list.append(h('section', null, h('h3', {class:'pk-h'}, lv[lang]), secs)); }
+    });
+    if (!any) list.append(h('p', {class:'small'}, L.pickNone));
+  }
+  find.addEventListener('input', fill);
+  var box = h('div', {class:'pk', role:'dialog', 'aria-modal':'true', 'aria-labelledby':'pk-title'},
+    h('div', {class:'pk-top'}, h('h2', {id:'pk-title'}, L.pickH), h('button', {class:'pk-x', type:'button', 'aria-label':L.pickClose, onclick:closePicker}, '×')),
+    find, list);
+  var back = h('div', {class:'pk-back', onclick:function(e){ if (e.target === back) closePicker(); }}, box);
+  PK = {el:back, prev:document.activeElement, ov:document.body.style.overflow, key:function(e){
+    if (e.key === 'Escape') closePicker();
+    else if (e.key === 'Tab'){
+      var f = box.querySelectorAll('button, input, a[href]'), a = f[0], z = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === a){ e.preventDefault(); z.focus(); }
+      else if (!e.shiftKey && document.activeElement === z){ e.preventDefault(); a.focus(); }
+    }
+  }};
+  fill();
+  document.body.append(back);
+  document.body.style.overflow = 'hidden';
+  document.addEventListener('keydown', PK.key);
+  find.focus();
+}
+function viewPaper(id){
+  var L = t(), p = SYL.papers[id], b = contentOf(id), roman = ['I','II','III','IV','V'];
+  var idx = ORDER.indexOf(id), nid = ORDER[(idx + 1) % ORDER.length];
+  var lv0 = PLACE[id][0].lv, old = !!lv0.old, anyOld = PLACE[id].some(function(q){ return q.lv.old; });
+  var where = PLACE[id].map(function(q){ return (q.lv.id === 'ma' && lv0.id !== 'ma' ? 'MA ' : '') + semName(q.sm) + (q.sm.t ? ' · ' + q.sm.t[lang] : '') + ' (' + L.typesShort[q.type] + ')'; }).join(', ');
+  put(
+    h('a', {class:'back', href: old ? '#syllabus-' + lv0.id : '#home'}, old ? '← ' + lv0[lang] : L.back),
+    h('h2', {class:'title'}, p[lang]),
+    h('p', {class:'small'}, (anyOld ? '' : where + ' · ') + (lv0.id.indexOf('ma') === 0 ? 'MA' : 'BA') + (anyOld ? ' · ' + L.oldTag : '') + (TOPICS[id] ? ' · ' + L.topicsN(TOPICS[id].length) : '') + (b ? (!TOPICS[id] && b.notes[lang].length ? ' · ' + L.words(wordCount(b)) : '') + ' · ' + L.qcount(b.q.length) : '')),
+    h('details', {class:'paper', open:''},
+      h('summary', null, h('span', {class:'ptitle'}, L.sylH), p.u[lang].length ? h('span', {class:'pmeta'}, L.unitsN(p.u[lang].length)) : null),
+      p.u[lang].length ? h('ol', {class:'units'}, p.u[lang].map(function(u, i){ return h('li', null, h('b', null, L.unit + ' ' + roman[i] + ': '), u); })) : null,
+      p.note ? h('p', {class:'syl-note'}, p.note[lang]) : null,
+      p.pr ? h('p', {class:'prac'}, (old ? '' : L.prac) + p.pr[lang]) : null),
+    TOPICS[id] ? topicNotes(id) : b && b.notes[lang].length ? [h('h2', {class:'sec'}, L.notesH), h('article', {class:'note'}, b.notes[lang].map(function(s){
+      return [h('h3', null, s[0])].concat(s[1].split('\n').map(function(x){ return h('p', null, x); }));
+    }))] : old ? null : h('p', {class:'syl-note'}, b ? L.soonQuiz(b.q.length) : L.soonLong),
+    (b && QA_LIST[id]) || (D.WQ && D.WQ[id]) ? h('h2', {class:'sec'}, L.qbH) : null,
+    (b && QA_LIST[id]) || (D.WQ && D.WQ[id]) ? h('p', {class:'small'}, L.qbHint) : null,
+    b && QA_LIST[id] ? qaList(b, p[lang]) : null,
+    D.WQ && D.WQ[id] ? wqList(D.WQ[id]) : null,
+    h('div', {class:'actions'},
+      b && !QA_LIST[id] ? h('button', {class:'btn', type:'button', onclick:function(){ startQuiz(b.id); }}, L.practice) : null,
+      h('a', {class:'btn ghost', href:'#paper-' + nid}, L.nextBranch + ': ' + SYL.papers[nid][lang]))
+  );
+}
+/* Papers whose objective questions are shown written out with only the correct answer (highlighted), instead of as a quiz: all BA and MA papers.
+ * The question bank itself keeps all four options, so the all-papers quiz still works. */
+var QA_LIST = {};
+/* Every paper: BA (main list, old syllabus, papers moved to "other") and MA. The all-papers quiz on the home page still uses the options. */
+SYL.levels.forEach(function(L){ L.sems.forEach(function(sm){ sm.p.forEach(function(x){ QA_LIST[x[0]] = 1; }); }); });
+function qaList(b, paperName){
+  var L = t();
+  return qBlock('qa', L.qaH, b.q.length, L.qaNote(b.q.length),
+    h('ol', {class:'qa'}, b.q.map(function(q){
+      var text = lang === 'hi' ? q[0] : q[2], ans = (lang === 'hi' ? q[1] : q[3])[q[4]];
+      return h('li', null, h('p', {class:'qa-q'}, text),
+        h('p', {class:'qa-ans'}, h('span', {class:'qa-tag'}, L.ansTag + ':'), h('span', null, ans)));
+    })), paperName);
+}
+/* प्रश्नों का बंद ब्लॉक: शीर्षक पर क्लिक करने पर ही प्रश्न खुलते हैं।
+ * printName दिया हो (वस्तुनिष्ठ प्रश्न) तो नीचे "प्रिंट करें" और "PDF डाउनलोड" बटन भी आते हैं। */
+function qBlock(id, title, n, note, list, printName){
+  var L = t();
+  var det = h('details', {class:'qblock', id:id},
+    h('summary', null, h('span', {class:'qb-t'}, title), h('span', {class:'qb-n'}, L.qbCount(n))),
+    h('div', {class:'qb-body'},
+      printName ? h('p', {class:'print-src'}, 'भूगोल अध्ययन | Geography Study · ' + printName) : null,
+      h('p', {class:'small'}, note), list,
+      h('div', {class:'blk-acts'},
+        printName ? h('button', {class:'print', type:'button', 'aria-label':L.printTopicA(title + ' — ' + printName), onclick:function(){ printBlock(det); }}, '🖨 ' + L.printTopic) : null,
+        printName && D.topicPdf ? pdfButton(title + ' — ' + printName, title + ' — ' + printName, '.qb-body') : null,
+        h('button', {class:'close', type:'button', onclick:function(){ det.open = false; det.scrollIntoView({block:'nearest'}); }}, L.qbClose))));
+  return det;
+}
+/* Descriptive and short-note questions: questions only, no answers. */
+function wqList(w){
+  var L = t(), i = lang === 'hi' ? 0 : 1;
+  function part(key, title, note){
+    return w[key] && w[key].length ? qBlock('wq-' + key, title, w[key].length, note(w[key].length),
+      h('ol', {class:'wq'}, w[key].map(function(q){ return h('li', null, q[i]); }))) : null;
+  }
+  return [part('long', L.wqLongH, L.wqLongNote), part('short', L.wqShortH, L.wqShortNote)];
+}
+/* एक ब्लॉक (टॉपिक या वस्तुनिष्ठ प्रश्न) प्रिंट करना: केवल उसी को चिह्नित करके ब्राउज़र का अपना print डायलॉग खोलते हैं।
+ * कोई नई विंडो, बाहरी सेवा, innerHTML या डेटा-भेजना नहीं; CSS (@media print) बाकी पेज छिपाता है। */
+function printBlock(det){
+  var done = false;
+  function clean(){
+    if (done) return; done = true;
+    document.body.classList.remove('print-one'); det.classList.remove('print-this');
+    window.removeEventListener('afterprint', clean);
+  }
+  det.open = true;
+  document.body.classList.add('print-one'); det.classList.add('print-this');
+  window.addEventListener('afterprint', clean);
+  window.print();
+  setTimeout(clean, 1000);
+}
+/* "PDF डाउनलोड" बटन: js/pdf.js ब्राउज़र के अंदर ही फ़ाइल बनाता है; बनते समय बटन बंद रहता है ताकि दोहरी क्लिक से दो फ़ाइलें न बनें। */
+function pdfButton(title, name, box){
+  var L = t(), msg = h('span', {class:'pdf-msg', role:'status', 'aria-live':'polite'}), busy = false;
+  var btn = h('button', {class:'print pdf', type:'button', 'aria-label':L.pdfTopicA(name), onclick:function(){
+    if (busy) return;
+    busy = true; btn.disabled = true; btn.textContent = L.pdfBusy; msg.textContent = '';
+    var det = btn.closest('details');
+    if (det) det.open = true;
+    D.topicPdf({title:title, article:btn.closest(box || 'article'), footer:'भूगोल अध्ययन | Geography Study'}).then(function(){
+      msg.textContent = L.pdfDone;
+    }, function(){
+      msg.textContent = L.pdfFail;
+    }).then(function(){ busy = false; btn.disabled = false; btn.textContent = '⬇ ' + L.pdfTopic; });
+  }}, '⬇ ' + L.pdfTopic);
+  return [btn, msg];
+}
+function topicNotes(id){
+  var L = t(), list = TOPICS[id], roman = ['I','II','III','IV','V'], out = [h('h2', {class:'sec'}, L.notesH), h('p', {class:'small'}, L.tapTopic)], last = -1;
+  list.forEach(function(tp, i){
+    if (tp.u !== last){ last = tp.u; out.push(h('h3', {class:'unit-h'}, L.unit + ' ' + roman[tp.u])); }
+    var d = tp[lang], n = d[1].split(/\s+/).length;
+    var det = h('details', {class:'topic', id:'topic-' + (i + 1)},
+      h('summary', null, h('span', {class:'tn'}, String(i + 1)), h('span', {class:'tt'}, d[0]), h('span', {class:'tw'}, L.words(Math.round(n / 10) * 10))),
+      h('article', {class:'note'},
+        h('p', {class:'print-src'}, 'भूगोल अध्ययन | Geography Study · ' + SYL.papers[id][lang] + ' · ' + L.unit + ' ' + roman[tp.u]),
+        d[1].split('\n').map(function(p){ return h('p', null, p); }),
+        D.MAPS && D.MAPS[id] && D.MAPS[id][i] && D.drawMap ? D.drawMap(D.MAPS[id][i], lang) : null,
+        D.FIGS && D.FIGS[id] && D.FIGS[id][i] && D.drawFigs ? D.drawFigs(D.FIGS[id][i], lang) : null,
+        h('div', {class:'topic-acts'},
+          h('button', {class:'print', type:'button', 'aria-label':L.printTopicA(d[0]), onclick:function(){ printBlock(det); }}, '🖨 ' + L.printTopic),
+          D.topicPdf ? pdfButton((i + 1) + '. ' + d[0], d[0]) : null,
+          h('button', {class:'close', type:'button', onclick:function(){ det.open = false; det.scrollIntoView({block:'nearest'}); }}, L.closeTopic))));
+    out.push(det);
+  });
+  return out;
+}
+function viewSetup(){
+  var L = t();
+  var sel = h('select', {id:'scope'}, h('option', {value:'all'}, L.all),
+    SYL.levels.map(function(lv){
+      var opts = [];
+      lv.sems.forEach(function(sm){ sm.p.forEach(function(x){
+        var b = contentOf(x[0]);
+        if (b && PLACE[x[0]][0].sem === sm.n) opts.push(h('option', {value:b.id}, semName(sm) + ': ' + SYL.papers[x[0]][lang] + ' (' + L.qcount(b.q.length) + ')'));
+      }); });
+      return opts.length ? h('optgroup', {label:lv[lang]}, opts) : null;
+    }));
+  var info = h('p', {class:'small'}, L.setupHint);
+  sel.addEventListener('change', function(){
+    var b = byId[sel.value];
+    info.textContent = (b && b.q.length < 50) ? L.fewer(b.q.length) : L.setupHint;
+  });
+  put(
+    h('a', {class:'back', href:'#home'}, L.home),
+    h('h2', {class:'title'}, L.setup),
+    h('label', {class:'lab', for:'scope'}, L.scope), sel, info,
+    h('div', {class:'actions'}, h('button', {class:'btn', type:'button', onclick:function(){ startQuiz(sel.value); }}, L.go))
+  );
+}
+function viewQuestion(){
+  var L = t(), n = quiz.ids.length, i = quiz.i, q = getQ(quiz.ids[i]), perm = quiz.perm[i], a = quiz.ans[i];
+  var answered = a !== undefined;
+  var nextBtn = null;
+  put(
+    h('div', {class:'quizhead'}, h('span', null, L.qof(i + 1, n)), h('span', null, q.b[lang])),
+    h('div', {class:'progress', role:'progressbar', 'aria-valuemin':'0', 'aria-valuemax':String(n), 'aria-valuenow':String(i + (answered ? 1 : 0))},
+      h('i', {style:'width:' + Math.round(100 * (i + (answered ? 1 : 0)) / n) + '%'})),
+    h('p', {class:'qtext'}, q.text),
+    h('div', {class:'opts'}, perm.map(function(oi, k){
+      var cls = 'opt';
+      if (answered && oi === q.c) cls += ' right';
+      else if (answered && oi === a) cls += ' wrong';
+      var btn = h('button', {class:cls, type:'button', onclick:function(){ if (quiz.ans[i] === undefined){ quiz.ans[i] = oi; render(false); } }},
+        h('span', {class:'k'}, KEYS[lang][k]), h('span', null, q.opts[oi]));
+      if (answered) btn.disabled = true;
+      return btn;
+    })),
+    answered ? h('p', {class:'feedback ' + (a === q.c ? 'ok' : 'bad'), role:'status'}, a === q.c ? L.right : L.wrong + q.opts[q.c]) : null,
+    answered ? h('div', {class:'actions'}, nextBtn = h('button', {class:'btn', type:'button', onclick:function(){
+      if (quiz.i < n - 1) quiz.i++; else quiz.done = true; render();
+    }}, i < n - 1 ? L.next : L.finish)) : null,
+    h('div', {class:'actions'}, h('a', {class:'small', href:'#home', onclick:function(){ quiz = null; }}, L.quit))
+  );
+  if (nextBtn) nextBtn.focus();
+}
+function viewResult(){
+  var L = t(), n = quiz.ids.length, score = 0, wrong = [];
+  quiz.ids.forEach(function(id, i){ var q = getQ(id); if (quiz.ans[i] === q.c) score++; else wrong.push([q, quiz.ans[i]]); });
+  put(
+    h('h2', {class:'title'}, L.result),
+    h('p', {class:'score'}, String(score)),
+    h('p', {class:'small'}, L.outof(n) + ' (' + Math.round(100 * score / n) + '%)'),
+    h('div', {class:'actions'},
+      h('button', {class:'btn', type:'button', onclick:function(){ startQuiz(quiz.scope); }}, L.again),
+      h('a', {class:'btn ghost', href:'#home', onclick:function(){ quiz = null; }}, L.home)),
+    wrong.length ? [h('h2', {class:'sec'}, L.review), h('ol', {class:'review'}, wrong.map(function(w){
+      return h('li', null, w[0].text,
+        h('span', {class:'ans bad'}, L.your + w[0].opts[w[1]]),
+        h('span', {class:'ans ok'}, L.correct + w[0].opts[w[0].c]));
+    }))] : h('p', null, L.allRight)
+  );
+}
+function share(msg){
+  var url = location.href.split('#')[0], L = t();
+  function copy(){
+    if (navigator.clipboard){ navigator.clipboard.writeText(url).then(function(){ if (msg) msg.textContent = L.linkCopied; }, function(){ if (msg) msg.textContent = url; }); }
+    else if (msg) msg.textContent = url;
+  }
+  try{ if (navigator.share){ navigator.share({ title:L.app, text:L.tag, url:url }).catch(copy); return; } }catch(e){}
+  copy();
+}
+function render(scrollTop){
+  var raw = (location.hash || '').slice(1), L = t();
+  closePicker();
+  document.documentElement.lang = lang;
+  document.title = L.app + (lang === 'hi' ? ' | Geography Study' : ' | भूगोल अध्ययन');
+  document.getElementById('brand').textContent = L.app;
+  document.getElementById('langbtn').textContent = L.other;
+  document.getElementById('foot2').textContent = L.foot;
+  document.getElementById('tagline').textContent = L.tag;
+  app.replaceChildren();
+  if (raw.indexOf('paper-') === 0 && SYL.papers[raw.slice(6)] && PLACE[raw.slice(6)]) viewPaper(raw.slice(6));
+  else if (raw.indexOf('notes-') === 0 && PAPER_OF[raw.slice(6)]) viewPaper(PAPER_OF[raw.slice(6)]);
+  else if (raw.indexOf('syllabus-') === 0){ curLv = raw.slice(9); viewHome(); }
+  else if (raw === 'quiz'){ if (!quiz) viewSetup(); else if (quiz.done) viewResult(); else viewQuestion(); }
+  else viewHome();
+  document.body.classList.toggle('wide', !!app.querySelector('.hero'));
+  if (scrollTop !== false) window.scrollTo(0, 0);
+}
+document.getElementById('langbtn').addEventListener('click', function(){ lang = lang === 'hi' ? 'en' : 'hi'; render(false); });
+window.addEventListener('hashchange', function(){ render(); });
+render();
+})();

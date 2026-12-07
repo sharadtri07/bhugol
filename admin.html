@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Admin | भूगोल अध्ययन</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+<script src="js/config.js" defer></script>
+<script src="js/admin.js" defer></script>
+</head>
+<body>
+<header class="bar"><div class="bar-in">
+  <a class="brand" href="./">भूगोल अध्ययन</a>
+  <button class="langbtn" id="logout" type="button" hidden>साइन आउट / Sign out</button>
+</div></header>
+
+<main class="adm">
+  <!-- Sign-in -->
+  <section id="signin" hidden>
+    <form id="loginForm" class="adm-card adm-login" novalidate>
+      <h1>एडमिन साइन इन / Admin sign in</h1>
+      <div class="adm-f">
+        <label for="a-user" id="a-user-label">यूज़रनेम / Username</label>
+        <input id="a-user" type="text" autocomplete="username" spellcheck="false" maxlength="120" required>
+      </div>
+      <div class="adm-f">
+        <label for="a-pass">पासवर्ड / Password</label>
+        <input id="a-pass" type="password" autocomplete="current-password" maxlength="128" required>
+      </div>
+      <p class="adm-msg" id="loginMsg" aria-live="polite"></p>
+      <button class="adm-btn" id="loginBtn" type="submit">साइन इन / Sign in</button>
+    </form>
+  </section>
+
+  <!-- Dashboard -->
+  <section id="dash" hidden>
+    <div class="adm-head">
+      <h1>उपयोग / Usage</h1>
+      <p class="adm-sub" id="who"></p>
+      <button class="adm-btn ghost" id="refresh" type="button">ताज़ा करें / Refresh</button>
+    </div>
+
+    <div class="tiles">
+      <div class="tile"><span class="tile-n" id="tUsers">–</span><span class="tile-l">कुल विद्यार्थी / Students</span></div>
+      <div class="tile"><span class="tile-n" id="tVisits">–</span><span class="tile-l">कुल विज़िट / Visits</span></div>
+      <div class="tile"><span class="tile-n" id="tActive">–</span><span class="tile-l">पिछले 7 दिन सक्रिय / Active, last 7 days</span></div>
+      <div class="tile"><span class="tile-n" id="tNew">–</span><span class="tile-l">नए, पिछले 7 दिन / New, last 7 days</span></div>
+    </div>
+
+    <h2>विद्यार्थी / Students</h2>
+    <input id="search" class="adm-search" type="search" placeholder="नाम या कॉलेज खोजें / Search name or college" maxlength="80" autocomplete="off">
+    <p class="adm-count" id="userCount"></p>
+    <div class="scroll"><table class="adm-t">
+      <thead><tr><th>नाम / Name</th><th>कॉलेज / College</th><th class="num">विज़िट / Visits</th><th>पहली बार / First</th><th>आख़िरी बार / Last</th></tr></thead>
+      <tbody id="users"></tbody>
+    </table></div>
+
+    <div class="two">
+      <div>
+        <h2>दिन-वार / By day</h2>
+        <div class="scroll"><table class="adm-t">
+          <thead><tr><th>दिन / Day</th><th class="num">विज़िट / Visits</th><th class="num">विद्यार्थी / Students</th></tr></thead>
+          <tbody id="daily"></tbody>
+        </table></div>
+      </div>
+      <div>
+        <h2>कॉलेज-वार / By college</h2>
+        <div class="scroll"><table class="adm-t">
+          <thead><tr><th>कॉलेज / College</th><th class="num">विद्यार्थी / Students</th><th class="num">विज़िट / Visits</th></tr></thead>
+          <tbody id="colleges"></tbody>
+        </table></div>
+      </div>
+    </div>
+  </section>
+</main>
+<noscript><p style="text-align:center;padding:16px">Please enable JavaScript.</p></noscript>
+</body>
+</html>

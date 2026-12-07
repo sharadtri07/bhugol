@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<!-- सुरक्षा: केवल इसी साइट की स्क्रिप्ट और Google Fonts; कोई बाहरी स्क्रिप्ट, प्लग-इन, फ़ॉर्म-सबमिट या दूसरा base URL नहीं।
+     (style-src 'unsafe-inline' केवल SVG चित्रों की style विशेषताओं के लिए है; स्क्रिप्ट पर कोई छूट नहीं।) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://*.supabase.co; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="description" content="भूगोल अध्ययन: BA/MA भूगोल पाठ्यक्रम के नोट्स और अभ्यास प्रश्न (हिंदी / English)। Geography notes and MCQ practice.">
+<meta name="author" content="Dr. Sharad Tripathi">
+<meta name="theme-color" content="#E8EFEC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1D1E" media="(prefers-color-scheme: dark)">
+<title>भूगोल अध्ययन | Geography Study</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/login.css">
+
+<!-- Data (static, read-only) then app logic. `defer` keeps this order and runs after the HTML is parsed. -->
+<script src="js/data/content.js" defer></script>
+<script src="js/data/i18n.js" defer></script>
+<script src="js/data/syllabus.js" defer></script>
+<!-- Old (pre-2025-26) BA syllabus: adds papers + one level tab to BHUGOL.SYL; keep after syllabus.js -->
+<script src="js/data/old-syllabus/ba-old.js" defer></script>
+<script src="js/data/other-paper-syllabus/other-papers.js" defer></script>
+<script src="js/data/topics.js" defer></script>
+<!-- Topic-wise notes for more papers (each adds BHUGOL.TOPICS[paper]); keep after topics.js -->
+<script src="js/data/topics-ukd.js" defer></script>
+<script src="js/data/topics-tho.js" defer></script>
+<script src="js/data/topics-cli.js" defer></script>
+<script src="js/data/topics-bio.js" defer></script>
+<script src="js/data/topics-wrg.js" defer></script>
+<script src="js/data/topics-eco.js" defer></script>
+<script src="js/data/topics-tou.js" defer></script>
+<script src="js/data/topics-rpd.js" defer></script>
+<script src="js/data/topics-env.js" defer></script>
+<script src="js/data/topics-ind.js" defer></script>
+<script src="js/data/topics-agr.js" defer></script>
+<script src="js/data/topics-mtn.js" defer></script>
+<script src="js/data/topics-aeo.js" defer></script>
+<script src="js/data/topics-set.js" defer></script>
+<script src="js/data/topics-gin.js" defer></script>
+<script src="js/data/topics-rur.js" defer></script>
+<script src="js/data/topics-cry.js" defer></script>
+<script src="js/data/topics-urb.js" defer></script>
+<script src="js/data/topics-soc.js" defer></script>
+<script src="js/data/topics-agm.js" defer></script>
+<script src="js/data/topics-cca.js" defer></script>
+<script src="js/data/topics-pal.js" defer></script>
+<script src="js/data/topics-nrm.js" defer></script>
+<script src="js/data/topics-rgi.js" defer></script>
+<script src="js/data/topics-flu.js" defer></script>
+<script src="js/data/topics-pop.js" defer></script>
+<script src="js/data/topics-urbm.js" defer></script>
+<script src="js/data/topics-bdm-1.js" defer></script>
+<script src="js/data/topics-bdm-2.js" defer></script>
+<script src="js/data/topics-dres-1.js" defer></script>
+<script src="js/data/topics-dres-2.js" defer></script>
+<script src="js/data/topics-gis-1.js" defer></script>
+<script src="js/data/topics-gis-2.js" defer></script>
+<script src="js/data/topics-gis-3.js" defer></script>
+<script src="js/data/topics-gis-4.js" defer></script>
+<script src="js/data/topics-ems-1.js" defer></script>
+<script src="js/data/topics-ems-2.js" defer></script>
+<script src="js/data/topics-ems-3.js" defer></script>
+<script src="js/data/topics-ems-4.js" defer></script>
+<script src="js/data/topics-pol-1.js" defer></script>
+<script src="js/data/topics-pol-2.js" defer></script>
+<script src="js/data/topics-pol-3.js" defer></script>
+<script src="js/data/topics-pol-4.js" defer></script>
+<script src="js/data/topics-pol-5.js" defer></script>
+<script src="js/data/topics-oce-1.js" defer></script>
+<script src="js/data/topics-oce-2.js" defer></script>
+<script src="js/data/topics-oce-3.js" defer></script>
+<script src="js/data/topics-oce-4.js" defer></script>
+<script src="js/data/topics-oce-5.js" defer></script>
+<script src="js/data/topics-oce-6.js" defer></script>
+<script src="js/data/topics-hyd-1.js" defer></script>
+<script src="js/data/topics-hyd-2.js" defer></script>
+<script src="js/data/topics-hyd-3.js" defer></script>
+<script src="js/data/topics-hyd-4.js" defer></script>
+<script src="js/data/topics-hyd-5.js" defer></script>
+<script src="js/data/topics-gla-1.js" defer></script>
+<script src="js/data/topics-gla-2.js" defer></script>
+<script src="js/data/topics-gla-3.js" defer></script>
+<script src="js/data/topics-gla-4.js" defer></script>
+<script src="js/data/topics-iwm-1.js" defer></script>
+<script src="js/data/topics-iwm-2.js" defer></script>
+<script src="js/data/topics-iwm-3.js" defer></script>
+<script src="js/data/topics-iwm-4.js" defer></script>
+<script src="js/data/topics-iwm-5.js" defer></script>
+<script src="js/data/topics-aae-1.js" defer></script>
+<script src="js/data/topics-aae-2.js" defer></script>
+<script src="js/data/topics-aae-3.js" defer></script>
+<script src="js/data/topics-aae-4.js" defer></script>
+<script src="js/data/topics-sd-1.js" defer></script>
+<script src="js/data/topics-sd-2.js" defer></script>
+<script src="js/data/topics-sd-3.js" defer></script>
+<script src="js/data/topics-sd-4.js" defer></script>
+<script src="js/data/topics-sd-5.js" defer></script>
+<script src="js/data/topics-sd-6.js" defer></script>
+<script src="js/data/topics-dm-1.js" defer></script>
+<script src="js/data/topics-dm-2.js" defer></script>
+<script src="js/data/topics-dm-3.js" defer></script>
+<script src="js/data/topics-dm-4.js" defer></script>
+<script src="js/data/topics-soil-1.js" defer></script>
+<script src="js/data/topics-soil-2.js" defer></script>
+<script src="js/data/topics-soil-3.js" defer></script>
+<script src="js/data/topics-soil-4.js" defer></script>
+<!-- Topic-wise notes for old (pre-2025-26) BA Sem V–VI papers -->
+<script src="js/data/old-syllabus/topics-ob-ind.js" defer></script>
+<script src="js/data/old-syllabus/topics-ob-eco.js" defer></script>
+<script src="js/data/old-syllabus/topics-ob-tho.js" defer></script>
+<script src="js/data/old-syllabus/topics-ob-agr.js" defer></script>
+<script src="js/data/old-syllabus/topics-ob-rsg-1.js" defer></script>
+<script src="js/data/old-syllabus/topics-ob-rsg-2.js" defer></script>
+<script src="js/data/old-syllabus/topics-ob-rsg-3.js" defer></script>
+<script src="js/data/old-syllabus/topics-ob-rsg-4.js" defer></script>
+<script src="js/data/old-syllabus/topics-ob-rsg-5.js" defer></script>
+<script src="js/data/extra-questions.js" defer></script>
+<script src="js/data/written-questions.js" defer></script>
+<script src="js/data/written-questions-2.js" defer></script>
+<script src="js/data/written-questions-3.js" defer></script>
+<script src="js/data/written-questions-4.js" defer></script>
+<script src="js/data/written-questions-5.js" defer></script>
+<script src="js/data/written-questions-6.js" defer></script>
+<!-- More MCQs: each file appends to BHUGOL.EXTRA[bank] (30 → 50 per paper); keep after extra-questions.js -->
+<script src="js/data/more-questions-1.js" defer></script>
+<script src="js/data/more-questions-2.js" defer></script>
+<script src="js/data/more-questions-3.js" defer></script>
+<script src="js/data/more-questions-4.js" defer></script>
+<script src="js/data/more-questions-5.js" defer></script>
+<script src="js/data/more-questions-6.js" defer></script>
+<script src="js/data/more-questions-7.js" defer></script>
+<script src="js/data/more-questions-8.js" defer></script>
+<script src="js/data/more-questions-9.js" defer></script>
+<script src="js/data/more-questions-10.js" defer></script>
+<script src="js/data/more-questions-11.js" defer></script>
+<script src="js/data/more-questions-12.js" defer></script>
+<script src="js/data/more-questions-13.js" defer></script>
+<script src="js/data/more-questions-14.js" defer></script>
+<script src="js/data/more-questions-15.js" defer></script>
+<script src="js/data/more-questions-16.js" defer></script>
+<script src="js/data/more-questions-17.js" defer></script>
+<script src="js/data/more-questions-18.js" defer></script>
+<script src="js/data/more-questions-19.js" defer></script>
+<script src="js/data/more-questions-20.js" defer></script>
+<script src="js/data/more-questions-21.js" defer></script>
+<script src="js/data/more-questions-22.js" defer></script>
+<script src="js/data/more-questions-23.js" defer></script>
+<script src="js/data/more-questions-24.js" defer></script>
+<script src="js/data/more-questions-25.js" defer></script>
+<script src="js/data/more-questions-26.js" defer></script>
+<script src="js/data/more-questions-27.js" defer></script>
+<script src="js/data/more-questions-28.js" defer></script>
+<script src="js/data/more-questions-29.js" defer></script>
+<script src="js/data/more-questions-30.js" defer></script>
+<script src="js/data/more-questions-31.js" defer></script>
+<!-- Old BA Sem VI RS & GIS (ob_rsg): 50 MCQs + 10 long + 10 short-note questions; keep after extra/written/more-questions -->
+<script src="js/data/old-syllabus/questions-ob-rsg.js" defer></script>
+<!-- Sketch maps of India: data per paper, then the renderer -->
+<script src="js/data/maps-rgi.js" defer></script>
+<script src="js/data/old-syllabus/maps-ob-ind.js" defer></script>
+<script src="js/data/maps-ind.js" defer></script>
+<script src="js/maps.js" defer></script>
+<!-- Topic-wise diagrams: BA Sem I Physical Geography (pg) and Geomorphology (geo), then the renderer -->
+<script src="js/data/figs-pg-1.js" defer></script>
+<script src="js/data/figs-pg-2.js" defer></script>
+<script src="js/data/figs-pg-3.js" defer></script>
+<script src="js/data/figs-geo.js" defer></script>
+<script src="js/data/figs-agm.js" defer></script>
+<script src="js/data/figs-flu.js" defer></script>
+<script src="js/data/figs-pal.js" defer></script>
+<script src="js/data/figs-aeo.js" defer></script>
+<script src="js/data/figs-rsg.js" defer></script>
+<script src="js/data/figs-soil.js" defer></script>
+<script src="js/figs.js" defer></script>
+<script src="js/pdf.js" defer></script>
+<script src="js/app.js" defer></script>
+<!-- First-visit sign-up and visit counting (needs server/server.js on the same site) -->
+<script src="js/config.js" defer></script>
+<script src="js/login.js" defer></script>
+</head>
+<body>
+<header class="bar"><div class="bar-in">
+  <a class="brand" id="brand" href="#home">भूगोल अध्ययन</a>
+  <button class="langbtn" id="langbtn" type="button" aria-label="Change language">English</button>
+</div></header>
+<p class="tagline" id="tagline"></p>
+<main id="app" tabindex="-1"><p class="small">लोड हो रहा है… / Loading…</p></main>
+<footer><strong id="credit">Created by Dr. Sharad Tripathi, Assistant Professor, Department of Geography, SDM PG College, Doiwala, Dehradun</strong><br><span id="foot2"></span></footer>
+<noscript><p style="text-align:center;padding:16px">यह ऐप चलाने के लिए JavaScript चालू करें। / Please enable JavaScript to use this app.</p></noscript>
+</body>
+</html>
