@@ -9,6 +9,6 @@
  * (see supabase/setup.sql); it cannot read anyone's data. Never put the "service_role" / "secret" key here.
  */
 window.BHUGOL_DB = Object.freeze({
-  url: '',   // e.g. 'https://abcdefghijklmnop.supabase.co'
-  key: ''    // e.g. 'sb_publishable_...' or the legacy anon key 'eyJ...'
+  url: 'https://yttjtzinjbkdidxkriav.supabase.co',
+  key: 'sb_publishable_FDVrLnFBt0rRB1tytwyzjA_rBiTaPIu'
 });
