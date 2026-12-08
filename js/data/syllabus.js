@@ -56,8 +56,8 @@ levels:[
 {n:"V",p:[["ind","DSC"],["agr","DSE"],["mtn","DSE"],["aeo","DSE"],["set","GE"]]},
 {n:"VI",p:[["gin","DSC"],["rur","DSE"],["cry","DSE"],["urb","DSE"],["soc","GE"]]}]},
 {id:"ma",hi:"MA 1st - 4th सेमेस्टर",en:"MA 1st to 4th Semester",sems:[
-{n:"VII",name:{hi:"सेमेस्टर I",en:"Semester I"},p:[["agm","DSC"],["nrm","DSE"],["cca","DSE"],["pal","DSE"]]},
+{n:"VII",name:{hi:"सेमेस्टर I",en:"Semester I"},p:[["agm","DSC",1],["nrm","DSE",{hi:"DSE-I",en:"DSE-I"}],["cca","DSE",{hi:"DSE-II",en:"DSE-II"}],["pal","DSE",{hi:"DSE-III",en:"DSE-III"}]]},
 {n:"VIII",name:{hi:"सेमेस्टर II",en:"Semester II"},p:[["gis","DSC"],["aeo","DSE"],["soil","DSE"],["ems","DSE"],["mtn","DSE"],["pol","GE"],["oce","GE"]]},
-{n:"IX",name:{hi:"सेमेस्टर III",en:"Semester III"},p:[["rgi","DSC"],["flu","DSE"],["pop","DSE"],["urbm","DSE"]]},
+{n:"IX",name:{hi:"सेमेस्टर III",en:"Semester III"},p:[["rgi","DSC",1],["flu","DSE",{hi:"DSE-I",en:"DSE-I"}],["urbm","DSE",{hi:"DSE-II",en:"DSE-II"}],["pop","DSE",{hi:"DSE-III",en:"DSE-III"}]]},
 {n:"X",name:{hi:"सेमेस्टर IV",en:"Semester IV"},p:[["hyd","DSC"],["gla","DSE"],["iwm","DSE"],["aae","DSE"],["sd","GE"],["dm","GE"]]}]}
 ]};
