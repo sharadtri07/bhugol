@@ -104,7 +104,8 @@ function viewHome(){
         return h('li', null, h('a', {href:'#paper-' + x[0]},
           h('span', {class:'name'}, pp[lang] + (x[2] === 1 ? ' (' + x[1] + ')' : x[2] ? ' (' + x[2][lang] + ')' : '')),
           h('span', {class:'meta'}, lv.old ? [TOPICS[x[0]] ? L.topicsN(TOPICS[x[0]].length) : '', b ? L.qcount(b.q.length) : ''].filter(Boolean).join(' · ') :L.typesShort[x[1]] + ' · ' + (b ? L.qcount(b.q.length) + (TOPICS[x[0]] || b.notes[lang].length ? '' : ' · ' + L.soon) : TOPICS[x[0]] ? L.topicsN(TOPICS[x[0]].length) : L.soon))));
-      })) : null];
+      })) : null,
+        practicalsOf(lv.id, sm.n).map(function(k){ return h('p', {class:'prac-link'}, h('a', {href:'#practical-' + k}, PRAC[k].link[lang])); })];
     }),
     h('p', {class:'small'}, L.bank(total)),
     h('div', {class:'actions'},
@@ -183,7 +184,8 @@ function viewPaper(id){
       h('summary', null, h('span', {class:'ptitle'}, L.sylH), p.u[lang].length ? h('span', {class:'pmeta'}, L.unitsN(p.u[lang].length)) : null),
       p.u[lang].length ? h('ol', {class:'units'}, p.u[lang].map(function(u, i){ return h('li', null, h('b', null, L.unit + ' ' + roman[i] + ': '), u); })) : null,
       p.note ? h('p', {class:'syl-note'}, p.note[lang]) : null,
-      p.pr ? h('p', {class:'prac'}, (old ? '' : L.prac) + p.pr[lang]) : null),
+      p.pr ? h('p', {class:'prac'}, (old ? '' : L.prac) + p.pr[lang]) : null,
+      Object.keys(PRAC).filter(function(k){ return PRAC[k].paper === id; }).map(function(k){ return h('p', {class:'prac prac-link'}, h('a', {href:'#practical-' + k}, PRAC[k].link[lang])); })),
     TOPICS[id] ? topicNotes(id) : b && b.notes[lang].length ? [h('h2', {class:'sec'}, L.notesH), h('article', {class:'note'}, b.notes[lang].map(function(s){
       return [h('h3', null, s[0])].concat(s[1].split('\n').map(function(x){ return h('p', null, x); }));
     }))] : old ? null : h('p', {class:'syl-note'}, b ? L.soonQuiz(b.q.length) : L.soonLong),
@@ -194,6 +196,46 @@ function viewPaper(id){
     h('div', {class:'actions'},
       b && !QA_LIST[id] ? h('button', {class:'btn', type:'button', onclick:function(){ startQuiz(b.id); }}, L.practice) : null,
       h('a', {class:'btn ghost', href:'#paper-' + nid}, L.nextBranch + ': ' + SYL.papers[nid][lang]))
+  );
+}
+/* Practical syllabus page (#practical-<id>): shows only the language chosen with the language button. Text only. */
+var PRAC = D.PRACTICAL || {};
+function practicalsOf(lvId, semN){ return Object.keys(PRAC).filter(function(k){ return PRAC[k].lv === lvId && PRAC[k].sem === semN; }); }
+function viewPractical(id){
+  var P = PRAC[id];
+  function part(lg){
+    return h('section', {class:'prac-page', lang:lg},
+      h('h2', {class:'title'}, P.title[lg]),
+      h('h3', {class:'sec'}, P.contH[lg]),
+      h('ol', {class:'units'}, P.items[lg].map(function(x){ return h('li', null, h('b', null, x[0]), x[1].length ? h('ul', {class:'prac-sub'}, x[1].map(function(y){ return h('li', null, y); })) : null); })),
+      h('p', {class:'syl-note'}, P.note[lg]));
+  }
+  /* Practical notes per topic (plain-text paragraphs) with their diagrams, in the chosen language. */
+  function notes(){
+    if (!P.notes || !P.notes.length) return null;
+    var L = t();
+    return [h('h2', {class:'sec'}, P.notesH[lang]), h('p', {class:'small'}, P.notesHint[lang]),
+      P.notes.map(function(nt, i){
+        var d = nt[lang], n = (d[0] + ' ' + d[1].join(' ')).split(/\s+/).length;
+        var det = h('details', {class:'topic', id:'ptopic-' + (i + 1)},
+          h('summary', null, h('span', {class:'tn'}, String(i + 1)), h('span', {class:'tt'}, d[0]), h('span', {class:'tw'}, L.words(Math.round(n / 10) * 10))),
+          h('article', {class:'note'},
+            h('p', {class:'print-src'}, 'भूगोल अध्ययन | Geography Study · ' + P.title[lang]),
+            d[1].map(function(x){ return h('p', null, x); }),
+            P.figs && P.figs[i] && D.drawFigs ? D.drawFigs(P.figs[i], lang) : null,
+            h('div', {class:'topic-acts'},
+              h('button', {class:'print', type:'button', 'aria-label':L.printTopicA(d[0]), onclick:function(){ printBlock(det); }}, '🖨 ' + L.printTopic),
+              h('button', {class:'close', type:'button', onclick:function(){ det.open = false; det.scrollIntoView({block:'nearest'}); }}, L.closeTopic))));
+        return det;
+      })];
+  }
+  put(
+    h('a', {class:'back', href:'#syllabus-' + P.lv}, P.back[lang]),
+    part(lang),
+    notes(),
+    h('div', {class:'actions'},
+      SYL.papers[P.paper] ? h('a', {class:'btn ghost', href:'#paper-' + P.paper}, P.paperL[lang]) : null,
+      /^https:\/\//.test(SYL.src || '') ? h('a', {class:'btn ghost', href:SYL.src, target:'_blank', rel:'noopener noreferrer'}, P.srcL[lang]) : null)
   );
 }
 /* Papers whose objective questions are shown written out with only the correct answer (highlighted), instead of as a quiz: all BA and MA papers.
@@ -372,6 +414,7 @@ function render(scrollTop){
   app.replaceChildren();
   if (raw.indexOf('paper-') === 0 && SYL.papers[raw.slice(6)] && PLACE[raw.slice(6)]) viewPaper(raw.slice(6));
   else if (raw.indexOf('notes-') === 0 && PAPER_OF[raw.slice(6)]) viewPaper(PAPER_OF[raw.slice(6)]);
+  else if (raw.indexOf('practical-') === 0 && PRAC.hasOwnProperty(raw.slice(10))) viewPractical(raw.slice(10));
   else if (raw.indexOf('syllabus-') === 0){ curLv = raw.slice(9); viewHome(); }
   else if (raw === 'quiz'){ if (!quiz) viewSetup(); else if (quiz.done) viewResult(); else viewQuestion(); }
   else viewHome();
