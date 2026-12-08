@@ -79,10 +79,6 @@ D.PRACTICAL.ma1 = {
       }
     }
   ],
-  note: {
-    hi: 'स्रोत: विश्वविद्यालय का भूगोल पाठ्यक्रम (NEP), वर्ष IV, सेमेस्टर VII (MA सेमेस्टर I) — उच्च भू-आकृति विज्ञान, प्राकृतिक संसाधन प्रबंधन, जलवायु परिवर्तन एवं अनुकूलन तथा पुराभूगोल के प्रायोगिक भाग (प्रत्येक क्रेडिट 1)। प्राकृतिक संसाधन प्रबंधन के प्रायोगिक भाग का पाठ्यक्रम में अलग शीर्षक नहीं है, इसलिए उसका शीर्षक विषय-वस्तु के आधार पर दिया गया है। हिन्दी पाठ मूल अंग्रेज़ी पाठ्यक्रम का अनुवाद है; किसी अंतर की स्थिति में अंग्रेज़ी मूल पाठ मान्य होगा।',
-    en: 'Source: University Geography syllabus (NEP), Year IV, Semester VII (MA Semester I): practical parts (Credit 1 each) of Advanced Geomorphology, Natural Resource Management, Climate Change and Adaptation, and Palaeogeography. The Natural Resource Management practical has no separate title in the syllabus, so its heading here describes its content. The Hindi text is a translation; where they differ, the original English syllabus applies.'
-  },
   back: {hi:'← एमए पाठ्यक्रम', en:'← MA syllabus'},
   papers: [
     ['agm', {hi:'सैद्धान्तिक प्रश्नपत्र: उच्च भू-आकृति विज्ञान', en:'Theory paper: Advanced Geomorphology'}],

@@ -218,7 +218,7 @@ function viewPractical(id){
           h('summary', null, h('span', {class:'ptitle'}, L.sylH + (c.name ? ': ' + c.name[lang] : '')), h('span', {class:'pmeta'}, L.topicsN(c.items[lang].length))),
           h('ol', {class:'units'}, c.items[lang].map(function(u, i){ return h('li', null, h('b', null, P.itemL[lang] + ' ' + (i + 1) + ': '), u); })),
           h('p', {class:'syl-note'}, c.credit[lang]),
-          ci === courses.length - 1 ? h('p', {class:'prac'}, P.note[lang]) : null);
+          ci === courses.length - 1 && P.note ? h('p', {class:'prac'}, P.note[lang]) : null);
       })];
   }
   /* Practical notes per topic (plain-text paragraphs) with their diagrams, in the chosen language. */
