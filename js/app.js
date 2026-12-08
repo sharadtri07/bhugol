@@ -235,6 +235,7 @@ function viewPractical(id){
             P.figs && P.figs[i] && D.drawFigs ? D.drawFigs(P.figs[i], lang) : null,
             h('div', {class:'topic-acts'},
               h('button', {class:'print', type:'button', 'aria-label':L.printTopicA(d[0]), onclick:function(){ printBlock(det); }}, '🖨 ' + L.printTopic),
+              D.topicPdf ? pdfButton((i + 1) + '. ' + d[0], d[0]) : null,
               h('button', {class:'close', type:'button', onclick:function(){ det.open = false; det.scrollIntoView({block:'nearest'}); }}, L.closeTopic))));
         return det;
       })];
