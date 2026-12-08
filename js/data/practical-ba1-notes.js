@@ -9,8 +9,6 @@ var K = B.FK, P = B.PRACTICAL && B.PRACTICAL.ba1;
 if (!K || !P) return;
 var t = K.t, x = K.x, p = K.p, l = K.l, a = K.a, r = K.r, c = K.c, e = K.e, F = K.F;
 
-P.notesH = {hi:'प्रायोगिक नोट्स (चित्र सहित)', en:'Practical notes (with figures)'};
-P.notesHint = {hi:'हर टॉपिक पर क्लिक करें: प्रैक्टिकल क्या है, कैसे किया जाता है और उसके चित्र।', en:'Click a topic: what the practical is, how it is done, and its figures.'};
 
 P.notes = [
 /* 1 */ {

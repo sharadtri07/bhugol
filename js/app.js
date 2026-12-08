@@ -202,19 +202,23 @@ function viewPaper(id){
 var PRAC = D.PRACTICAL || {};
 function practicalsOf(lvId, semN){ return Object.keys(PRAC).filter(function(k){ return PRAC[k].lv === lvId && PRAC[k].sem === semN; }); }
 function viewPractical(id){
-  var P = PRAC[id];
-  function part(lg){
-    return h('section', {class:'prac-page', lang:lg},
-      h('h2', {class:'title'}, P.title[lg]),
-      h('h3', {class:'sec'}, P.contH[lg]),
-      h('ol', {class:'units'}, P.items[lg].map(function(x){ return h('li', null, h('b', null, x[0]), x[1].length ? h('ul', {class:'prac-sub'}, x[1].map(function(y){ return h('li', null, y); })) : null); })),
-      h('p', {class:'syl-note'}, P.note[lg]));
+  var P = PRAC[id], L = t();
+  /* Same layout as a paper page (viewPaper): title, meta line, "Syllabus" box with numbered entries, credit and source lines. */
+  function part(){
+    var n = P.items[lang].length;
+    return [
+      h('h2', {class:'title'}, P.title[lang]),
+      h('p', {class:'small'}, P.meta[lang] + ' · ' + L.topicsN(n)),
+      h('details', {class:'paper', open:''},
+        h('summary', null, h('span', {class:'ptitle'}, L.sylH), h('span', {class:'pmeta'}, L.topicsN(n))),
+        h('ol', {class:'units'}, P.items[lang].map(function(u, i){ return h('li', null, h('b', null, P.itemL[lang] + ' ' + (i + 1) + ': '), u); })),
+        h('p', {class:'syl-note'}, P.credit[lang]),
+        h('p', {class:'prac'}, P.note[lang]))];
   }
   /* Practical notes per topic (plain-text paragraphs) with their diagrams, in the chosen language. */
   function notes(){
     if (!P.notes || !P.notes.length) return null;
-    var L = t();
-    return [h('h2', {class:'sec'}, P.notesH[lang]), h('p', {class:'small'}, P.notesHint[lang]),
+    return [h('h2', {class:'sec'}, L.notesH), h('p', {class:'small'}, L.tapTopic),
       P.notes.map(function(nt, i){
         var d = nt[lang], n = (d[0] + ' ' + d[1].join(' ')).split(/\s+/).length;
         var det = h('details', {class:'topic', id:'ptopic-' + (i + 1)},
@@ -231,7 +235,7 @@ function viewPractical(id){
   }
   put(
     h('a', {class:'back', href:'#syllabus-' + P.lv}, P.back[lang]),
-    part(lang),
+    part(),
     notes(),
     h('div', {class:'actions'},
       SYL.papers[P.paper] ? h('a', {class:'btn ghost', href:'#paper-' + P.paper}, P.paperL[lang]) : null,
