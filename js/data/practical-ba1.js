@@ -34,7 +34,6 @@ D.PRACTICAL.ba1 = {
     hi: 'स्रोत: विश्वविद्यालय का भूगोल पाठ्यक्रम (NEP), बी.ए./बी.एससी. सेमेस्टर I, भौतिक भूगोल — प्रायोगिक (क्रेडिट 1)। हिन्दी पाठ मूल अंग्रेज़ी पाठ्यक्रम का अनुवाद है; किसी अंतर की स्थिति में अंग्रेज़ी मूल पाठ मान्य होगा।',
     en: 'Source: University Geography syllabus (NEP), B.A./B.Sc. Semester I, Physical Geography: Practical (Credit 1). The Hindi text is a translation; where they differ, the original English syllabus applies.'
   },
-  srcL: {hi:'मूल पाठ्यक्रम (PDF)', en:'Original syllabus (PDF)'},
   back: {hi:'← बीए पाठ्यक्रम', en:'← BA syllabus'},
   paperL: {hi:'सैद्धान्तिक प्रश्नपत्र: भौतिक भूगोल', en:'Theory paper: Physical Geography'}
 };

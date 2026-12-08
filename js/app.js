@@ -238,8 +238,7 @@ function viewPractical(id){
     part(),
     notes(),
     h('div', {class:'actions'},
-      SYL.papers[P.paper] ? h('a', {class:'btn ghost', href:'#paper-' + P.paper}, P.paperL[lang]) : null,
-      /^https:\/\//.test(SYL.src || '') ? h('a', {class:'btn ghost', href:SYL.src, target:'_blank', rel:'noopener noreferrer'}, P.srcL[lang]) : null)
+      SYL.papers[P.paper] ? h('a', {class:'btn ghost', href:'#paper-' + P.paper}, P.paperL[lang]) : null)
   );
 }
 /* Papers whose objective questions are shown written out with only the correct answer (highlighted), instead of as a quiz: all BA and MA papers.
