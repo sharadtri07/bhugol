@@ -185,7 +185,7 @@ function viewPaper(id){
       p.u[lang].length ? h('ol', {class:'units'}, p.u[lang].map(function(u, i){ return h('li', null, h('b', null, L.unit + ' ' + roman[i] + ': '), u); })) : null,
       p.note ? h('p', {class:'syl-note'}, p.note[lang]) : null,
       p.pr ? h('p', {class:'prac'}, (old ? '' : L.prac) + p.pr[lang]) : null,
-      Object.keys(PRAC).filter(function(k){ return PRAC[k].paper === id; }).map(function(k){ return h('p', {class:'prac prac-link'}, h('a', {href:'#practical-' + k}, PRAC[k].link[lang])); })),
+      Object.keys(PRAC).filter(function(k){ return pracPapers(PRAC[k]).some(function(x){ return x[0] === id; }); }).map(function(k){ return h('p', {class:'prac prac-link'}, h('a', {href:'#practical-' + k}, PRAC[k].link[lang])); })),
     TOPICS[id] ? topicNotes(id) : b && b.notes[lang].length ? [h('h2', {class:'sec'}, L.notesH), h('article', {class:'note'}, b.notes[lang].map(function(s){
       return [h('h3', null, s[0])].concat(s[1].split('\n').map(function(x){ return h('p', null, x); }));
     }))] : old ? null : h('p', {class:'syl-note'}, b ? L.soonQuiz(b.q.length) : L.soonLong),
@@ -200,20 +200,26 @@ function viewPaper(id){
 }
 /* Practical syllabus page (#practical-<id>): shows only the language chosen with the language button. Text only. */
 var PRAC = D.PRACTICAL || {};
+/* Theory papers a practical page belongs to: [[paperId, {hi,en} button label], ...] */
+function pracPapers(P){ return P.papers || (P.paper ? [[P.paper, P.paperL]] : []); }
 function practicalsOf(lvId, semN){ return Object.keys(PRAC).filter(function(k){ return PRAC[k].lv === lvId && PRAC[k].sem === semN; }); }
 function viewPractical(id){
   var P = PRAC[id], L = t();
-  /* Same layout as a paper page (viewPaper): title, meta line, "Syllabus" box with numbered entries, credit and source lines. */
+  /* Same layout as a paper page (viewPaper): title, meta line, then one "Syllabus" box per practical course
+   * (numbered entries, credit line); the source note goes in the last box. */
+  var courses = P.courses || [{items:P.items, credit:P.credit}];
   function part(){
-    var n = P.items[lang].length;
+    var n = courses.reduce(function(s, c){ return s + c.items[lang].length; }, 0);
     return [
       h('h2', {class:'title'}, P.title[lang]),
       h('p', {class:'small'}, P.meta[lang] + ' · ' + L.topicsN(n)),
-      h('details', {class:'paper', open:''},
-        h('summary', null, h('span', {class:'ptitle'}, L.sylH), h('span', {class:'pmeta'}, L.topicsN(n))),
-        h('ol', {class:'units'}, P.items[lang].map(function(u, i){ return h('li', null, h('b', null, P.itemL[lang] + ' ' + (i + 1) + ': '), u); })),
-        h('p', {class:'syl-note'}, P.credit[lang]),
-        h('p', {class:'prac'}, P.note[lang]))];
+      courses.map(function(c, ci){
+        return h('details', {class:'paper', open:''},
+          h('summary', null, h('span', {class:'ptitle'}, L.sylH + (c.name ? ': ' + c.name[lang] : '')), h('span', {class:'pmeta'}, L.topicsN(c.items[lang].length))),
+          h('ol', {class:'units'}, c.items[lang].map(function(u, i){ return h('li', null, h('b', null, P.itemL[lang] + ' ' + (i + 1) + ': '), u); })),
+          h('p', {class:'syl-note'}, c.credit[lang]),
+          ci === courses.length - 1 ? h('p', {class:'prac'}, P.note[lang]) : null);
+      })];
   }
   /* Practical notes per topic (plain-text paragraphs) with their diagrams, in the chosen language. */
   function notes(){
@@ -238,7 +244,7 @@ function viewPractical(id){
     part(),
     notes(),
     h('div', {class:'actions'},
-      SYL.papers[P.paper] ? h('a', {class:'btn ghost', href:'#paper-' + P.paper}, P.paperL[lang]) : null)
+      pracPapers(P).filter(function(x){ return SYL.papers[x[0]]; }).map(function(x){ return h('a', {class:'btn ghost', href:'#paper-' + x[0]}, x[1][lang]); }))
   );
 }
 /* Papers whose objective questions are shown written out with only the correct answer (highlighted), instead of as a quiz: all BA and MA papers.

@@ -66,7 +66,7 @@ BHUGOL.T = {
     oldTag:'Old syllabus (before 2025-26)',
     oldNote:'This is a unit-wise summary of the old syllabus in force before session 2025-26, for students studying or taking exams under the old course. Original documents:',
     soonQuiz:function(n){return 'Detailed notes for this paper will be added soon. For now, prepare from the unit-wise syllabus above and take the ' + n + '-question quiz below.';}, sylH:'Syllabus', notesH:'Notes',
-    unitsN:function(n){return n + ' units';}, topicsN:function(n){return n + ' topics';},
+    unitsN:function(n){return n + ' units';}, topicsN:function(n){return n + (n === 1 ? ' topic' : ' topics');},
     tapTopic:'Tap a topic to open its notes.', closeTopic:'Close topic', printTopic:'Print', printTopicA:function(s){ return 'Print this topic: ' + s; }, pdfTopic:'Download PDF', pdfTopicA:function(s){ return 'Download this topic as PDF: ' + s; }, pdfBusy:'Making PDF…', pdfDone:'PDF downloaded.', pdfFail:'Could not make the PDF. Please try again, or use Print and choose Save as PDF.',
     soonLong:'Detailed notes and questions for this paper will be added soon. Until then, prepare from the unit-wise syllabus above.',
     resetSure:'Sure? Tap again', resetDone:'Progress cleared.', linkCopied:'Link copied.'
