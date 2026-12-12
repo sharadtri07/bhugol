@@ -100,6 +100,12 @@ details.topic .print,details.qblock .print{font:inherit;font-size:.9rem;font-wei
 details.topic .print:hover,details.qblock .print:hover{background:color-mix(in srgb,var(--river) 10%,var(--surface))}
 details.topic .print:focus-visible,details.topic .close:focus-visible,details.qblock .print:focus-visible,details.qblock .close:focus-visible{outline:2px solid var(--river);outline-offset:3px}
 .print-src{display:none}
+/* संदर्भ: टॉपिक के नीचे और पेपर के अंत में */
+.refs{margin:18px 0 8px;padding:10px 14px;border-left:3px solid var(--river);background:color-mix(in srgb,var(--river) 5%,var(--surface));border-radius:4px;font-size:.88rem}
+.refs h4{margin:0 0 6px;font-size:.95rem}
+.refs ol{margin:0;padding-left:1.4em}
+.refs li{margin:.25em 0;overflow-wrap:anywhere}
+.refs-page{font-size:.92rem}
 details.topic .print:disabled,details.qblock .print:disabled{opacity:.7;cursor:progress}
 .pdf-msg{font-size:.85rem;color:var(--muted)}
 .pdf-msg:empty{display:none}

@@ -158,6 +158,13 @@ D.topicPdf = function(o){
         return;
       }
       if (el.classList.contains('print-src')){ items.push({k:'src', t:el.textContent}); return; }
+      /* संदर्भ-सूची: शीर्षक, फिर हर संदर्भ क्रमांक के साथ */
+      if (el.classList.contains('refs')){
+        var rh = el.querySelector('h4');
+        if (rh) items.push({k:'cap', t:rh.textContent});
+        [].forEach.call(el.querySelectorAll('li'), function(li, i){ items.push({k:'note', t:(i + 1) + '. ' + li.textContent}); });
+        return;
+      }
       if (el.tagName === 'P'){ items.push({k:'p', t:el.textContent}); return; }
       if (el.tagName === 'FIGURE'){
         var cap = el.querySelector('figcaption');

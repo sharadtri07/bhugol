@@ -189,6 +189,7 @@ function viewPaper(id){
     TOPICS[id] ? topicNotes(id) : b && b.notes[lang].length ? [h('h2', {class:'sec'}, L.notesH), h('article', {class:'note'}, b.notes[lang].map(function(s){
       return [h('h3', null, s[0])].concat(s[1].split('\n').map(function(x){ return h('p', null, x); }));
     }))] : old ? null : h('p', {class:'syl-note'}, b ? L.soonQuiz(b.q.length) : L.soonLong),
+    TOPICS[id] && D.REFS && D.REFS.papers ? pageRefs(D.REFS.papers[id]) : null,
     (b && QA_LIST[id]) || (D.WQ && D.WQ[id]) ? h('h2', {class:'sec'}, L.qbH) : null,
     (b && QA_LIST[id]) || (D.WQ && D.WQ[id]) ? h('p', {class:'small'}, L.qbHint) : null,
     b && QA_LIST[id] ? qaList(b, p[lang]) : null,
@@ -233,6 +234,7 @@ function viewPractical(id){
             h('p', {class:'print-src'}, 'भूगोल अध्ययन | Geography Study · ' + P.title[lang]),
             d[1].map(function(x){ return h('p', null, x); }),
             P.figs && P.figs[i] && D.drawFigs ? D.drawFigs(P.figs[i], lang) : null,
+            topicRefs(nt.en && nt.en[1].join('\n')),
             h('div', {class:'topic-acts'},
               h('button', {class:'print', type:'button', 'aria-label':L.printTopicA(d[0]), onclick:function(){ printBlock(det); }}, '🖨 ' + L.printTopic),
               D.topicPdf ? pdfButton((i + 1) + '. ' + d[0], d[0]) : null,
@@ -244,6 +246,7 @@ function viewPractical(id){
     h('a', {class:'back', href:'#syllabus-' + P.lv}, P.back[lang]),
     part(),
     notes(),
+    D.REFS && D.REFS.practical ? pageRefs(D.REFS.practical[id]) : null,
     h('div', {class:'actions'},
       pracPapers(P).filter(function(x){ return SYL.papers[x[0]]; }).map(function(x){ return h('a', {class:'btn ghost', href:'#paper-' + x[0]}, x[1][lang]); }))
   );
@@ -317,6 +320,18 @@ function pdfButton(title, name, box){
   }}, '⬇ ' + L.pdfTopic);
   return [btn, msg];
 }
+/* References (js/data/references.js): works cited in one topic, and the standard texts of a paper or practical page. */
+function refList(keys, title, cls){
+  var W = D.REFS && D.REFS.works;
+  keys = (keys || []).filter(function(k){ return W && W[k]; });
+  if (!keys.length) return null;
+  return h('div', {class:'refs' + (cls ? ' ' + cls : '')}, h('h4', null, title), h('ol', null, keys.map(function(k){ return h('li', null, W[k]); })));
+}
+function topicRefs(enText){ var L = t(); return D.refsFor ? refList(D.refsFor(enText), L.refsTopic) : null; }
+function pageRefs(keys){
+  var L = t(); if (!keys || !keys.length) return null;
+  return [h('h2', {class:'sec'}, L.refsH), h('p', {class:'small'}, L.refsNote), refList(keys, L.refsBooks, 'refs-page')];
+}
 function topicNotes(id){
   var L = t(), list = TOPICS[id], roman = ['I','II','III','IV','V'], out = [h('h2', {class:'sec'}, L.notesH), h('p', {class:'small'}, L.tapTopic)], last = -1;
   list.forEach(function(tp, i){
@@ -329,6 +344,7 @@ function topicNotes(id){
         d[1].split('\n').map(function(p){ return h('p', null, p); }),
         D.MAPS && D.MAPS[id] && D.MAPS[id][i] && D.drawMap ? D.drawMap(D.MAPS[id][i], lang) : null,
         D.FIGS && D.FIGS[id] && D.FIGS[id][i] && D.drawFigs ? D.drawFigs(D.FIGS[id][i], lang) : null,
+        topicRefs(tp.en && tp.en[1]),
         h('div', {class:'topic-acts'},
           h('button', {class:'print', type:'button', 'aria-label':L.printTopicA(d[0]), onclick:function(){ printBlock(det); }}, '🖨 ' + L.printTopic),
           D.topicPdf ? pdfButton((i + 1) + '. ' + d[0], d[0]) : null,

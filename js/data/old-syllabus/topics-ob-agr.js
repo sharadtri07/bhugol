@@ -58,7 +58,7 @@ An approach is a viewpoint or method of studying a subject. Many approaches have
 4. Behavioural approach: decisions are made by farmers, and they depend not only on profit or physical conditions but on perception, knowledge, experience, ability to bear risk, tradition, education, age, caste and social values. Julian Wolpert (1964, a study of Swedish farmers) showed that farmers make "satisficing" rather than profit-maximising decisions. Innovation diffusion (Hägerstrand)—e.g. the gradual spread of Green Revolution seeds among farmers—is also understood this way.
 5. Systems approach: farming is seen as a system of inputs (land, water, seed, labour, capital, fertiliser, energy), processes (ploughing, sowing, irrigating, harvesting) and outputs (crops, animal products, income), all interlinked and influenced by the external environment (markets, policy, climate). It reveals how the whole system works, including feedback.
 6. Ecological approach: farming is treated as an agro-ecosystem in which crops, animals, soil, water, pests and people are linked by flows of energy and nutrients. It focuses on soil erosion, groundwater depletion, overuse of chemicals and loss of biodiversity, and supports sustainable farming (organic and natural farming).
-7. Economic/locational approach: farming is viewed in terms of markets, costs, economic rent and distance—as in von Thünen's model.
+7. Economic/locational approach: farming is viewed in terms of markets, costs, economic rent and distance—as in von Thünen's model (von Thünen, 1826).
 8. Newer approaches: (a) political economy—the influence of world markets, agribusiness MNCs, subsidies and land relations; (b) agri-food systems—the whole chain "from farm to plate"; (c) gender—the role of women in farming; (d) geospatial—crop mapping and yield estimation by remote sensing and GIS.
 Conclusion: no single approach is complete. To understand the hill farming of Uttarakhand, for example, one needs the regional (area characteristics), ecological (slopes, soil erosion), behavioural (out-migration of youth, farmers' perceptions) and systems (inputs and outputs) approaches together—an integrated approach.
 `);
@@ -348,7 +348,7 @@ R = E(p − a) − Efk
 5. पंचम वलय—तीन-खेत प्रणाली (Three-Field System): अनाज, चारा और परती का चक्र—विस्तृत खेती।
 6. षष्ठ वलय—पशुपालन (Ranching/Livestock): सबसे दूर—मांस, ऊन, पनीर, मक्खन (जो हल्के और टिकाऊ हैं, या पशु स्वयं चलकर बाज़ार जा सकते हैं)।
 इसके बाहर निर्जन वन (‘वाइल्डरनेस’)।
-संशोधन (थ्यूनेन द्वारा स्वयं): (1) नौगम्य नदी जोड़ने पर—सस्ते परिवहन के कारण वलय नदी के साथ लंबे होकर ‘पट्टियों’ में बदल जाते हैं; (2) दूसरा छोटा नगर (उप-बाज़ार) जोड़ने पर—उसके चारों ओर छोटे वलय बनते हैं।
+संशोधन (थ्यूनेन द्वारा स्वयं): (1) नौगम्य नदी जोड़ने पर—सस्ते परिवहन के कारण वलय नदी के साथ लंबे होकर ‘पट्टियों’ में बदल जाते हैं; (2) दूसरा छोटा नगर (उप-बाज़ार) जोड़ने पर—उसके चारों ओर छोटे वलय बनते हैं (von Thünen, 1826)।
 आधुनिक संशोधन एवं परीक्षण:
 • ओ. जोनासन (1925)—यूरोप के महाद्वीपीय पैमाने पर वलय (उत्तर-पश्चिम यूरोप के औद्योगिक केंद्र के चारों ओर)।
 • माइकल चिशोम (‘रूरल सेटलमेंट एंड लैंड यूज़’, 1962)—गाँव और खेत के स्तर पर दूरी के साथ गहनता घटने के प्रमाण (भारत, यूरोप)।
@@ -586,7 +586,7 @@ t(4, 'विश्व कृषि प्रतिरूप: जीविका 
 (ख) चलवासी पशुचारण: सहारा, अरब, मध्य एशिया, मंगोलिया, पूर्वी अफ़्रीका (मसाई), टुंड्रा (सामी, रेनडियर)—जल और चारे की खोज में पशुओं के साथ प्रवास; ऋतु-प्रवास (ट्रांसह्यूमन्स—हिमालय के गद्दी, बकरवाल, गुज्जर)। संख्या घट रही है।
 (ग) गहन जीविका कृषि: मानसूनी एशिया के घने बसे क्षेत्र—भारत, बांग्लादेश, चीन, जापान (पहले), इंडोनेशिया, वियतनाम। छोटे खेत, अत्यधिक मानव श्रम, खाद और सिंचाई का प्रयोग, एक वर्ष में दो-तीन फ़सलें, प्रति हेक्टेयर उत्पादन अधिक पर प्रति श्रमिक उत्पादन कम। दो प्रकार—धान-प्रधान (आर्द्र क्षेत्र, डेल्टा) और धान-रहित (गेहूँ, ज्वार, सोयाबीन—उत्तरी चीन, उत्तर-पश्चिम भारत, मंचूरिया)।
 2. व्यापारिक कृषि (Commercial Agriculture):
-(क) व्यापारिक अनाज कृषि: शीतोष्ण घास के मैदान—उत्तरी अमेरिका के प्रेयरी, यूरेशिया के स्टेपी (रूस, यूक्रेन, कज़ाख़स्तान), अर्जेंटीना के पम्पास, ऑस्ट्रेलिया के डाउन्स, न्यूज़ीलैंड के कैंटरबरी मैदान। विशेषताएँ—विशाल फ़ार्म (सैकड़ों-हज़ारों हेक्टेयर), अत्यधिक मशीनीकरण (कंबाइन हार्वेस्टर), कम जनसंख्या, विस्तृत खेती, प्रति हेक्टेयर उपज मध्यम पर प्रति श्रमिक उपज बहुत अधिक, गेहूँ प्रमुख फ़सल, निर्यात-उन्मुख; विश्व के ‘अन्न भंडार’।
+(क) व्यापारिक अनाज कृषि: शीतोष्ण घास के मैदान—उत्तरी अमेरिका के प्रेयरी, यूरेशिया के स्टेपी (रूस, यूक्रेन, कज़ाख़स्तान), अर्जेंटीना के पम्पास, ऑस्ट्रेलिया के डाउन्स, न्यूज़ीलैंड के कैंटरबरी मैदान। विशेषताएँ—विशाल फ़ार्म (सैकड़ों-हज़ारों हेक्टेयर), अत्यधिक मशीनीकरण (कंबाइन हार्वेस्टर), कम जनसंख्या, विस्तृत खेती, प्रति हेक्टेयर उपज मध्यम पर प्रति श्रमिक उपज बहुत अधिक, गेहूँ प्रमुख फ़सल, निर्यात-उन्मुख; विश्व के ‘अन्न भंडार’ (Harvey, 1973)।
 (ख) व्यापारिक पशुपालन (रैंचिंग): अमेरिका, अर्जेंटीना, ब्राज़ील, ऑस्ट्रेलिया, न्यूज़ीलैंड, दक्षिण अफ़्रीका—विशाल चरागाहों पर बाड़ लगे रैंच; वैज्ञानिक पशु प्रजनन; मांस, ऊन, खाल का निर्यात; प्रशीतित जहाज़ों (1880 के बाद) ने इसे संभव बनाया।
 (ग) व्यापारिक दुग्ध कृषि और बाज़ार बागवानी—बड़े नगरों के निकट (अगले टॉपिक में मिश्रित कृषि के साथ)।
 3. बागानी कृषि (Plantation Agriculture):
