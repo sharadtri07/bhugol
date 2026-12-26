@@ -81,6 +81,77 @@ function startQuiz(scope){
   if (location.hash !== '#quiz') location.hash = 'quiz'; else render();
 }
 
+/* A level with its own unit-wise syllabus instead of semesters (NET): one closed box per unit, topics inside.
+ * Topics of a unit that has study notes (BHUGOL.NET_NOTES[unit]) link to its page: #net-<unit> or #net-<unit>-<topic>, both from 1. */
+var ROM = ['I','II','III','IV','V','VI','VII','VIII','IX','X'];
+function netItems(u){ return u.parts.reduce(function(s, p){ return s.concat(p.items); }, []); }
+function netRoute(raw){
+  var m = /^net-(\d+)(?:-(\d+))?$/.exec(raw), lv = SYL.levels.filter(function(x){ return x.id === 'net'; })[0];
+  return m && lv && lv.units[m[1] - 1] && D.NET_NOTES && D.NET_NOTES[m[1] - 1] ? {lv:lv, u:m[1] - 1, topic:m[2] ? +m[2] : 0} : null;
+}
+function unitSyllabus(lv){
+  var L = t();
+  return [h('h2', {class:'title'}, lv.title[lang]),
+    h('p', {class:'small'}, lv.meta[lang] + ' · ' + L.unitsN(lv.units.length)),
+    lv.units.map(function(u, i){
+      var n = netItems(u).length, k = 0, notes = D.NET_NOTES && D.NET_NOTES[i];
+      return h('details', {class:'paper'},
+        h('summary', null, h('span', {class:'ptitle'}, L.unit + ' ' + ROM[i] + ': ' + u[lang]), h('span', {class:'pmeta'}, L.topicsN(n))),
+        u.parts.map(function(p){
+          return [p[lang] ? h('h3', {class:'unit-part'}, p[lang]) : null,
+            h('ol', {class:'unit-topics'}, p.items.map(function(x){
+              var name = x[lang === 'hi' ? 0 : 1]; k++;
+              return h('li', null, notes && notes[k - 1] ? h('a', {href:'#net-' + (i + 1) + '-' + k}, name) : name);
+            }))];
+        }),
+        notes ? h('p', {class:'prac prac-link'}, h('a', {href:'#net-' + (i + 1)}, L.netNotes + ' →')) : null);
+    }),
+    h('p', {class:'syl-note'}, lv.note[lang] + ' ', h('a', {href:lv.src.url, target:'_blank', rel:'noopener noreferrer'}, lv.src[lang]))];
+}
+/* Note text with light marks: "## " sub-heading, "- " or "1. " list, "| a | b |" table (first row = header); anything else is a paragraph. */
+function richText(s){
+  var out = [], list = null, rows = null;
+  function cells(x, tag){ return h('tr', null, x.replace(/^\||\|$/g, '').split('|').map(function(y){ return h(tag, tag === 'th' ? {scope:'col'} : null, y.trim()); })); }
+  s.split('\n').forEach(function(x){
+    var li = /^(-|\d+\.) (.*)$/.exec(x), tag = li && (li[1] === '-' ? 'UL' : 'OL');
+    if (!li) list = null;
+    if (x.charAt(0) !== '|') rows = null;
+    if (li){ if (!list || list.tagName !== tag) out.push(list = h(tag.toLowerCase())); list.append(h('li', null, li[2])); }
+    else if (x.charAt(0) === '|'){
+      if (rows) rows.append(cells(x, 'td'));
+      else { rows = h('tbody'); out.push(h('div', {class:'tbl', tabindex:'0'}, h('table', null, h('thead', null, cells(x, 'th')), rows))); }
+    }
+    else if (x.slice(0, 3) === '## ') out.push(h('h4', null, x.slice(3)));
+    else out.push(h('p', null, x));
+  });
+  return out;
+}
+/* NET unit page: study notes per topic with figures, print and PDF (same block layout as topicNotes). */
+function viewNet(rt){
+  var L = t(), u = rt.lv.units[rt.u], items = netItems(u), notes = D.NET_NOTES[rt.u], figs = (D.NET_FIGS || {})[rt.u] || [], maps = (D.NET_MAPS || {})[rt.u] || {};
+  var unitName = L.unit + ' ' + ROM[rt.u] + ': ' + u[lang];
+  put(h('a', {class:'back', href:'#syllabus-net'}, L.netBack), h('h2', {class:'title'}, unitName),
+    h('p', {class:'small'}, 'UGC NET · ' + rt.lv.meta[lang] + ' · ' + L.topicsN(items.length)),
+    h('h2', {class:'sec'}, L.notesH), h('p', {class:'small'}, L.tapTopic),
+    items.map(function(it, i){
+      if (!notes[i]) return null;
+      var name = it[lang === 'hi' ? 0 : 1], body = notes[i][lang], n = body.replace(/[|#]/g, ' ').split(/\s+/).length;
+      var det = h('details', {class:'topic', id:'topic-' + (i + 1)},
+        h('summary', null, h('span', {class:'tn'}, String(i + 1)), h('span', {class:'tt'}, name), h('span', {class:'tw'}, L.words(Math.round(n / 10) * 10))),
+        h('article', {class:'note rich'},
+          h('p', {class:'print-src'}, 'भूगोल अध्ययन | Geography Study · UGC NET · ' + unitName),
+          richText(body),
+          maps[i] && D.drawMap ? D.drawMap(maps[i], lang) : null,
+          figs[i] && D.drawFigs ? D.drawFigs(figs[i], lang) : null,
+          topicRefs(notes[i].en),
+          h('div', {class:'topic-acts'},
+            h('button', {class:'print', type:'button', 'aria-label':L.printTopicA(name), onclick:function(){ printBlock(det); }}, '🖨 ' + L.printTopic),
+            D.topicPdf ? pdfButton((i + 1) + '. ' + name, name) : null,
+            h('button', {class:'close', type:'button', onclick:function(){ det.open = false; det.scrollIntoView({block:'nearest'}); }}, L.closeTopic))));
+      if (rt.topic === i + 1) det.open = true;
+      return det;
+    }));
+}
 function viewHome(){
   var L = t();
   var msg = h('p', {class:'flash', role:'status'});
@@ -96,6 +167,7 @@ function viewHome(){
         var el = document.getElementById('papers'); if (el) el.scrollIntoView();
       }}, x[lang]);
     })),
+    lv.units ? unitSyllabus(lv) : null,
     lv.sems.map(function(sm){
       return [h('h3', {class:'sem'}, semName(sm)),
         sm.missing ? h('p', {class:'syl-note'}, lv.missingNote[lang]) : null,
@@ -441,11 +513,16 @@ function render(scrollTop){
   if (raw.indexOf('paper-') === 0 && SYL.papers[raw.slice(6)] && PLACE[raw.slice(6)]) viewPaper(raw.slice(6));
   else if (raw.indexOf('notes-') === 0 && PAPER_OF[raw.slice(6)]) viewPaper(PAPER_OF[raw.slice(6)]);
   else if (raw.indexOf('practical-') === 0 && PRAC.hasOwnProperty(raw.slice(10))) viewPractical(raw.slice(10));
+  else if (netRoute(raw)) viewNet(netRoute(raw));
   else if (raw.indexOf('syllabus-') === 0){ curLv = raw.slice(9); viewHome(); }
   else if (raw === 'quiz'){ if (!quiz) viewSetup(); else if (quiz.done) viewResult(); else viewQuestion(); }
   else viewHome();
   document.body.classList.toggle('wide', !!app.querySelector('.hero'));
-  if (scrollTop !== false) window.scrollTo(0, 0);
+  if (scrollTop !== false){
+    window.scrollTo(0, 0);
+    var nt = netRoute(raw), el = nt && nt.topic && document.getElementById('topic-' + nt.topic);
+    if (el) el.scrollIntoView();
+  }
 }
 document.getElementById('langbtn').addEventListener('click', function(){ lang = lang === 'hi' ? 'en' : 'hi'; render(false); });
 window.addEventListener('hashchange', function(){ render(); });

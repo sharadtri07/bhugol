@@ -93,6 +93,21 @@ Pager.prototype.text = function(t, font, color, lh, indent, before){
     self.y += lh; ctx.fillText(ln, M + (indent || 0), self.y - Math.round(lh * 0.28));
   });
 };
+/* तालिका की एक पंक्ति: बराबर चौड़े खाने */
+Pager.prototype.row = function(cells, head){
+  var w = CW / cells.length, pad = 10, f = (head ? '700' : '400') + ' 22px Mukta, "Nirmala UI", "Noto Sans Devanagari", sans-serif', self = this;
+  this.ctx.font = f;
+  var ls = cells.map(function(t){ return wrap(self.ctx, t, w - 2 * pad); }), ht = Math.max.apply(null, ls.map(function(x){ return x.length; })) * 32 + 16;
+  if (head) this.y += 10;
+  this.room(head ? ht + 80 : ht);
+  var c = this.ctx, y = this.y; c.font = f; c.strokeStyle = '#999'; c.lineWidth = 1;
+  ls.forEach(function(x, i){
+    if (head){ c.fillStyle = '#e3eeec'; c.fillRect(M + i * w, y, w, ht); }
+    c.strokeRect(M + i * w, y, w, ht); c.fillStyle = '#111';
+    x.forEach(function(t, j){ c.fillText(t, M + i * w + pad, y + 8 + 32 * (j + 1) - 9); });
+  });
+  this.y += ht;
+};
 Pager.prototype.rule = function(){ this.y += 10; var c = this.ctx; c.strokeStyle = '#bbb'; c.lineWidth = 1.5; c.beginPath(); c.moveTo(M, this.y); c.lineTo(PW - M, this.y); c.stroke(); this.y += 14; };
 function fit(w, h){
   var s = Math.min(CW / w, 1.5), dw = w * s, dh = h * s, max = PH - 100 - M - 40;
@@ -166,6 +181,16 @@ D.topicPdf = function(o){
         return;
       }
       if (el.tagName === 'P'){ items.push({k:'p', t:el.textContent}); return; }
+      /* NET नोट्स: उपशीर्षक, सूची, तालिका */
+      if (el.tagName === 'H4'){ items.push({k:'h', t:el.textContent}); return; }
+      if (el.tagName === 'UL' || el.tagName === 'OL'){
+        [].forEach.call(el.children, function(li, i){ items.push({k:'b', t:(el.tagName === 'OL' ? (i + 1) + '. ' : '• ') + li.textContent}); });
+        return;
+      }
+      if (el.classList.contains('tbl')){
+        [].forEach.call(el.querySelectorAll('tr'), function(tr, i){ items.push({k:'row', head:!i, c:[].map.call(tr.children, function(c){ return c.textContent; })}); });
+        return;
+      }
       if (el.tagName === 'FIGURE'){
         var cap = el.querySelector('figcaption');
         if (cap) items.push({k:'cap', t:cap.textContent});
@@ -188,6 +213,9 @@ D.topicPdf = function(o){
         var head = it.t.length < 90 && /[:：]\s*$/.test(it.t);
         P.text(it.t, head ? BOLD : BODY, '#111', LH, 0, head ? 14 : 8);
       }
+      else if (it.k === 'h'){ P.room(LH * 3 + 22); P.text(it.t, BOLD, '#17545b', LH, 0, 20); }
+      else if (it.k === 'b') P.text(it.t, BODY, '#111', LH, 24, 2);
+      else if (it.k === 'row') P.row(it.c, it.head);
       else if (it.k === 'cap'){
         /* शीर्षक अपने चित्र के साथ ही रहे: चित्र जितनी जगह न हो तो नया पन्ना */
         var nx = items[idx + 1], need = LH * 2 + (nx && nx.k === 'svg' ? fit(nx.s.w, nx.s.h)[1] + 12 : LH * 2);

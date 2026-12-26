@@ -81,6 +81,20 @@ details.paper[open]>summary{border-bottom:1px solid var(--line)}
 .units{margin:10px 14px 6px;padding-left:0;list-style:none}
 .units li{margin-bottom:8px}
 .units b{color:var(--ochre);font-weight:600}
+.unit-part{font-size:1rem;margin:14px 14px 0;color:var(--ochre)}
+.unit-topics{margin:10px 14px 12px;padding-left:1.9em}
+.unit-topics li{margin-bottom:6px;overflow-wrap:break-word}
+.unit-topics a{color:var(--river)}
+details.topic{scroll-margin-top:72px}
+/* NET नोट्स: उपशीर्षक, सूची, तालिका */
+.rich h4{font-size:1.1rem;margin:1.4em 0 .4em;color:var(--river)}
+.rich>ul,.rich>ol{margin:0 0 .9em;padding-left:1.4em}
+.rich>ul li,.rich>ol li{margin-bottom:.3em}
+.rich .tbl{overflow-x:auto;margin:.4em 0 1.1em}
+.rich table{border-collapse:collapse;width:100%;font-size:.94rem;line-height:1.5}
+.rich th,.rich td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top;min-width:6.5em}
+.rich th{background:color-mix(in srgb,var(--river) 10%,var(--surface));font-weight:700}
+.rich tr{break-inside:avoid}
 .unit-h{font-size:1.15rem;margin:22px 0 8px;color:var(--muted)}
 details.topic{border-top:1px solid var(--line)}
 details.topic:last-of-type{border-bottom:1px solid var(--line)}
