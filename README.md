@@ -34,6 +34,12 @@ js/data/net-syllabus/net-u1-figs.js  NET इकाई 1 के चित्र �
 js/data/net-syllabus/net-u2-notes-1/2.js  NET इकाई 2 (जलवायु विज्ञान) के 10 टॉपिक के अध्ययन नोट्स (पेज #net-2)
 js/data/net-syllabus/net-u2-mcq.js  NET इकाई 2 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न
 js/data/net-syllabus/net-u2-figs.js  NET इकाई 2 के चित्र (ENSO नया, बाकी साइट के पुराने सेट से)
+js/data/net-syllabus/net-u3-notes-1/2.js  NET इकाई 3 (समुद्र विज्ञान) के 7 टॉपिक के अध्ययन नोट्स (पेज #net-3)
+js/data/net-syllabus/net-u3-mcq.js  NET इकाई 3 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न
+js/data/net-syllabus/net-u3-figs.js  NET इकाई 3 के चित्र
+js/data/net-syllabus/net-u4-notes-1/2.js  NET इकाई 4 (पर्यावरण भूगोल) के 10 टॉपिक के अध्ययन नोट्स (पेज #net-4)
+js/data/net-syllabus/net-u4-mcq.js  NET इकाई 4 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न
+js/data/net-syllabus/net-u4-figs.js  NET इकाई 4 के चित्र
 js/data/references.js      संदर्भ: विद्वानों के मूल ग्रंथ (टॉपिक के नीचे अपने-आप) और हर पेपर की मानक पाठ्यपुस्तकें
 js/data/topics.js          टॉपिक-वार नोट्स: भौतिक भूगोल, भू-आकृति विज्ञान, मानव भूगोल
 js/data/topics-ukd.js      टॉपिक-वार नोट्स: उत्तराखंड की सामाजिक एवं सांस्कृतिक विविधता (18)
