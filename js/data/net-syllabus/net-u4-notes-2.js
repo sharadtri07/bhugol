@@ -1,11 +1,12 @@
-/* NET इकाई 4 (पर्यावरण भूगोल): अध्ययन नोट्स, टॉपिक 6–10। मौलिक लेखन; हर टॉपिक हर भाषा में लगभग 700 शब्द।
+/* NET इकाई 4 (पर्यावरण भूगोल): अध्ययन नोट्स, टॉपिक 6–10। मौलिक लेखन; हर टॉपिक हर भाषा में 50–100 शब्द का परिचय और उसके बाद अधिकतम 700 शब्द।
  * चिह्न और बनावट net-u1-notes-1.js जैसी: BHUGOL.NET_NOTES[इकाई-क्रम][टॉपिक-क्रम] = {hi, en}; क्रम net.js के items जैसा। */
 window.BHUGOL = window.BHUGOL || {};
 BHUGOL.NET_NOTES = BHUGOL.NET_NOTES || {};
 BHUGOL.NET_NOTES[3] = (BHUGOL.NET_NOTES[3] || []).concat([
 
 /* 6. पर्यावरणीय नैतिकता एवं गहन पारिस्थितिकी */
-{hi:`पर्यावरणीय नैतिकता यह पूछती है कि प्रकृति के प्रति मनुष्य का कर्तव्य क्या है और क्यों। विज्ञान बता सकता है कि वन कटने से क्या होगा; वन काटना उचित है या नहीं, यह मूल्य का प्रश्न है। बीसवीं सदी के उत्तरार्ध में यह दर्शन की एक अलग शाखा बनी।
+{hi:`## परिचय
+पर्यावरणीय नैतिकता यह पूछती है कि प्रकृति के प्रति मनुष्य का कर्तव्य क्या है और क्यों। विज्ञान बता सकता है कि वन कटने से क्या होगा; वन काटना उचित है या नहीं, यह मूल्य का प्रश्न है। क्या पेड़ केवल इसलिए मूल्यवान है कि वह लकड़ी देता है, या अपने होने मात्र से भी? इसी प्रश्न के अलग-अलग उत्तरों से अलग-अलग विचारधाराएँ बनीं, जिनमें गहन पारिस्थितिकी सबसे चर्चित है। बीसवीं सदी के उत्तरार्ध में यह दर्शन की एक अलग शाखा बनी।
 ## दो प्रकार के मूल्य
 - साधन मूल्य: किसी वस्तु का मूल्य इसलिए कि वह किसी के काम आती है, जैसे लकड़ी के लिए वृक्ष।
 - आंतरिक मूल्य: अपने अस्तित्व के कारण मूल्य, चाहे वह मनुष्य के काम आए या नहीं।
@@ -43,7 +44,8 @@ BHUGOL.NET_NOTES[3] = (BHUGOL.NET_NOTES[3] || []).concat([
 ## अभ्यास
 प्रश्न 1. ‘बाघ को बचाओ, क्योंकि पर्यटन से आय होती है’ किस मूल्य का तर्क है? उत्तर: साधन मूल्य का।
 प्रश्न 2. गुहा की मुख्य आपत्ति क्या है? उत्तर: निर्जन संरक्षण स्थानीय गरीबों की जीविका और अधिकार की अनदेखी करता है।`,
-en:`Environmental ethics asks what duty people owe to nature, and why. Science can tell what will follow if a forest is cut; whether it is right to cut it is a question of value. It became a separate branch of philosophy in the later twentieth century.
+en:`## Introduction
+Environmental ethics asks what duty people owe to nature, and why. Science can tell what will follow if a forest is cut; whether it is right to cut it is a question of value. Is a tree valuable only because it gives timber, or also simply because it exists? Different answers to this question have produced different schools of thought, of which deep ecology is the most discussed. The subject became a separate branch of philosophy in the later twentieth century.
 ## Two kinds of value
 - Instrumental value: a thing is valued because it is of use to someone, as a tree for its timber.
 - Intrinsic value: value because of its own existence, whether or not it is of use to people.
@@ -83,7 +85,8 @@ Question 1. ‘Save the tiger, because tourism brings income’: which value doe
 Question 2. What is Guha’s main objection? Answer: wilderness protection overlooks the livelihood and rights of the local poor.`},
 
 /* 7. पर्यावरणीय संकट एवं आपदाएँ (वैश्विक तापन, नगरीय ऊष्मा द्वीप, वायु प्रदूषण, जल प्रदूषण, भूमि निम्नीकरण) */
-{hi:`पर्यावरणीय संकट वह दशा है जो जीवन, स्वास्थ्य या संसाधन को हानि पहुँचा सकती है। भूकंप जैसे अचानक संकटों के विपरीत यहाँ के पाँचों विषय प्रायः धीरे बढ़ते हैं, इसलिए लोग उनके अभ्यस्त हो जाते हैं। पर कभी वही अचानक आपदा बनते हैं, जैसे 1984 की भोपाल गैस त्रासदी।
+{hi:`## परिचय
+पर्यावरणीय संकट वह दशा है जो जीवन, स्वास्थ्य या संसाधन को हानि पहुँचा सकती है। भूकंप अचानक आता है, पर यहाँ के पाँचों विषय प्रायः धीरे बढ़ते हैं: वैश्विक तापन, नगरीय ऊष्मा द्वीप, वायु प्रदूषण, जल प्रदूषण और भूमि निम्नीकरण। धीमे होने से लोग इनके अभ्यस्त हो जाते हैं और बचाव टलता रहता है। पर कभी ये अचानक आपदा भी बनते हैं, जैसे 1984 की भोपाल गैस त्रासदी। हर संकट के लिए कारण, प्रभाव और उपाय को साथ जोड़कर पढ़ें।
 ## 1. वैश्विक तापन
 ग्रीनहाउस गैसों के बढ़ने से पृथ्वी का औसत ताप बढ़ना वैश्विक तापन है; जलवायु परिवर्तन इससे व्यापक शब्द है, जिसमें वर्षा, हिम और समुद्र के बदलाव भी आते हैं। 2011–2020 का दशक 1850–1900 से लगभग 1.1°C गर्म था। संकट के रूप में इसका अर्थ है लंबी लू, तीव्र वर्षा, हिमनदों का घटना और डेंगू जैसे रोगों का ऊँचे क्षेत्रों तक पहुँचना। यह दूसरे संकटों को बढ़ाने वाला गुणक भी है।
 ## 2. नगरीय ऊष्मा द्वीप
@@ -95,7 +98,7 @@ Question 2. What is Guha’s main objection? Answer: wilderness protection overl
 | वाहन, एसी, उद्योग | अतिरिक्त ऊष्मा |
 अंतर शांत, स्वच्छ रात में सबसे अधिक होता है। उपाय: ठंडी (सफ़ेद) छतें, वृक्ष, जलाशय, हवा के मार्ग और सार्वजनिक परिवहन। शुष्क क्षेत्र के नगर दिन में आसपास की नंगी भूमि से ठंडे भी हो सकते हैं, क्योंकि वहाँ सिंचित हरियाली होती है।
 ## 3. वायु प्रदूषण
-प्राथमिक प्रदूषक सीधे निकलते हैं: SO₂, CO, नाइट्रोजन ऑक्साइड, कालिख। द्वितीयक वायु में बनते हैं: ओज़ोन, PAN, सल्फ़ेट कण।
+प्राथमिक प्रदूषक सीधे निकलते हैं: SO₂, CO, नाइट्रोजन ऑक्साइड, कालिख। द्वितीयक वायु में बनते हैं: ओज़ोन, PAN (आँखों में जलन करने वाली गैस), सल्फ़ेट कण।
 - लंदन प्रकार का धूम-कोहरा: कोयला, ठंड और नमी; 1952 में कई हज़ार मौतें।
 - लॉस एंजिल्स प्रकार का प्रकाश-रासायनिक धुंध: वाहन, तेज़ धूप, ओज़ोन।
 - अम्ल वर्षा: pH 5.6 से कम; SO₂ और नाइट्रोजन ऑक्साइड से।
@@ -103,7 +106,7 @@ PM2.5 सबसे घातक है, क्योंकि ये कण फ�
 ## 4. जल प्रदूषण
 बिंदु स्रोत एक जगह से आता है (नाला, कारखाना); अबिंदु स्रोत फैला होता है (खेत का बहाव) और उसे रोकना कठिन है।
 | संकेतक या प्रदूषक | अर्थ या प्रभाव |
-| BOD | सूक्ष्मजीवों की ऑक्सीजन माँग; अधिक हो तो जल गंदा |
+| BOD (जैव-रासायनिक ऑक्सीजन माँग) | सूक्ष्मजीवों की ऑक्सीजन माँग; अधिक हो तो जल गंदा |
 | मल कोलीफ़ॉर्म | मल से संदूषण; हैजा, टाइफ़ॉइड का जोखिम |
 | नाइट्रेट, फ़ॉस्फ़ेट | सुपोषण: शैवाल बढ़ना, ऑक्सीजन घटना |
 | पारा | मिनामाता रोग |
@@ -126,7 +129,8 @@ PM2.5 सबसे घातक है, क्योंकि ये कण फ�
 ## अभ्यास
 प्रश्न 1. ओज़ोन प्राथमिक प्रदूषक है या द्वितीयक? उत्तर: सतह के पास वह द्वितीयक है, धूप में नाइट्रोजन ऑक्साइड और हाइड्रोकार्बन से बनती है।
 प्रश्न 2. सुपोषण से मछलियाँ क्यों मरती हैं? उत्तर: मृत शैवाल के अपघटन में जल की ऑक्सीजन समाप्त हो जाती है।`,
-en:`An environmental hazard is a condition that can harm life, health or resources. Unlike sudden hazards such as earthquakes, the five subjects here usually grow slowly, so people become used to them. Yet they may turn into sudden disaster, as in the Bhopal gas tragedy of 1984.
+en:`## Introduction
+An environmental hazard is a condition that can harm life, health or resources. An earthquake comes suddenly, but the five subjects here usually grow slowly: global warming, the urban heat island, air pollution, water pollution and land degradation. Because they are slow, people become used to them and protection is put off. Yet they may turn into sudden disaster, as in the Bhopal gas tragedy of 1984. For each hazard read cause, effect and remedy together.
 ## 1. Global warming
 Global warming is the rise of the Earth’s mean temperature as greenhouse gases increase; climate change is a wider term that includes changes in rain, ice and sea. The decade 2011–2020 was about 1.1°C warmer than 1850–1900. As a hazard it means longer heat waves, heavier rain, shrinking glaciers and the spread of diseases such as dengue to higher areas. It is also a multiplier that makes other hazards worse.
 ## 2. Urban heat island
@@ -138,7 +142,7 @@ Early in the nineteenth century Luke Howard showed for London that a city is war
 | Vehicles, air conditioners, industry | Extra heat |
 The difference is greatest on a calm, clear night. Remedies are cool (white) roofs, trees, water bodies, paths for the wind and public transport. Cities of dry regions may even be cooler by day than the bare land around them, because they have irrigated greenery.
 ## 3. Air pollution
-Primary pollutants come out directly: SO₂, CO, nitrogen oxides, soot. Secondary ones form in the air: ozone, PAN, sulphate particles.
+Primary pollutants come out directly: SO₂, CO, nitrogen oxides, soot. Secondary ones form in the air: ozone, PAN (a gas that irritates the eyes), sulphate particles.
 - London-type smog: coal, cold and damp; several thousand deaths in 1952.
 - Los Angeles-type photochemical smog: vehicles, strong sunshine, ozone.
 - Acid rain: pH below 5.6; from SO₂ and nitrogen oxides.
@@ -146,7 +150,7 @@ PM2.5 is the deadliest, because these particles reach deep into the lungs and th
 ## 4. Water pollution
 A point source is a single place (a drain, a factory); a non-point source is spread out (run-off from fields) and is hard to control.
 | Indicator or pollutant | Meaning or effect |
-| BOD | Oxygen demand of microbes; if high, the water is dirty |
+| BOD (biochemical oxygen demand) | Oxygen demand of microbes; if high, the water is dirty |
 | Faecal coliform | Contamination by sewage; risk of cholera, typhoid |
 | Nitrate, phosphate | Eutrophication: algae grow, oxygen falls |
 | Mercury | Minamata disease |
@@ -171,7 +175,8 @@ Question 1. Is ozone a primary or a secondary pollutant? Answer: near the ground
 Question 2. Why do fish die in eutrophication? Answer: the decay of dead algae uses up the oxygen of the water.`},
 
 /* 8. राष्ट्रीय कार्यक्रम एवं नीतियाँ: कानूनी ढाँचा, पर्यावरण नीति */
-{hi:`भारत का पर्यावरण कानून तीन स्तरों पर बना है: संविधान, संसद के अधिनियम और न्यायालयों के निर्णय। इनके ऊपर नीतियाँ और कार्यक्रम दिशा तथा धन देते हैं। अधिनियम लागू कराए जा सकते हैं; नीति दिशा बताती है, पर स्वयं दंड नहीं देती।
+{hi:`## परिचय
+भारत में नदी, वन और वायु की रक्षा केवल इच्छा पर नहीं छोड़ी गई है; इसके लिए कानून हैं। पर्यावरण कानून तीन स्तरों पर बना है: संविधान, संसद के अधिनियम और न्यायालयों के निर्णय। इनके साथ नीतियाँ और कार्यक्रम दिशा तथा धन देते हैं। अंतर याद रखें: अधिनियम लागू कराए जा सकते हैं और उल्लंघन पर दंड है; नीति दिशा बताती है, पर स्वयं दंड नहीं देती। आगे यही क्रम रहेगा: पहले संविधान, फिर अधिनियम, न्यायालय, नीतियाँ, कार्यक्रम और अंत में कमियाँ।
 ## संवैधानिक आधार
 - अनुच्छेद 48A (42वाँ संशोधन, 1976): राज्य पर्यावरण, वन और वन्यजीव की रक्षा करेगा।
 - अनुच्छेद 51A(g): हर नागरिक का मूल कर्तव्य है कि वह वन, झील, नदी और वन्यजीव की रक्षा करे।
@@ -218,7 +223,8 @@ NAPCC के आठ मिशन हैं: सौर, ऊर्जा दक्
 ## अभ्यास
 प्रश्न 1. किस घटना के बाद पर्यावरण (संरक्षण) अधिनियम बना? उत्तर: भोपाल गैस त्रासदी के बाद।
 प्रश्न 2. NGT किस वर्ष के अधिनियम से बना? उत्तर: 2010।`,
-en:`India’s environmental law stands on three levels: the Constitution, Acts of Parliament and decisions of the courts. Above them policies and programmes give direction and money. An Act can be enforced; a policy shows direction but does not itself punish.
+en:`## Introduction
+In India the protection of rivers, forests and air is not left to goodwill; there are laws for it. Environmental law stands on three levels: the Constitution, Acts of Parliament and decisions of the courts. Along with them policies and programmes give direction and money. Remember the difference: an Act can be enforced and its breach is punished; a policy shows direction but does not itself punish. The same order is followed below: the Constitution, Acts, courts, policies, programmes and finally weaknesses.
 ## Constitutional basis
 - Article 48A (42nd Amendment, 1976): the State shall protect the environment, forests and wildlife.
 - Article 51A(g): it is a fundamental duty of every citizen to protect forests, lakes, rivers and wildlife.
@@ -267,7 +273,8 @@ Question 1. After which event was the Environment (Protection) Act made? Answer:
 Question 2. By the Act of which year was the NGT created? Answer: 2010.`},
 
 /* 9. अंतरराष्ट्रीय संधियाँ */
-{hi:`प्रदूषित वायु, प्रवासी पक्षी और समुद्र किसी देश की सीमा नहीं मानते। इसलिए राष्ट्र आपस में संधियाँ करते हैं। संधि, अभिसमय और प्रोटोकॉल तीनों कानूनी समझौते हैं; घोषणा और एजेंडा प्रायः बाध्यकारी नहीं होते।
+{hi:`## परिचय
+प्रदूषित वायु, प्रवासी पक्षी और समुद्र किसी देश की सीमा नहीं मानते। एक देश अकेला अपनी ओज़ोन परत या अपनी जलवायु नहीं बचा सकता, इसलिए राष्ट्र आपस में संधियाँ करते हैं। संधि, अभिसमय और प्रोटोकॉल तीनों कानूनी समझौते हैं; घोषणा और एजेंडा प्रायः बाध्यकारी नहीं होते। संधियों की सूची लंबी है, इसलिए उन्हें विषय से जोड़कर याद करें: प्रकृति और जीव, वायु और जलवायु, रसायन और अपशिष्ट, तथा समुद्र। आगे इसी क्रम में हर संधि का वर्ष और उद्देश्य दिया है।
 ## संधि बनती कैसे है
 1. वार्ता और पाठ का अंगीकरण।
 2. हस्ताक्षर: सिद्धांत में सहमति।
@@ -319,7 +326,8 @@ UNFCCC, CBD और UNCCD को रियो की तीन संधिया
 ## अभ्यास
 प्रश्न 1. हस्ताक्षर और अनुसमर्थन में अंतर? उत्तर: हस्ताक्षर इरादा बताता है, अनुसमर्थन से कानूनी बाध्यता आती है।
 प्रश्न 2. ई-कचरे को दूसरे देश भेजने पर कौन-सी संधि लागू होती है? उत्तर: बेसल अभिसमय।`,
-en:`Polluted air, migratory birds and the sea respect no national boundary. Nations therefore make treaties with one another. Treaty, convention and protocol are all legal agreements; a declaration or an agenda is usually not binding.
+en:`## Introduction
+Polluted air, migratory birds and the sea respect no national boundary. No country can save its own ozone layer or its own climate alone, so nations make treaties with one another. Treaty, convention and protocol are all legal agreements; a declaration or an agenda is usually not binding. The list of treaties is long, so learn them by subject: nature and wildlife, air and climate, chemicals and waste, and the sea. The year and purpose of each treaty are given below in this order.
 ## How a treaty is made
 1. Negotiation and adoption of the text.
 2. Signature: agreement in principle.
@@ -373,7 +381,8 @@ Question 1. What is the difference between signature and ratification? Answer: s
 Question 2. Which treaty applies to sending e-waste to another country? Answer: the Basel Convention.`},
 
 /* 10. अंतरराष्ट्रीय कार्यक्रम एवं नीतियाँ (ब्रंटलैंड आयोग, क्योटो प्रोटोकॉल, एजेंडा 21, सतत विकास लक्ष्य, पेरिस समझौता) */
-{hi:`पर्यावरण पर विश्व की सहयोग-यात्रा पचास वर्ष से कुछ अधिक पुरानी है। इसका मूल प्रश्न एक ही रहा है: गरीबी मिटाते हुए पृथ्वी की सीमाओं के भीतर कैसे रहा जाए, और किस देश की कितनी ज़िम्मेदारी हो।
+{hi:`## परिचय
+पर्यावरण पर विश्व की सहयोग-यात्रा पचास वर्ष से कुछ अधिक पुरानी है। यह 1972 में स्टॉकहोम से शुरू हुई और रियो, क्योटो तथा पेरिस से होती हुई आज तक पहुँची है। इसका मूल प्रश्न एक ही रहा है: गरीबी मिटाते हुए पृथ्वी की सीमाओं के भीतर कैसे रहा जाए, और किस देश की कितनी ज़िम्मेदारी हो। हर सम्मेलन ने पिछले की कमी से सीखा। इसलिए इन्हें अलग-अलग नामों की तरह नहीं, एक चलती हुई कहानी की तरह पढ़ें।
 ## पृष्ठभूमि
 - स्टॉकहोम सम्मेलन (1972): मानव पर्यावरण पर पहला बड़ा संयुक्त राष्ट्र सम्मेलन। इससे UNEP बना, जिसका मुख्यालय नैरोबी में है, और 5 जून विश्व पर्यावरण दिवस हुआ। इंदिरा गांधी ने वहाँ गरीबी और पर्यावरण का संबंध उठाया।
 - क्लब ऑफ़ रोम की रिपोर्ट ‘द लिमिट्स टू ग्रोथ’ (1972): असीम वृद्धि सीमित ग्रह पर संभव नहीं।
@@ -418,7 +427,8 @@ Question 2. Which treaty applies to sending e-waste to another country? Answer: 
 ## अभ्यास
 प्रश्न 1. क्रम लगाइए: रियो, ब्रंटलैंड रिपोर्ट, पेरिस, स्टॉकहोम। उत्तर: स्टॉकहोम 1972, ब्रंटलैंड 1987, रियो 1992, पेरिस 2015।
 प्रश्न 2. CDM किस समझौते का भाग था? उत्तर: क्योटो प्रोटोकॉल का।`,
-en:`The world’s journey of cooperation on environment is a little over fifty years old. Its basic question has remained the same: how to live within the limits of the Earth while ending poverty, and how much responsibility each country should bear.
+en:`## Introduction
+The world’s journey of cooperation on environment is a little over fifty years old. It began at Stockholm in 1972 and has come by way of Rio, Kyoto and Paris to the present. Its basic question has remained the same: how to live within the limits of the Earth while ending poverty, and how much responsibility each country should bear. Each conference learned from the shortcomings of the last. Read them, therefore, not as separate names but as one continuing story.
 ## Background
 - Stockholm Conference (1972): the first great United Nations conference on the human environment. It led to UNEP, with its headquarters at Nairobi, and to World Environment Day on 5 June. Indira Gandhi raised there the link between poverty and environment.
 - The Club of Rome’s report The Limits to Growth (1972): endless growth is not possible on a finite planet.

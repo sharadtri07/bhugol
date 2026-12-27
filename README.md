@@ -33,7 +33,7 @@ js/data/net-syllabus/net-u1-mcq.js  NET इकाई 1 के हर टॉप�
 js/data/net-syllabus/net-u1-figs.js  NET इकाई 1 के चित्र और भारत का संकट-मानचित्र
 js/data/net-syllabus/net-u2-notes-1/2.js  NET इकाई 2 (जलवायु विज्ञान) के 10 टॉपिक के अध्ययन नोट्स (पेज #net-2)
 js/data/net-syllabus/net-u2-mcq.js  NET इकाई 2 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न
-js/data/net-syllabus/net-u2-figs.js  NET इकाई 2 के चित्र (ENSO नया, बाकी साइट के पुराने सेट से)
+js/data/net-syllabus/net-u2-figs.js  NET इकाई 2 के चित्र (चार नए, बाकी साइट के पुराने सेट से)
 js/data/net-syllabus/net-u3-notes-1/2.js  NET इकाई 3 (समुद्र विज्ञान) के 7 टॉपिक के अध्ययन नोट्स (पेज #net-3)
 js/data/net-syllabus/net-u3-mcq.js  NET इकाई 3 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न
 js/data/net-syllabus/net-u3-figs.js  NET इकाई 3 के चित्र

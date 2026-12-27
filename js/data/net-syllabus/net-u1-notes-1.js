@@ -6,7 +6,8 @@ BHUGOL.NET_NOTES = BHUGOL.NET_NOTES || {};
 BHUGOL.NET_NOTES[0] = [
 
 /* 1. महाद्वीपीय विस्थापन */
-{hi:`महाद्वीपीय विस्थापन का अर्थ है कि महाद्वीप स्थिर नहीं हैं, बल्कि भूवैज्ञानिक काल में एक-दूसरे के सापेक्ष खिसके हैं। इस विचार को पहली बार पूर्ण सिद्धांत का रूप जर्मन मौसम वैज्ञानिक अल्फ्रेड वेगनर ने दिया। उन्होंने इसे 1912 में व्याख्यान में रखा और 1915 में पुस्तक ‘महाद्वीपों और महासागरों की उत्पत्ति’ में विस्तार दिया। वेगनर का मूल प्रश्न जलवायु से जुड़ा था: ठंडे प्रदेशों में कोयला और गर्म प्रदेशों में हिमानी निक्षेप कैसे मिलते हैं?
+{hi:`## परिचय
+महाद्वीपीय विस्थापन का अर्थ है कि महाद्वीप एक जगह स्थिर नहीं हैं; वे भूवैज्ञानिक काल में एक-दूसरे के सापेक्ष बहुत धीरे-धीरे खिसके हैं। इस विचार को पहली बार पूरे सिद्धांत का रूप जर्मन मौसम वैज्ञानिक अल्फ्रेड वेगनर ने दिया। उन्होंने इसे 1912 में व्याख्यान में रखा और 1915 में अपनी पुस्तक ‘महाद्वीपों और महासागरों की उत्पत्ति’ में विस्तार दिया। उनका मूल प्रश्न सरल था: ठंडे प्रदेशों में कोयला और गर्म प्रदेशों में हिमानी निक्षेप कैसे मिलते हैं? आगे हम इस सिद्धांत के प्रमाण, इसकी कमियाँ और प्लेट विवर्तनिकी तक इसकी यात्रा देखेंगे।
 ## पूर्ववर्ती विचार
 - फ्रांसिस बेकन (1620): अटलांटिक के दोनों ओर के तटों की समानता की ओर ध्यान दिलाया।
 - एंटोनियो स्नाइडर-पेलेग्रिनी (1858): जुड़े हुए महाद्वीपों का मानचित्र बनाया।
@@ -43,17 +44,15 @@ BHUGOL.NET_NOTES[0] = [
 | आधार-तल | सीमा | दुर्बलतामंडल |
 | महासागरीय नितल | निष्क्रिय और स्थिर | कटक पर बनता, गर्त में नष्ट होता है |
 | बल | ज्वारीय और पोलफ्लुख्त | संवहन, स्लैब खिंचाव, कटक धक्का |
-| समय | पैंजिया के बाद | बार-बार दोहराया गया चक्र |
 ## भारत के संदर्भ में
 भारत गोंडवाना का भाग था। लगभग 13 करोड़ वर्ष पूर्व वह अंटार्कटिका-ऑस्ट्रेलिया से और लगभग 8.8 करोड़ वर्ष पूर्व मेडागास्कर से अलग हुआ। फिर तेज़ी से उत्तर बढ़कर लगभग 5 करोड़ वर्ष पूर्व यूरेशिया से टकराया। दामोदर, महानदी और गोदावरी घाटियों का गोंडवाना कोयला और उसमें मिली ग्लोसोप्टेरिस की पत्तियाँ इसी साझा इतिहास के प्रमाण हैं।
 ## परीक्षा बिंदु
 - सही कालक्रम: टेलर (1910), वेगनर (1912), होम्स (1928–31), डु टॉइट (1937), हेस (1960–62), वाइन-मैथ्यूज़ (1963)।
-- मीसोसॉरस सरीसृप है, ग्लोसोप्टेरिस वनस्पति।
-- ड्वाइका दक्षिण अफ्रीका से और तालचिर भारत से संबंधित है।
 ## अभ्यास
 प्रश्न 1. अभिकथन: वेगनर का सिद्धांत उनके समय में अस्वीकृत हुआ। कारण: उनके पास जीवाश्मों का कोई प्रमाण नहीं था। उत्तर: अभिकथन सही, कारण गलत; अस्वीकृति का मुख्य कारण पर्याप्त बल का न बता पाना था।
 प्रश्न 2. महाद्वीपों का सर्वोत्तम मेल किस पर मिलता है? उत्तर: महाद्वीपीय ढाल पर, लगभग 500 फैदम की समगहराई रेखा पर।`,
-en:`Continental drift means that the continents are not fixed but have shifted relative to one another through geological time. The German meteorologist Alfred Wegener was the first to turn the idea into a full theory. He presented it in lectures in 1912 and developed it in his book ‘The Origin of Continents and Oceans’ in 1915. His starting problem was climatic: why is coal found in cold lands and glacial debris in hot ones?
+en:`## Introduction
+Continental drift means that the continents are not fixed in one place; through geological time they have shifted very slowly relative to one another. The German meteorologist Alfred Wegener was the first to turn the idea into a full theory. He presented it in lectures in 1912 and developed it in his book ‘The Origin of Continents and Oceans’ in 1915. His starting question was simple: why is coal found in cold lands and glacial debris in hot ones? We shall look at the evidence, the weaknesses and the path from this theory to plate tectonics.
 ## Forerunners
 - Francis Bacon (1620) drew attention to the similar shape of the two Atlantic coasts.
 - Antonio Snider-Pellegrini (1858) drew a map of the continents joined together.
@@ -90,19 +89,17 @@ In short, Wegener was right about what happened and wrong about how.
 | Moves over | Sima | Asthenosphere |
 | Ocean floor | Passive and fixed | Made at ridges, destroyed at trenches |
 | Force | Tidal and Polflucht | Convection, slab pull, ridge push |
-| Time | After Pangaea | A repeated cycle |
 ## The Indian context
 India was part of Gondwana. It separated from Antarctica and Australia about 130 million years ago and from Madagascar about 88 million years ago. It then moved rapidly north and collided with Eurasia about 50 million years ago. The Gondwana coal of the Damodar, Mahanadi and Godavari valleys, with its Glossopteris leaves, records this shared history.
 ## Exam points
 - Correct order: Taylor (1910), Wegener (1912), Holmes (1928–31), du Toit (1937), Hess (1960–62), Vine and Matthews (1963, magnetic stripes).
-- Mesosaurus is a reptile; Glossopteris is a plant.
-- Dwyka belongs to South Africa, Talchir to India.
 ## Practice
 Question 1. Assertion: Wegener’s theory was rejected in his time. Reason: he had no fossil evidence. Answer: the assertion is true and the reason false; the main objection was the lack of an adequate force.
 Question 2. Where do the continents fit best? Answer: on the continental slope, near the 500-fathom depth contour.`},
 
 /* 2. प्लेट विवर्तनिकी */
-{hi:`प्लेट विवर्तनिकी के अनुसार पृथ्वी का कठोर स्थलमंडल कई टुकड़ों (प्लेटों) में बँटा है। ये प्लेटें आंशिक रूप से पिघले, नमनीय दुर्बलतामंडल पर खिसकती हैं। भूकंप, ज्वालामुखी, वलित पर्वत और गर्त मुख्यतः प्लेटों के किनारों पर बनते हैं। यह सिद्धांत महाद्वीपीय विस्थापन और सागर-नितल प्रसरण को एक ढाँचे में जोड़ता है।
+{hi:`## परिचय
+पृथ्वी का बाहरी कठोर खोल, यानी स्थलमंडल, एक टुकड़ा नहीं है। वह कई बड़ी-छोटी प्लेटों में बँटा है, जो नीचे के गर्म और नमनीय दुर्बलतामंडल पर साल में कुछ सेंटीमीटर खिसकती हैं। इसी विचार को प्लेट विवर्तनिकी कहते हैं। प्लेटें जहाँ अलग होती, टकराती या रगड़ खाती हैं, वहीं अधिकतर भूकंप, ज्वालामुखी, वलित पर्वत और गर्त बनते हैं। यह सिद्धांत महाद्वीपीय विस्थापन और सागर-नितल प्रसरण को एक ढाँचे में जोड़ता है, इसलिए आज के भू-आकृति विज्ञान का आधार माना जाता है।
 ## विकास के चरण
 - हैरी हेस (1960–62): मध्य-महासागरीय कटक पर नया नितल बनता है, दोनों ओर फैलता है और गर्तों में लौट जाता है। ‘सागर-नितल प्रसरण’ नाम रॉबर्ट डीट्ज़ (1961) ने दिया।
 - वाइन और मैथ्यूज़ (1963): कटक के दोनों ओर चुंबकीय पट्टियाँ सममित हैं, इसलिए नितल फैल रहा है।
@@ -147,7 +144,6 @@ Question 2. Where do the continents fit best? Answer: on the continental slope, 
 सिद्धांत पर्वत-निर्माण, भूकंप-ज्वालामुखी पेटियों, खनिजों और पुराजलवायु की एकीकृत व्याख्या करता है। पर कुछ प्रश्न खुले हैं:
 - प्लेट के भीतर के भूकंप (लातूर 1993, भुज 2001) किनारे वाले मॉडल से सीधे नहीं समझाए जाते।
 - चालक बलों का सापेक्ष योगदान और प्लेट गति के आरंभ का समय विवादित है।
-- सभी तप्त स्थलों के लिए गहरे प्लूम का प्रमाण समान रूप से पुष्ट नहीं है।
 ## परीक्षा बिंदु
 - त्रिसंधि: जहाँ तीन प्लेटें मिलती हैं, जैसे अफ़ार।
 - यूलर ध्रुव: गोले पर प्लेट-घूर्णन का अक्ष-बिंदु; इससे दूर जाने पर प्लेट की रेखीय गति बढ़ती है।
@@ -156,7 +152,8 @@ Question 2. Where do the continents fit best? Answer: on the continental slope, 
 ## अभ्यास
 प्रश्न 1. सुमेलित करें: (क) एंडीज़ (ख) मेरियाना (ग) हिमालय (घ) सैन एंड्रियास। उत्तर: क महासागर-महाद्वीप; ख महासागर-महासागर; ग महाद्वीप-महाद्वीप; घ रूपांतर।
 प्रश्न 2. महासागरीय नितल महाद्वीपों से नया क्यों है? उत्तर: वह कटकों पर लगातार बनता और गर्तों में नष्ट होता रहता है।`,
-en:`Plate tectonics states that the rigid lithosphere is broken into pieces (plates) that move over the hot, ductile asthenosphere. Earthquakes, volcanoes, fold mountains and trenches form mainly along plate margins. The theory joins continental drift and sea-floor spreading in one framework.
+en:`## Introduction
+The hard outer shell of the Earth, the lithosphere, is not one piece. It is broken into large and small plates that move a few centimetres a year over the hot, ductile asthenosphere below. This idea is called plate tectonics. Where plates separate, collide or rub past each other, most earthquakes, volcanoes, fold mountains and trenches are formed. The theory joins continental drift and sea-floor spreading in one framework, and is therefore treated as the foundation of modern geomorphology.
 ## Stages of development
 - Harry Hess (1960–62): new sea floor forms at mid-ocean ridges, spreads to both sides and returns at trenches. Robert Dietz (1961) coined ‘sea-floor spreading’.
 - Vine and Matthews (1963): magnetic stripes are symmetrical on the two sides of a ridge, so the floor is spreading.
@@ -201,7 +198,6 @@ An ocean is born, widens and closes:
 The theory gives a unified explanation of mountain building, earthquake and volcano belts, minerals and past climates. Some questions remain open:
 - Earthquakes inside plates (Latur 1993, Bhuj 2001) are not directly explained by a model based on margins.
 - The relative share of the driving forces, and the date when plate motion began, are debated.
-- Deep plumes are not equally well proved for all hotspots.
 ## Exam points
 - Triple junction: a point where three plates meet, such as Afar.
 - Euler pole: the pivot of a plate’s rotation on the sphere; linear speed increases away from it.
@@ -212,7 +208,8 @@ Question 1. Match: (a) Andes (b) Mariana (c) Himalaya (d) San Andreas. Answer: a
 Question 2. Why is the ocean floor younger than the continents? Answer: it is continuously made at ridges and destroyed at trenches.`},
 
 /* 3. अंतर्जात एवं बहिर्जात बल */
-{hi:`पृथ्वी की सतह दो विरोधी बल-समूहों का परिणाम है। अंतर्जात बल पृथ्वी के भीतर से उठते हैं और ऊबड़-खाबड़ सतह बनाते हैं। बहिर्जात बल सतह पर बाहर से काम करते हैं और उसे घिसकर तथा भरकर समतल करते हैं। वर्तमान उच्चावच किसी एक का नहीं, दोनों की दरों के अंतर का फल है।
+{hi:`## परिचय
+पृथ्वी की सतह दो विरोधी बल-समूहों के बीच चलने वाली खींचतान का परिणाम है। अंतर्जात बल पृथ्वी के भीतर से उठते हैं; वे भूमि को उठाते, धँसाते, मोड़ते और तोड़ते हैं, जिससे सतह ऊबड़-खाबड़ बनती है। बहिर्जात बल, जैसे नदी, हिमनद और पवन, बाहर से काम करते हैं; वे ऊँचे भाग को घिसते और नीचे भाग को भरते हैं। इसलिए आज का उच्चावच किसी एक का नहीं, दोनों की गति के अंतर का फल है। हिमालय और अरावली की तुलना से यह बात साफ़ दिखती है।
 ## तुलना
 | आधार | अंतर्जात बल | बहिर्जात बल |
 | ऊर्जा का स्रोत | रेडियोधर्मी क्षय और पृथ्वी की आदिम ऊष्मा | सौर ऊर्जा; गुरुत्व सहायक |
@@ -258,14 +255,12 @@ Question 2. Why is the ocean floor younger than the continents? Answer: it is co
 ## बाह्य-पार्थिव और मानवीय बल
 उल्कापात (लोनार झील, महाराष्ट्र: बेसाल्ट में बना संघात गर्त) और मानव (खनन, बाँध, कटान) को आज अलग कारक माना जाता है। बड़े जलाशय से प्रेरित भूकंप, जैसे कोयना (1967), दिखाते हैं कि मानव अंतर्जात प्रक्रियाओं को भी प्रभावित कर सकता है।
 ## परीक्षा बिंदु
-- महादेशजनक गति लंबवत है और पर्वतजनक गति क्षैतिज।
-- अपक्षय बहिर्जात प्रक्रिया है, पर इसमें परिवहन नहीं होता।
-- लोनार ज्वालामुखी क्रेटर नहीं, संघात गर्त है।
 - समुद्र तल का विश्वव्यापी परिवर्तन यूस्टैटिक कहलाता है; स्थानीय भूमि के उठने-धँसने से भी तटरेखा बदलती है।
 ## अभ्यास
 प्रश्न 1. कौन-सा अंतर्जात नहीं है: भ्रंशन, ज्वालामुखीयता, अपवहन, वलन? उत्तर: अपवहन; यह पवन का कार्य है।
 प्रश्न 2. अभिकथन: बहिर्जात क्रिया से भूमि उठ भी सकती है। कारण: अपरदन से भार घटता है और समस्थितिक समायोजन होता है। उत्तर: दोनों सही हैं और कारण सही व्याख्या है।`,
-en:`The Earth’s surface results from two opposed groups of forces. Endogenetic forces rise from within the Earth and create an uneven surface. Exogenetic forces act on the surface from outside and level it by wearing down and filling up. Present relief is the product of neither alone but of the difference between their rates.
+en:`## Introduction
+The Earth’s surface is the result of a contest between two opposed groups of forces. Endogenetic forces rise from within the Earth; they lift, lower, bend and break the land and so make it uneven. Exogenetic forces, such as rivers, glaciers and wind, work from outside; they wear down the high parts and fill the low ones. Present relief is therefore the product of neither alone but of the difference between their rates. A comparison of the Himalaya with the Aravalli shows this plainly.
 ## Comparison
 | Basis | Endogenetic forces | Exogenetic forces |
 | Energy source | Radioactive decay and primordial heat of the Earth | Solar energy, aided by gravity |
@@ -311,21 +306,19 @@ K. J. Gregory (1977) put the relation as a formula: F = f (P, M) dt. Landform (F
 ## Extraterrestrial and human forces
 Meteorite impact (Lonar Lake, Maharashtra: an impact crater in basalt) and people (mining, dams, slope cutting) are now treated as separate agents. Earthquakes triggered by large reservoirs, as at Koyna (1967), show that people can affect endogenetic processes too.
 ## Exam points
-- Epeirogenic movement is vertical; orogenic movement is horizontal.
-- Weathering is exogenetic but involves no transport.
-- Lonar is an impact crater, not a volcanic one.
 - A worldwide change of sea level is called eustatic; local rise or fall of the land also shifts the shoreline.
 ## Practice
 Question 1. Which is not endogenetic: faulting, vulcanicity, deflation, folding? Answer: deflation; it is the work of wind.
 Question 2. Assertion: exogenetic work can also lead to uplift. Reason: erosion reduces load and isostatic adjustment follows. Answer: both are true and the reason explains the assertion.`},
 
 /* 4. अनाच्छादन एवं अपक्षय */
-{hi:`अनाच्छादन उन सभी प्रक्रियाओं का सामूहिक नाम है जो भूमि की सतह को नीचा करती हैं: अपक्षय, बृहत् संचलन, अपरदन और परिवहन। अपक्षय इसका पहला चरण है। इसमें शैल अपने ही स्थान पर (इन सीटू) टूटती या सड़ती है। अपक्षय स्थैतिक है, अपरदन गतिशील।
+{hi:`## परिचय
+अनाच्छादन उन सभी प्रक्रियाओं का सामूहिक नाम है जो भूमि की सतह को घिसकर नीचा करती हैं: अपक्षय, बृहत् संचलन, अपरदन और परिवहन। अपक्षय इसका पहला चरण है। इसमें शैल अपने ही स्थान पर (इन सीटू) टूटती या सड़ती है, जैसे खुले में रखा लोहा वहीं पड़े-पड़े जंग खाता है। अपरदन में टूटा हुआ पदार्थ नदी, पवन या हिमनद उठाकर ले जाते हैं। अपक्षय से ही मृदा का कच्चा माल बनता है, इसलिए यह खेती और जीवन दोनों के लिए आवश्यक प्रक्रिया है।
+## अपक्षय और अपरदन में अंतर
 | आधार | अपक्षय | अपरदन |
 | स्थान | अपने स्थान पर | पदार्थ हटाया जाता है |
 | कारक | ताप, पाला, जल, जीव, रसायन | नदी, हिमनद, पवन, तरंगें |
 | परिणाम | रेगोलिथ, मृदा का जनक पदार्थ | घाटी, कगार, अवसाद |
-अपक्षय अपरदन को आसान बनाता है, पर उसके लिए अनिवार्य नहीं है; तेज़ नदी ताज़ी शैल को भी काट सकती है।
 ## भौतिक अपक्षय (विघटन)
 शैल टूटती है, पर उसका रासायनिक संघटन नहीं बदलता।
 - तुषार क्रिया: दरार का जल जमकर लगभग 9% फैलता है। बार-बार जमने-पिघलने से शैल फटती है और टैलस (स्क्री) बनता है। हिमालय की ऊँची ढालों पर यह सामान्य है।
@@ -344,20 +337,18 @@ Question 2. Assertion: exogenetic work can also lead to uplift. Reason: erosion 
 कार्बोनेशन का समीकरण: CaCO₃ + H₂O + CO₂ ⇌ Ca(HCO₃)₂। ठंडा जल अधिक CO₂ घोल सकता है, पर उष्णार्द्र मृदा में जीवों से बना CO₂ और अधिक जल इस क्रिया को बहुत बढ़ाते हैं।
 जल-अपघटन सिलिकेट शैलों के लिए सबसे महत्त्वपूर्ण रासायनिक प्रक्रिया है।
 ## जैविक अपक्षय
-जड़ें दरारें चौड़ी करती हैं और बिल बनाने वाले जीव सामग्री को ऊपर लाते हैं। लाइकेन और ह्यूमस के कार्बनिक अम्ल धातु आयनों को बाँधकर निकालते हैं; इसे कीलेशन कहते हैं। यह स्वतंत्र वर्ग कम और भौतिक-रासायनिक क्रियाओं का सहायक अधिक है।
+जड़ें दरारें चौड़ी करती हैं और बिल बनाने वाले जीव सामग्री को ऊपर लाते हैं। लाइकेन और ह्यूमस के कार्बनिक अम्ल धातु आयनों को बाँधकर निकालते हैं; इसे कीलेशन कहते हैं।
 ## नियंत्रक कारक
 - जलवायु: ताप में प्रति 10°C वृद्धि पर रासायनिक क्रिया की दर लगभग दोगुनी होती है (वान्ट हॉफ नियम), बशर्ते जल मिले।
 - शैल का संघटन: गोल्डिच (1938) की क्रमावली के अनुसार ओलिवीन सबसे जल्दी और क्वार्ट्ज़ सबसे देर से नष्ट होता है। यह बोवेन की क्रिस्टलन-क्रमावली से मेल खाती है: ऊँचे ताप पर बने खनिज सतह पर कम स्थिर होते हैं।
 - संरचना: संधियाँ और संस्तर जल का मार्ग बनाते हैं। अधिक सतह का अर्थ अधिक अपक्षय है।
 - उच्चावच: तीव्र ढाल पर मलबा हटता रहता है और ताज़ी शैल खुलती है; मंद ढाल पर गहरा रेगोलिथ जमा होता है।
-- वनस्पति और समय।
 ## जलवायु और अपक्षय के प्रदेश
 लुई पेल्टियर (1950) ने औसत वार्षिक ताप और वर्षा के आधार पर अपक्षय की तीव्रता के आरेख और नौ भू-आकृतिक (मॉर्फोजेनेटिक) प्रदेश दिए। मोटा नियम:
 - उष्णार्द्र: प्रबल रासायनिक अपक्षय; रेगोलिथ दर्जनों मीटर गहरा।
 - परिहिमानी: प्रबल तुषार क्रिया।
 - उष्ण मरुस्थल: दोनों कमज़ोर; लवण और तापीय क्रिया दिखती है।
 - शीतोष्ण: मध्यम, मिश्रित।
-स्ट्राखोव (1967) का आरेख दिखाता है कि रेगोलिथ विषुवतीय वनों में सबसे गहरा है, मरुस्थल और टुंड्रा में सबसे पतला।
 ## उत्पन्न स्थलरूप और पदार्थ
 - गोलाभ (स्फेरॉइडल) अपक्षय: घनाकार खंड के कोनों पर तीन ओर से क्रिया होती है, इसलिए वह गोल हो जाता है; दक्कन बेसाल्ट में सामान्य। यह मुख्यतः रासायनिक और भूमिगत है, जबकि बड़े पैमाने का अपशल्कन मुख्यतः भार-मुक्ति से होता है।
 - टॉर: संधियों के बीच बचे शैल-ढेर। लिंटन (1955) ने इन्हें दो चरणों में समझाया: पहले गहरा भूमिगत अपक्षय, फिर ढीले पदार्थ का हटना।
@@ -368,17 +359,16 @@ Question 2. Assertion: exogenetic work can also lead to uplift. Reason: erosion 
 दर बुबनॉफ़ इकाई में मापी जाती है: 1 B = 1 मिमी प्रति 1000 वर्ष। उच्चावच सबसे बड़ा नियंत्रक है; तीव्र उत्थान और भारी वर्षा वाले हिमालय में दर ऊँची है और पुराने स्थिर शील्ड में कम। वनों की कटाई, सड़क-कटान और कृषि इसे कई गुना बढ़ाते हैं।
 ## परीक्षा बिंदु
 - गोल्डिच: ओलिवीन, पाइरॉक्सीन, एम्फ़िबोल, बायोटाइट, पोटाश फेल्सपार, मस्कोवाइट, क्वार्ट्ज़ (बढ़ती स्थिरता)।
-- रासायनिक अपक्षय का चरम विषुवतीय प्रदेश में है, तुषार क्रिया का परिहिमानी प्रदेश में।
-- स्मारकों का क्षय (ताजमहल का संगमरमर) अम्लीय प्रदूषण से तेज़ होता है।
 ## अभ्यास
 प्रश्न 1. फेल्सपार का केओलिन में बदलना किस प्रक्रिया से होता है? उत्तर: जल-अपघटन।
 प्रश्न 2. अभिकथन: मरुस्थल में रासायनिक अपक्षय धीमा है। कारण: वहाँ ताप कम रहता है। उत्तर: अभिकथन सही, कारण गलत; सीमा जल की कमी है।`,
-en:`Denudation is the collective name for all processes that lower the land surface: weathering, mass wasting, erosion and transport. Weathering is the first stage. Rock breaks or decays in its own place (in situ). Weathering is static, erosion is mobile.
+en:`## Introduction
+Denudation is the collective name for all processes that wear down and lower the land surface: weathering, mass wasting, erosion and transport. Weathering is the first stage. Rock breaks or decays in its own place (in situ), much as iron left in the open rusts where it lies. In erosion the broken material is picked up and carried away by rivers, wind or glaciers. Weathering also produces the raw material of soil, so both farming and life depend on it.
+## Weathering and erosion compared
 | Basis | Weathering | Erosion |
 | Place | In situ | Material is removed |
 | Agents | Heat, frost, water, organisms, chemicals | Rivers, glaciers, wind, waves |
 | Result | Regolith, parent material of soil | Valleys, scarps, sediment |
-Weathering makes erosion easier but is not essential to it; a powerful river can cut fresh rock.
 ## Physical weathering (disintegration)
 Rock breaks without a change in its chemical composition.
 - Frost action: water in cracks expands by about 9% on freezing. Repeated freeze and thaw splits rock and forms talus (scree). It is common on high Himalayan slopes.
@@ -397,20 +387,18 @@ Rock breaks without a change in its chemical composition.
 The equation for carbonation is CaCO₃ + H₂O + CO₂ ⇌ Ca(HCO₃)₂. Cold water can hold more CO₂, but biologically produced CO₂ and abundant water greatly increase the process in humid tropical soils.
 Hydrolysis is the most important chemical process for silicate rocks.
 ## Biological weathering
-Roots widen cracks and burrowing animals bring material up. Organic acids from lichens and humus bind metal ions and carry them away; this is chelation. Biological action is less a separate class than an aid to physical and chemical processes.
+Roots widen cracks and burrowing animals bring material up. Organic acids from lichens and humus bind metal ions and carry them away; this is chelation.
 ## Controls
 - Climate: the rate of chemical reaction roughly doubles for each 10°C rise (van ’t Hoff’s rule), provided water is available.
 - Rock composition: in the Goldich (1938) series olivine weathers fastest and quartz slowest. This mirrors Bowen’s crystallisation series: minerals formed at high temperature are less stable at the surface.
 - Structure: joints and bedding planes admit water. More surface means more weathering.
 - Relief: steep slopes shed debris and expose fresh rock; gentle slopes keep a deep regolith.
-- Vegetation and time.
 ## Climate and weathering regions
 Louis Peltier (1950) used mean annual temperature and rainfall to draw diagrams of weathering intensity and nine morphogenetic regions. As a broad rule:
 - Humid tropics: strong chemical weathering; regolith tens of metres deep.
 - Periglacial: strong frost action.
 - Hot desert: both weak; salt and thermal action visible.
 - Temperate: moderate and mixed.
-Strakhov’s diagram (1967) shows the regolith deepest under equatorial forest and thinnest in desert and tundra.
 ## Landforms and materials
 - Spheroidal weathering: the corners of a cuboid block are attacked from three sides, so it becomes round; common in Deccan basalt. It is mainly chemical and below ground, whereas large-scale exfoliation is mainly due to pressure release.
 - Tors: piles of rock left between joints. Linton (1955) explained them in two stages: deep weathering below ground, then removal of the loose material.
@@ -421,8 +409,6 @@ Strakhov’s diagram (1967) shows the regolith deepest under equatorial forest a
 The rate is measured in Bubnoff units: 1 B = 1 mm per 1000 years. Relief is the strongest control; the rate is high in the Himalaya, with rapid uplift and heavy rain, and low on old stable shields. Deforestation, road cutting and farming raise it many times.
 ## Exam points
 - Goldich: olivine, pyroxene, amphibole, biotite, potash feldspar, muscovite, quartz (increasing stability).
-- Chemical weathering peaks in the equatorial zone, frost action in the periglacial zone.
-- Acid pollution speeds the decay of monuments (marble of the Taj Mahal).
 ## Practice
 Question 1. Which process changes feldspar into kaolin? Answer: hydrolysis.
 Question 2. Assertion: chemical weathering is slow in deserts. Reason: temperatures there are low. Answer: the assertion is true and the reason false; the limit is lack of water.`}

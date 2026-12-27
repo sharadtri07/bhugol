@@ -1,11 +1,12 @@
-/* NET इकाई 3 (समुद्र विज्ञान): अध्ययन नोट्स, टॉपिक 5–7। मौलिक लेखन; हर टॉपिक हर भाषा में लगभग 700 शब्द।
+/* NET इकाई 3 (समुद्र विज्ञान): अध्ययन नोट्स, टॉपिक 5–7। मौलिक लेखन; हर टॉपिक हर भाषा में 50–100 शब्द का परिचय और उसके बाद अधिकतम 700 शब्द।
  * चिह्न और बनावट net-u1-notes-1.js जैसी: BHUGOL.NET_NOTES[इकाई-क्रम][टॉपिक-क्रम] = {hi, en}; क्रम net.js के items जैसा। */
 window.BHUGOL = window.BHUGOL || {};
 BHUGOL.NET_NOTES = BHUGOL.NET_NOTES || {};
 BHUGOL.NET_NOTES[2] = (BHUGOL.NET_NOTES[2] || []).concat([
 
 /* 5. ज्वार-भाटा */
-{hi:`सूर्य और चंद्रमा के गुरुत्व से समुद्र तल का नियमित उठना और गिरना ज्वार-भाटा है। चढ़ता जल ज्वार और उतरता जल भाटा है। यह महासागर की सबसे लंबी तरंग है, जिसकी तरंगदैर्ध्य हज़ारों किमी होती है, और इसका समय वर्षों पहले निकाला जा सकता है।
+{hi:`## परिचय
+समुद्र के किनारे खड़े हों तो जल दिन में नियम से चढ़ता और उतरता दिखता है। सूर्य और चंद्रमा के गुरुत्व से समुद्र तल का यह उठना-गिरना ज्वार-भाटा है; चढ़ता जल ज्वार और उतरता जल भाटा कहलाता है। यह महासागर की सबसे लंबी तरंग है, जिसकी तरंगदैर्ध्य हज़ारों किमी होती है। इसकी चाल आकाशीय पिंडों से बँधी है, इसलिए इसका समय वर्षों पहले निकाला जा सकता है। मछुआरे, बंदरगाह और ज्वारीय बिजलीघर, सब इसी समय-सारणी पर चलते हैं।
 ## ज्वार पैदा करने वाले बल
 सूर्य का द्रव्यमान चंद्रमा से बहुत अधिक है, फिर भी ज्वार में चंद्रमा का प्रभाव लगभग दोगुना (2.2 गुना) है। कारण यह है कि ज्वारीय बल दूरी के घन के साथ घटता है और सूर्य चंद्रमा से लगभग 390 गुना दूर है।
 पृथ्वी पर एक साथ दो उभार बनते हैं:
@@ -45,7 +46,8 @@ BHUGOL.NET_NOTES[2] = (BHUGOL.NET_NOTES[2] || []).concat([
 ## अभ्यास
 प्रश्न 1. आज ज्वार सुबह 6:00 बजे आया, अगला कब आएगा? उत्तर: लगभग शाम 6:25 बजे।
 प्रश्न 2. सूर्य बड़ा होकर भी कम प्रभावी क्यों है? उत्तर: ज्वारीय बल दूरी के घन से घटता है और सूर्य बहुत दूर है।`,
-en:`The regular rise and fall of sea level under the gravity of the Sun and the Moon is the tide. Rising water is the flood tide and falling water the ebb. It is the longest wave of the ocean, thousands of kilometres in wavelength, and its times can be worked out years ahead.
+en:`## Introduction
+Stand on a sea shore and the water is seen to rise and fall regularly each day. This rise and fall of sea level under the gravity of the Sun and the Moon is the tide; rising water is the flood tide and falling water the ebb. It is the longest wave of the ocean, thousands of kilometres in wavelength. Its rhythm is tied to the heavenly bodies, so its times can be worked out years ahead. Fishers, ports and tidal power stations all run by this timetable.
 ## Forces that raise the tide
 The Sun has far more mass than the Moon, yet the Moon’s effect on tides is about twice as great (2.2 times). This is because the tide-raising force falls with the cube of distance, and the Sun is about 390 times farther than the Moon.
 Two bulges form on the Earth at the same time:
@@ -87,7 +89,8 @@ Question 1. If high tide came at 6:00 a.m. today, when is the next? Answer: at a
 Question 2. Why is the Sun less effective though larger? Answer: the tide-raising force falls with the cube of distance and the Sun is very far away.`},
 
 /* 6. समुद्र तल में परिवर्तन */
-{hi:`समुद्र तल स्थिर नहीं है। हिमयुग में वह आज से सौ मीटर से भी अधिक नीचे था और गर्म भूवैज्ञानिक कालों में बहुत ऊपर। किसी तट पर दिखने वाला बदलाव दो बातों का योग है: समुद्र कितना उठा और भूमि कितनी उठी या धँसी। इसलिए ‘सापेक्ष’ और ‘वैश्विक’ समुद्र तल में अंतर करना पहला कदम है।
+{hi:`## परिचय
+समुद्र तल स्थिर नहीं है। हिमयुग में वह आज से सौ मीटर से भी अधिक नीचे था और गर्म भूवैज्ञानिक कालों में बहुत ऊपर। किसी तट पर दिखने वाला बदलाव दो बातों का योग है: समुद्र कितना उठा और भूमि कितनी उठी या धँसी। इसलिए ‘सापेक्ष’ (एक तट का) और ‘वैश्विक’ समुद्र तल में अंतर करना पहला कदम है। आज यह विषय केवल इतिहास नहीं है; समुद्र फिर उठ रहा है और करोड़ों लोग निचले तटों पर रहते हैं।
 ## कारण
 | वर्ग | प्रक्रिया | समय-मान |
 | हिम-सुस्थितिक (यूस्टैटिक) | हिमचादरों का बढ़ना-घटना | हज़ारों वर्ष |
@@ -130,7 +133,8 @@ Question 2. Why is the Sun less effective though larger? Answer: the tide-raisin
 ## अभ्यास
 प्रश्न 1. आर्कटिक का तैरता हिम पिघले तो समुद्र तल कितना बढ़ेगा? उत्तर: लगभग नहीं।
 प्रश्न 2. उत्तरी स्वीडन में सापेक्ष समुद्र तल क्यों घट रहा है? उत्तर: हिम-भार हटने से भूमि का समस्थितिक उत्थान समुद्र की वृद्धि से तेज़ है।`,
-en:`Sea level is not fixed. In the ice age it stood more than a hundred metres below the present and in warm geological periods far above it. The change seen on any coast is the sum of two things: how much the sea has risen and how much the land has risen or sunk. The first step is therefore to separate ‘relative’ from ‘global’ sea level.
+en:`## Introduction
+Sea level is not fixed. In the ice age it stood more than a hundred metres below the present and in warm geological periods far above it. The change seen on any coast is the sum of two things: how much the sea has risen and how much the land has risen or sunk. The first step is therefore to separate ‘relative’ sea level (that of one coast) from ‘global’ sea level. The subject is not only history: the sea is rising again, and many millions live on low coasts.
 ## Causes
 | Class | Process | Time scale |
 | Glacio-eustatic | Growth and decay of ice sheets | Thousands of years |
@@ -174,7 +178,8 @@ Question 1. How much will sea level rise if floating Arctic ice melts? Answer: h
 Question 2. Why is relative sea level falling in northern Sweden? Answer: isostatic uplift after removal of the ice load is faster than the rise of the sea.`},
 
 /* 7. संकट: सुनामी एवं चक्रवात */
-{hi:`समुद्र से आने वाले दो सबसे घातक संकट सुनामी और चक्रवात हैं। दोनों में जल तट पर चढ़ आता है, पर कारण अलग है: सुनामी की ऊर्जा समुद्र के नितल से आती है और चक्रवात की उसकी गर्म सतह से। इसलिए दोनों की चेतावनी और बचाव भी अलग हैं।
+{hi:`## परिचय
+समुद्र से आने वाले दो सबसे घातक संकट सुनामी और चक्रवात हैं। दोनों में जल तट पर चढ़ आता है, पर कारण अलग है: सुनामी की ऊर्जा समुद्र के नितल से आती है और चक्रवात की उसकी गर्म सतह से। चक्रवात को उपग्रह कई दिन पहले देख लेते हैं, जबकि सुनामी कभी कुछ मिनट में तट पर पहुँच जाती है। इसलिए दोनों की चेतावनी और बचाव भी अलग हैं। भारत के लंबे तट के लिए दोनों का ज्ञान जीवन बचाने वाला है।
 ## सुनामी क्या है
 जापानी में ‘त्सु’ का अर्थ बंदरगाह और ‘नामी’ का अर्थ तरंग है। इसे ज्वारीय तरंग कहना गलत है, क्योंकि ज्वार से इसका संबंध नहीं है।
 कारण:
@@ -221,7 +226,8 @@ Question 2. Why is relative sea level falling in northern Sweden? Answer: isosta
 ## अभ्यास
 प्रश्न 1. समुद्र अचानक पीछे हटे तो क्या करें? उत्तर: तुरंत ऊँची भूमि पर जाएँ; यह सुनामी का संकेत हो सकता है।
 प्रश्न 2. मीठी ऊपरी परत चक्रवात को कैसे मदद देती है? उत्तर: वह ठंडे जल को ऊपर आने से रोकती है और सतह को गर्म रखती है।`,
-en:`The two deadliest hazards from the sea are the tsunami and the cyclone. In both, water climbs on to the coast, but the cause differs: a tsunami gets its energy from the sea floor and a cyclone from the warm surface. Warning and protection therefore differ too.
+en:`## Introduction
+The two deadliest hazards from the sea are the tsunami and the cyclone. In both, water climbs on to the coast, but the cause differs: a tsunami gets its energy from the sea floor and a cyclone from the warm surface. Satellites see a cyclone days ahead, whereas a tsunami may reach the shore within minutes. Warning and protection therefore differ too. For the long coastline of India, knowledge of both saves lives.
 ## What a tsunami is
 In Japanese ‘tsu’ means harbour and ‘nami’ means wave. It is wrong to call it a tidal wave, because it has nothing to do with the tide.
 Causes:

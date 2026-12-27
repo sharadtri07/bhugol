@@ -1,11 +1,12 @@
-/* NET इकाई 2 (जलवायु विज्ञान): अध्ययन नोट्स, टॉपिक 6–10। मौलिक लेखन; हर टॉपिक हर भाषा में लगभग 700 शब्द।
+/* NET इकाई 2 (जलवायु विज्ञान): अध्ययन नोट्स, टॉपिक 6–10। मौलिक लेखन; हर टॉपिक हर भाषा में 50–100 शब्द का परिचय और उसके बाद अधिकतम 700 शब्द।
  * चिह्न और बनावट net-u1-notes-1.js जैसी: BHUGOL.NET_NOTES[इकाई-क्रम][टॉपिक-क्रम] = {hi, en}; क्रम net.js के items जैसा। */
 window.BHUGOL = window.BHUGOL || {};
 BHUGOL.NET_NOTES = BHUGOL.NET_NOTES || {};
 BHUGOL.NET_NOTES[1] = (BHUGOL.NET_NOTES[1] || []).concat([
 
 /* 6. जलवायु वर्गीकरण */
-{hi:`जलवायु वर्गीकरण असंख्य स्थानों के ताप, वर्षा और नमी के आँकड़ों को थोड़े-से सार्थक वर्गों में रखता है। दो पद्धतियाँ सबसे अधिक पूछी जाती हैं: व्लादिमीर कोपेन की वनस्पति पर आधारित पद्धति और सी. डब्ल्यू. थॉर्नथ्वेट की जल-संतुलन पर आधारित पद्धति।
+{hi:`## परिचय
+संसार के हर स्थान की जलवायु थोड़ी अलग है, इसलिए सबको अलग-अलग याद रखना असंभव है। जलवायु वर्गीकरण असंख्य स्थानों के ताप, वर्षा और नमी के आँकड़ों को थोड़े-से सार्थक वर्गों में रखता है, जिससे तुलना और मानचित्र बनाना आसान हो जाता है। दो पद्धतियाँ सबसे अधिक पूछी जाती हैं। व्लादिमीर कोपेन ने वनस्पति को जलवायु का दर्पण माना और अक्षरों का सूत्र बनाया। सी. डब्ल्यू. थॉर्नथ्वेट ने पूछा कि वर्षा का कितना जल सचमुच पौधों के काम आता है।
 ## कोपेन की पद्धति
 कोपेन वनस्पति विज्ञान में प्रशिक्षित थे। उन्होंने माना कि प्राकृतिक वनस्पति जलवायु का सबसे अच्छा दर्पण है, और ताप-वर्षा की ऐसी सीमाएँ चुनीं जो वनस्पति की सीमाओं से मिलती हों। पहला रूप 1884 में, प्रमुख रूप 1918 में और संशोधित रूप 1936 में आया; रुडोल्फ़ गाइगर ने बाद में इसे आगे बढ़ाया।
 | समूह | कसौटी | स्वरूप |
@@ -60,7 +61,8 @@ A, C, D और E ताप पर टिके हैं; केवल B की 
 ## अभ्यास
 प्रश्न 1. कोपेन के किस समूह का आधार ताप नहीं है? उत्तर: B।
 प्रश्न 2. P = 60 सेमी, T = 25°C और वर्षा ग्रीष्म में हो तो? उत्तर: सीमा 78 है और आधा 39; 60 इनके बीच है, इसलिए BS।`,
-en:`Climatic classification places data on temperature, rain and moisture from countless stations into a few meaningful classes. Two systems are asked about most: Wladimir Köppen’s, based on vegetation, and C. W. Thornthwaite’s, based on water balance.
+en:`## Introduction
+The climate of every place on Earth is a little different, so it is impossible to remember each one separately. Climatic classification puts the data on temperature, rain and moisture from countless stations into a few meaningful classes, which makes comparison and mapping easy. Two systems are asked about most. Wladimir Köppen took vegetation as the mirror of climate and built a code of letters. C. W. Thornthwaite asked how much of the rain is really of use to plants.
 ## Köppen’s system
 Köppen was trained in botany. He held that natural vegetation is the best mirror of climate and chose limits of temperature and rain that match the limits of plants. A first version came in 1884, a major one in 1918 and a revision in 1936; Rudolf Geiger later carried it forward.
 | Group | Test | Nature |
@@ -117,10 +119,11 @@ Question 1. Which of Köppen’s groups is not based on temperature? Answer: B.
 Question 2. If P = 60 cm, T = 25°C and rain falls in summer? Answer: the limit is 78 and half of it 39; 60 lies between them, so BS.`},
 
 /* 7. ENSO घटनाएँ */
-{hi:`ENSO का पूरा रूप एल नीनो-दक्षिणी दोलन है। यह उष्णकटिबंधीय प्रशांत में महासागर और वायुमंडल की जुड़ी हुई घट-बढ़ है। एल नीनो और ला नीना इसके महासागरीय रूप हैं और दक्षिणी दोलन इसका वायुमंडलीय रूप। वर्ष-दर-वर्ष जलवायु परिवर्तनशीलता का यह सबसे बड़ा स्रोत है।
+{hi:`## परिचय
+ENSO का पूरा रूप एल नीनो-दक्षिणी दोलन है। यह उष्णकटिबंधीय प्रशांत में महासागर और वायुमंडल की जुड़ी हुई घट-बढ़ है। महासागर वाला भाग सतह के जल का गर्म होना (एल नीनो) या ठंडा होना (ला नीना) है; वायुमंडल वाला भाग वायुदाब का झूला, यानी दक्षिणी दोलन है। वर्ष-दर-वर्ष जलवायु बदलने का यह सबसे बड़ा स्रोत है। प्रशांत में होने वाला यह बदलाव हज़ारों किमी दूर भारत के मानसून, पेरू की मछली और ऑस्ट्रेलिया के सूखे तक असर डालता है।
 ## सामान्य दशा
 व्यापारिक पवनें गर्म सतही जल को पश्चिम की ओर धकेलती हैं। इंडोनेशिया के पास गर्म जल-कुंड बनता है, वायु ऊपर उठती है और वर्षा होती है। पेरू तट पर सतही जल हटने से नीचे का ठंडा, पोषक जल ऊपर आता है (उत्स्रवण), इसलिए वहाँ मछलियाँ प्रचुर हैं और तट शुष्क है। पूर्व-पश्चिम दिशा की इस वायु कोशिका को बर्कनेस (1969) ने गिल्बर्ट वॉकर के सम्मान में ‘वॉकर परिसंचरण’ कहा।
-पश्चिमी प्रशांत में समुद्र तल पूर्व से लगभग आधा मीटर ऊँचा रहता है और ताप-प्रवणता परत (थर्मोक्लाइन) पश्चिम में गहरी, पूर्व में उथली होती है।
+पश्चिमी प्रशांत में समुद्र तल पूर्व से लगभग आधा मीटर ऊँचा रहता है और ताप-प्रवणता परत (थर्मोक्लाइन; ऊपर के गर्म और नीचे के ठंडे जल के बीच की परत) पश्चिम में गहरी, पूर्व में उथली होती है।
 ## तीन अवस्थाएँ
 | लक्षण | सामान्य | एल नीनो | ला नीना |
 | व्यापारिक पवनें | मध्यम | दुर्बल या उलटी | अधिक प्रबल |
@@ -154,10 +157,11 @@ Question 2. If P = 60 cm, T = 25°C and rain falls in summer? Answer: the limit 
 ## अभ्यास
 प्रश्न 1. अभिकथन: एल नीनो में पेरू का मत्स्य उद्योग घटता है। कारण: उत्स्रवण कमज़ोर हो जाता है। उत्तर: दोनों सही, कारण सही व्याख्या है।
 प्रश्न 2. SOI लगातार ऋणात्मक रहे तो क्या संकेत है? उत्तर: एल नीनो।`,
-en:`ENSO stands for El Niño–Southern Oscillation. It is a coupled rise and fall of ocean and atmosphere in the tropical Pacific. El Niño and La Niña are its oceanic side and the Southern Oscillation its atmospheric side. It is the largest source of year-to-year climate variability.
+en:`## Introduction
+ENSO stands for El Niño–Southern Oscillation. It is a coupled rise and fall of ocean and atmosphere in the tropical Pacific. The oceanic part is the warming (El Niño) or cooling (La Niña) of the surface water; the atmospheric part is a see-saw of pressure, the Southern Oscillation. It is the largest source of year-to-year climate variability. A change in the Pacific is felt thousands of kilometres away, in India’s monsoon, the fisheries of Peru and the droughts of Australia.
 ## The normal state
 Trade winds push warm surface water westward. A warm pool gathers near Indonesia, where air rises and rain falls. Off Peru surface water is drawn away and cold, nutrient-rich water rises from below (upwelling), so fish are plentiful and the coast is dry. Bjerknes (1969) named this east–west cell the ‘Walker circulation’ in honour of Gilbert Walker.
-Sea level stands about half a metre higher in the western Pacific than in the east, and the thermocline is deep in the west and shallow in the east.
+Sea level stands about half a metre higher in the western Pacific than in the east, and the thermocline (the layer between warm water above and cold water below) is deep in the west and shallow in the east.
 ## Three phases
 | Feature | Normal | El Niño | La Niña |
 | Trade winds | Moderate | Weak or reversed | Stronger |
@@ -193,7 +197,8 @@ Question 1. Assertion: Peru’s fisheries decline during El Niño. Reason: upwel
 Question 2. What does a lasting negative SOI indicate? Answer: El Niño.`},
 
 /* 8. मौसमी संकट एवं आपदाएँ */
-{hi:`मौसमी संकट वायुमंडलीय प्रक्रमों से उपजा वह खतरा है जो जन, धन और पर्यावरण को हानि पहुँचा सकता है। एक ही चक्रवात कहीं केवल घटना रह जाता है और कहीं आपदा बन जाता है; अंतर जनसंख्या, घरों की मज़बूती और चेतावनी व्यवस्था का है।
+{hi:`## परिचय
+मौसमी संकट वायुमंडलीय प्रक्रमों से उपजा वह खतरा है जो जन, धन और पर्यावरण को हानि पहुँचा सकता है। इसमें कुछ मिनट का बादल फटना भी आता है और महीनों चलने वाला सूखा भी। एक ही चक्रवात कहीं केवल घटना रह जाता है और कहीं आपदा बन जाता है; अंतर जनसंख्या, घरों की मज़बूती और चेतावनी व्यवस्था का है। इसलिए हर संकट के लिए तीन बातें देखें: वह कैसे बनता है, उसे किस माप से पहचानते हैं और उससे बचाव कैसे होता है।
 ## 1. चक्रवात
 हानि के तीन रास्ते हैं: प्रचंड पवन, भारी वर्षा और तूफ़ानी लहर (स्टॉर्म सर्ज)। सबसे अधिक जानें प्रायः लहर से जाती हैं। उत्तरी बंगाल की खाड़ी में समुद्र उथला और तट कीप जैसा है, इसलिए वहाँ लहर बहुत ऊँची उठती है।
 | IMD श्रेणी | पवन चाल (किमी प्रति घंटा) |
@@ -242,7 +247,8 @@ IMD की मुख्य कसौटियाँ:
 ## अभ्यास
 प्रश्न 1. झंझा की किस अवस्था में ओले और बिजली प्रबल होते हैं? उत्तर: प्रौढ़ अवस्था।
 प्रश्न 2. GLOF और बादल फटने में मूल अंतर? उत्तर: पहले में जमा झील का जल अचानक निकलता है, दूसरे में वर्षा ही अत्यधिक होती है।`,
-en:`A meteorological hazard is a threat arising from atmospheric processes that can harm people, property and the environment. The same cyclone may remain an event in one place and become a disaster in another; the difference lies in population, strength of houses and warning systems.
+en:`## Introduction
+A meteorological hazard is a threat arising from atmospheric processes that can harm people, property and the environment. The class includes a cloudburst lasting minutes and a drought lasting months. The same cyclone may remain an event in one place and become a disaster in another; the difference lies in population, strength of houses and warning systems. For each hazard, therefore, note three things: how it forms, by what measure it is recognised and how people can be protected from it.
 ## 1. Cyclones
 Damage comes in three ways: violent wind, heavy rain and storm surge. The surge usually takes the most lives. In the northern Bay of Bengal the sea is shallow and the coast funnel-shaped, so the surge rises very high.
 | IMD class | Wind speed (km per hour) |
@@ -293,7 +299,8 @@ Question 1. In which stage of a storm are hail and lightning strongest? Answer: 
 Question 2. What is the basic difference between a GLOF and a cloudburst? Answer: in the first a stored lake empties suddenly, in the second the rain itself is extreme.`},
 
 /* 9. जलवायु परिवर्तन: प्रमाण एवं कारण */
-{hi:`जलवायु हमेशा बदलती रही है। कभी ध्रुवों पर वन थे, कभी हिमचादर मध्य अक्षांशों तक फैली थी। अतीत की जलवायु का अध्ययन पुराजलवायु विज्ञान है। यंत्रों के व्यवस्थित वैश्विक आँकड़े केवल लगभग 1850 से मिलते हैं; उससे पहले का इतिहास परोक्ष प्रमाणों, यानी प्रॉक्सी, से पढ़ा जाता है।
+{hi:`## परिचय
+जलवायु हमेशा बदलती रही है। कभी ध्रुवों के पास वन थे, कभी हिमचादर मध्य अक्षांशों तक फैली थी। अतीत की जलवायु का अध्ययन पुराजलवायु विज्ञान है। यंत्रों के व्यवस्थित वैश्विक आँकड़े केवल लगभग 1850 से मिलते हैं; उससे पहले का इतिहास परोक्ष प्रमाणों, यानी प्रॉक्सी, से पढ़ा जाता है, जैसे कोई जासूस निशानों से घटना समझता है। वृक्ष के वलय, हिम और समुद्री तलछट ऐसे ही निशान हैं। यहाँ पहले प्रमाण, फिर मुख्य घटनाएँ और अंत में बदलाव के प्राकृतिक कारण देखेंगे।
 ## प्रमाण
 | प्रॉक्सी | क्या बताती है | पहुँच |
 | वृक्ष वलय | वर्ष-दर-वर्ष ताप या वर्षा | हज़ारों वर्ष |
@@ -302,7 +309,7 @@ Question 2. What is the basic difference between a GLOF and a cloudburst? Answer
 | झील के वार्षिक स्तर (वार्व), परागकण | वनस्पति और हिमनद का इतिहास | हज़ारों वर्ष |
 | गहरे समुद्र के अवसाद | हिम का आयतन और समुद्री ताप | करोड़ों वर्ष |
 | शैल: टिलाइट, कोयला, लवण, प्रवाल | मोटे तौर पर जलवायु पेटी | करोड़ों से अरबों वर्ष |
-- ऑक्सीजन समस्थानिक: हल्का O-16 आसानी से वाष्पित होकर हिमचादरों में बंद हो जाता है। हिमयुग में समुद्र में भारी O-18 का अनुपात बढ़ता है और फ़ोरामिनिफ़ेरा के कवच इसे दर्ज करते हैं।
+- ऑक्सीजन समस्थानिक: हल्का O-16 आसानी से वाष्पित होकर हिमचादरों में बंद हो जाता है। हिमयुग में समुद्र में भारी O-18 का अनुपात बढ़ता है और फ़ोरामिनिफ़ेरा (सूक्ष्म समुद्री जीव) के कवच इसे दर्ज करते हैं।
 - हिम क्रोड के बुलबुले: वोस्तोक क्रोड (पेटिट और सहयोगी, 1999) ने लगभग 4 लाख वर्ष तक ताप और CO₂ का साथ-साथ चलना दिखाया। EPICA क्रोड ने इसे 8 लाख वर्ष तक बढ़ाया; औद्योगिक काल से पहले इस पूरे समय CO₂ लगभग 300 ppm से नीचे रही।
 - ऐतिहासिक प्रमाण: फ़सल की तिथियाँ, बाढ़ के अभिलेख, चित्र और यात्रा-विवरण।
 किसी एक प्रॉक्सी पर निर्भर रहना जोखिम भरा है। वृक्ष की वृद्धि ताप और नमी दोनों से बदलती है, इसलिए कई प्रमाणों का मिलान किया जाता है।
@@ -334,7 +341,8 @@ Question 2. What is the basic difference between a GLOF and a cloudburst? Answer
 ## अभ्यास
 प्रश्न 1. हिमयुग में समुद्री कवचों में O-18 क्यों बढ़ता है? उत्तर: हल्का O-16 हिमचादरों में बंद हो जाता है।
 प्रश्न 2. 41,000 वर्ष का चक्र किसका है? उत्तर: अक्ष के झुकाव का।`,
-en:`Climate has always changed. At times forests grew near the poles; at others ice sheets reached the middle latitudes. The study of past climate is palaeoclimatology. Systematic global instrument records begin only about 1850; earlier history is read from indirect evidence, called proxies.
+en:`## Introduction
+Climate has always changed. At times forests grew near the poles; at others ice sheets reached the middle latitudes. The study of past climate is palaeoclimatology. Systematic global instrument records begin only about 1850; earlier history is read from indirect evidence, called proxies, much as a detective works out an event from the traces it left. Tree rings, ice and marine sediment are such traces. We take the evidence first, then the main events and finally the natural causes of change.
 ## Evidence
 | Proxy | What it tells | Reach |
 | Tree rings | Year-by-year temperature or rain | Thousands of years |
@@ -343,7 +351,7 @@ en:`Climate has always changed. At times forests grew near the poles; at others 
 | Annual lake layers (varves), pollen | History of plants and glaciers | Thousands of years |
 | Deep-sea sediment | Volume of ice and sea temperature | Tens of millions of years |
 | Rocks: tillite, coal, salt, coral | Broad climatic belt | Millions to billions of years |
-- Oxygen isotopes: light O-16 evaporates easily and is locked in ice sheets. In an ice age the sea holds a higher share of heavy O-18, and the shells of foraminifera record it.
+- Oxygen isotopes: light O-16 evaporates easily and is locked in ice sheets. In an ice age the sea holds a higher share of heavy O-18, and the shells of foraminifera (tiny sea organisms) record it.
 - Bubbles in ice cores: the Vostok core (Petit and others, 1999) showed temperature and CO₂ moving together over about 400,000 years. The EPICA core extended this to 800,000 years; in all that time before industry CO₂ stayed below about 300 ppm.
 - Historical evidence: harvest dates, flood records, paintings and travellers’ accounts.
 It is risky to depend on one proxy. Tree growth responds to both warmth and moisture, so several lines of evidence are compared.
@@ -377,7 +385,8 @@ Question 1. Why does O-18 increase in marine shells during an ice age? Answer: l
 Question 2. Which cycle lasts 41,000 years? Answer: that of the tilt of the axis.`},
 
 /* 10. वैश्विक जलवायु पर मानव का प्रभाव */
-{hi:`औद्योगिक क्रांति के बाद मानव स्वयं जलवायु का एक प्रमुख कारक बन गया है। IPCC (2021) का निष्कर्ष है कि मानव प्रभाव ने वायुमंडल, महासागर और स्थल को गर्म किया है, और यह असंदिग्ध है। 2011–2020 का वैश्विक सतही ताप 1850–1900 की तुलना में लगभग 1.1°C अधिक था। विश्व मौसम विज्ञान संगठन के अनुसार 2024 अब तक के अभिलेख का सबसे गर्म वर्ष रहा, लगभग 1.55°C ऊपर।
+{hi:`## परिचय
+औद्योगिक क्रांति के बाद मानव स्वयं जलवायु का एक प्रमुख कारक बन गया है। कोयला, तेल और गैस जलाने तथा वन काटने से वायु में ऊष्मा रोकने वाली गैसें बढ़ी हैं। IPCC (2021) का निष्कर्ष है कि मानव प्रभाव ने वायुमंडल, महासागर और स्थल को गर्म किया है, और यह असंदिग्ध है। 2011–2020 का वैश्विक सतही ताप 1850–1900 की तुलना में लगभग 1.1°C अधिक था। विश्व मौसम विज्ञान संगठन के अनुसार 2024 अब तक के अभिलेख का सबसे गर्म वर्ष रहा, लगभग 1.55°C ऊपर।
 ## विचार का इतिहास
 - जॉन टिंडल (1859): प्रयोग से दिखाया कि जलवाष्प और CO₂ ऊष्मा सोखती हैं। यूनिस फ़ुट ने 1856 में ऐसा संकेत दिया था।
 - स्वांते अर्हेनियस (1896): CO₂ बदलने से ताप कितना बदलेगा, इसकी पहली गणना।
@@ -423,7 +432,8 @@ Question 2. Which cycle lasts 41,000 years? Answer: that of the tilt of the axis
 ## अभ्यास
 प्रश्न 1. समतापमंडल का ठंडा होना क्या सिद्ध करता है? उत्तर: गर्मी का कारण सूर्य नहीं, ग्रीनहाउस गैसें हैं।
 प्रश्न 2. मैंग्रोव लगाना शमन है या अनुकूलन? उत्तर: दोनों; वह कार्बन सोखता है और तट की रक्षा करता है।`,
-en:`Since the Industrial Revolution people themselves have become a major agent of climate. The IPCC (2021) concluded that human influence has warmed the atmosphere, ocean and land, and that this is unequivocal. Global surface temperature in 2011–2020 was about 1.1°C higher than in 1850–1900. According to the World Meteorological Organization 2024 was the warmest year on record, about 1.55°C above that level.
+en:`## Introduction
+Since the Industrial Revolution people themselves have become a major agent of climate. Burning coal, oil and gas and clearing forests have added heat-trapping gases to the air. The IPCC (2021) concluded that human influence has warmed the atmosphere, ocean and land, and that this is unequivocal. Global surface temperature in 2011–2020 was about 1.1°C higher than in 1850–1900. According to the World Meteorological Organization 2024 was the warmest year on record, about 1.55°C above that level.
 ## History of the idea
 - John Tyndall (1859): showed by experiment that water vapour and CO₂ absorb heat. Eunice Foote had pointed to this in 1856.
 - Svante Arrhenius (1896): the first calculation of how much temperature would change with CO₂.

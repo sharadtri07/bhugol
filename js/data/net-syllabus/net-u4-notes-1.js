@@ -1,11 +1,12 @@
-/* NET इकाई 4 (पर्यावरण भूगोल): अध्ययन नोट्स, टॉपिक 1–5। मौलिक लेखन; हर टॉपिक हर भाषा में लगभग 700 शब्द।
+/* NET इकाई 4 (पर्यावरण भूगोल): अध्ययन नोट्स, टॉपिक 1–5। मौलिक लेखन; हर टॉपिक हर भाषा में 50–100 शब्द का परिचय और उसके बाद अधिकतम 700 शब्द।
  * चिह्न और बनावट net-u1-notes-1.js जैसी: BHUGOL.NET_NOTES[इकाई-क्रम][टॉपिक-क्रम] = {hi, en}; क्रम net.js के items जैसा। */
 window.BHUGOL = window.BHUGOL || {};
 BHUGOL.NET_NOTES = BHUGOL.NET_NOTES || {};
 BHUGOL.NET_NOTES[3] = [
 
 /* 1. घटक: पारिस्थितिकी तंत्र (भौगोलिक वर्गीकरण) एवं मानव पारिस्थितिकी */
-{hi:`पारिस्थितिकी तंत्र वह इकाई है जिसमें किसी स्थान के जीव आपस में और अपने भौतिक परिवेश के साथ ऊर्जा तथा पदार्थ का आदान-प्रदान करते हैं। अर्न्स्ट हेकल (1866) ने ‘पारिस्थितिकी’ शब्द दिया और ए. जी. टान्सले (1935) ने ‘पारिस्थितिकी तंत्र’। टान्सले का मुख्य आग्रह यह था कि जीव और निर्जीव परिवेश को अलग करके नहीं समझा जा सकता।
+{hi:`## परिचय
+तालाब को ध्यान से देखें: पौधे, मछली, कीट, जल, धूप और कीचड़ सब एक-दूसरे पर निर्भर हैं। ऐसी इकाई, जिसमें जीव आपस में और अपने भौतिक परिवेश के साथ ऊर्जा तथा पदार्थ का आदान-प्रदान करते हैं, पारिस्थितिकी तंत्र है। अर्न्स्ट हेकल (1866) ने ‘पारिस्थितिकी’ शब्द दिया और ए. जी. टान्सले (1935) ने ‘पारिस्थितिकी तंत्र’। टान्सले का आग्रह था कि जीव और निर्जीव परिवेश को अलग करके नहीं समझा जा सकता। मनुष्य भी इसी तंत्र का भाग है; उसके संबंध का अध्ययन मानव पारिस्थितिकी है।
 ## घटक
 | वर्ग | उदाहरण | कार्य |
 | अजैविक: जलवायु | प्रकाश, ताप, वर्षा | वृद्धि की सीमा तय करना |
@@ -47,7 +48,8 @@ BHUGOL.NET_NOTES[3] = [
 ## अभ्यास
 प्रश्न 1. आवास और निकेत में अंतर? उत्तर: आवास स्थान है, निकेत उस स्थान में जीव की भूमिका।
 प्रश्न 2. भूगोल को मानव पारिस्थितिकी किसने कहा? उत्तर: एच. एच. बैरोज़ ने।`,
-en:`An ecosystem is a unit in which the living things of a place exchange energy and matter with one another and with their physical surroundings. Ernst Haeckel (1866) coined the word ‘ecology’ and A. G. Tansley (1935) the word ‘ecosystem’. Tansley’s main insistence was that organisms cannot be understood apart from their non-living surroundings.
+en:`## Introduction
+Look closely at a pond: plants, fish, insects, water, sunlight and mud all depend on one another. Such a unit, in which living things exchange energy and matter with one another and with their physical surroundings, is an ecosystem. Ernst Haeckel (1866) coined the word ‘ecology’ and A. G. Tansley (1935) the word ‘ecosystem’. Tansley insisted that organisms cannot be understood apart from their non-living surroundings. People are part of the system too, and the study of their place in it is human ecology.
 ## Components
 | Class | Examples | Function |
 | Abiotic: climate | Light, temperature, rain | Sets limits to growth |
@@ -91,7 +93,8 @@ Question 1. What is the difference between habitat and niche? Answer: habitat is
 Question 2. Who called geography human ecology? Answer: H. H. Barrows.`},
 
 /* 2. कार्य: पोषण स्तर, ऊर्जा प्रवाह */
-{hi:`पारिस्थितिकी तंत्र दो बड़े काम करता है: ऊर्जा का प्रवाह और पोषक तत्वों का चक्रण। दोनों में मूल अंतर है। ऊर्जा एक दिशा में चलती है और अंत में ऊष्मा बनकर निकल जाती है, जबकि पदार्थ बार-बार उपयोग में आता है। इसलिए तंत्र को सूर्य से लगातार नई ऊर्जा चाहिए, नया पदार्थ नहीं।
+{hi:`## परिचय
+पारिस्थितिकी तंत्र दो बड़े काम करता है: ऊर्जा का प्रवाह और पोषक तत्वों का चक्रण। दोनों में मूल अंतर है। ऊर्जा एक दिशा में चलती है और अंत में ऊष्मा बनकर निकल जाती है, जबकि पदार्थ बार-बार उपयोग में आता है। इसलिए तंत्र को सूर्य से लगातार नई ऊर्जा चाहिए, नया पदार्थ नहीं। घास से हिरण और हिरण से बाघ तक जाते हुए ऊर्जा हर कदम पर बहुत घट जाती है। इसी एक बात से समझ आता है कि वन में हिरण बहुत और बाघ थोड़े क्यों होते हैं।
 ## पोषण स्तर
 भोजन पाने के क्रम में जीव का स्थान उसका पोषण स्तर है।
 | स्तर | नाम | उदाहरण |
@@ -144,7 +147,8 @@ Question 2. Who called geography human ecology? Answer: H. H. Barrows.`},
 ## अभ्यास
 प्रश्न 1. उत्पादकों में 5,000 इकाई ऊर्जा हो तो द्वितीयक उपभोक्ता तक लगभग कितनी पहुँचेगी? उत्तर: 50 इकाई।
 प्रश्न 2. खाद्य शृंखला छोटी क्यों होती है? उत्तर: हर स्तर पर लगभग 90% ऊर्जा घट जाती है।`,
-en:`An ecosystem does two great jobs: it passes energy along and it recycles nutrients. There is a basic difference. Energy moves in one direction and finally leaves as heat, while matter is used again and again. The system therefore needs a constant supply of new energy from the Sun but not of new matter.
+en:`## Introduction
+An ecosystem does two great jobs: it passes energy along and it recycles nutrients. There is a basic difference. Energy moves in one direction and finally leaves as heat, while matter is used again and again. The system therefore needs a constant supply of new energy from the Sun but not of new matter. From grass to deer and from deer to tiger, energy falls greatly at every step. This one fact explains why a forest has many deer and only a few tigers.
 ## Trophic levels
 The place of an organism in the order of obtaining food is its trophic level.
 | Level | Name | Examples |
@@ -199,7 +203,8 @@ Question 1. If producers hold 5,000 units of energy, how much reaches secondary 
 Question 2. Why are food chains short? Answer: about 90% of the energy is lost at each level.`},
 
 /* 3. चक्र (भू-रासायनिक, कार्बन, नाइट्रोजन एवं ऑक्सीजन) */
-{hi:`जैव-भू-रासायनिक चक्र वह मार्ग है जिससे कोई तत्व वायु, जल, शैल, मृदा और जीवों के बीच घूमता रहता है। पृथ्वी को सूर्य से ऊर्जा तो मिलती रहती है, पर पदार्थ लगभग उतना ही है जितना था; जीवन इसी सीमित भंडार के पुनः उपयोग पर टिका है। व्लादिमीर वर्नाद्स्की (1926) ने जैवमंडल की कल्पना इसी भू-रासायनिक शक्ति के रूप में की।
+{hi:`## परिचय
+जैव-भू-रासायनिक चक्र वह मार्ग है जिससे कोई तत्व वायु, जल, शैल, मृदा और जीवों के बीच घूमता रहता है। हमारी साँस का कार्बन कभी किसी वृक्ष में था और आगे समुद्र में हो सकता है। पृथ्वी को सूर्य से ऊर्जा तो मिलती रहती है, पर पदार्थ लगभग उतना ही है जितना था; जीवन इसी सीमित भंडार के पुनः उपयोग पर टिका है। व्लादिमीर वर्नाद्स्की (1926) ने जैवमंडल की कल्पना इसी भू-रासायनिक शक्ति के रूप में की। मानव ने आज इन चक्रों की गति बदल दी है।
 ## चक्रों के प्रकार
 | प्रकार | मुख्य भंडार | गति | उदाहरण |
 | गैसीय | वायुमंडल या महासागर | अपेक्षाकृत तेज़, संतुलित | कार्बन, नाइट्रोजन, ऑक्सीजन |
@@ -227,7 +232,7 @@ Question 2. Why are food chains short? Answer: about 90% of the energy is lost a
 | अमोनीकरण | मृत जीव से अमोनियम | अपघटक जीवाणु |
 | नाइट्रीकरण | अमोनियम से नाइट्राइट, फिर नाइट्रेट | नाइट्रोसोमोनास, नाइट्रोबैक्टर |
 | विनाइट्रीकरण | नाइट्रेट से N₂ और N₂O | स्यूडोमोनास, ऑक्सीजन रहित मृदा |
-दलहनी फ़सलों की जड़-ग्रंथियों में राइज़ोबियम रहता है, इसीलिए किसान धान-गेहूँ के बीच मूँग या चना बोते हैं। हैबर-बॉश विधि की खाद ने विश्व की लगभग आधी जनसंख्या के भोजन को संभव किया, पर मनुष्य अब स्थल पर प्राकृतिक स्थिरीकरण के बराबर या उससे अधिक नाइट्रोजन जोड़ रहा है। परिणाम: भूजल में नाइट्रेट, झीलों में सुपोषण और नाइट्रस ऑक्साइड का बढ़ना।
+दलहनी फ़सलों की जड़-ग्रंथियों में राइज़ोबियम रहता है, इसीलिए किसान अनाज की फ़सलों के बीच मूँग या चना जैसी दलहन बोते हैं। हैबर-बॉश विधि की खाद ने विश्व की लगभग आधी जनसंख्या के भोजन को संभव किया, पर मनुष्य अब स्थल पर प्राकृतिक स्थिरीकरण के बराबर या उससे अधिक नाइट्रोजन जोड़ रहा है। परिणाम: भूजल में नाइट्रेट, झीलों में सुपोषण और नाइट्रस ऑक्साइड का बढ़ना।
 ## ऑक्सीजन चक्र
 वायु की ऑक्सीजन (लगभग 21%) मुख्यतः प्रकाश-संश्लेषण की देन है। श्वसन, दहन और लोहे जैसे खनिजों का ऑक्सीकरण उसे घटाते हैं। यह चक्र कार्बन चक्र का दर्पण है: एक में जहाँ CO₂ घटती है, दूसरे में O₂ बढ़ती है। शैलों में ऑक्सीजन का भंडार वायु से बहुत बड़ा है, पर वह बँधी हुई है। ऊपरी वायु में O₂ से ओज़ोन बनती है।
 ‘अमेज़न पृथ्वी के फेफड़े हैं’ कहना भ्रामक है: परिपक्व वन जितनी ऑक्सीजन बनाता है, श्वसन और अपघटन में लगभग उतनी ही खर्च कर देता है। उसका असली महत्व कार्बन भंडार, वर्षा और जैव विविधता में है।
@@ -241,7 +246,8 @@ Question 2. Why are food chains short? Answer: about 90% of the energy is lost a
 ## अभ्यास
 प्रश्न 1. कौन-सा जीवाणु नाइट्राइट को नाइट्रेट में बदलता है? उत्तर: नाइट्रोबैक्टर।
 प्रश्न 2. अवसादी चक्र अधिक असुरक्षित क्यों है? उत्तर: तत्व समुद्र की तली में बंद हो जाता है और लौटने में करोड़ों वर्ष लगते हैं।`,
-en:`A biogeochemical cycle is the path by which an element circulates among air, water, rock, soil and living things. The Earth keeps receiving energy from the Sun, but its matter remains nearly the same; life rests on reusing this limited store. Vladimir Vernadsky (1926) pictured the biosphere as just such a geochemical force.
+en:`## Introduction
+A biogeochemical cycle is the path by which an element circulates among air, water, rock, soil and living things. The carbon in our breath was once in some tree and may next be in the sea. The Earth keeps receiving energy from the Sun, but its matter remains nearly the same; life rests on reusing this limited store. Vladimir Vernadsky (1926) pictured the biosphere as just such a geochemical force. Today human beings have changed the speed of these cycles.
 ## Types of cycle
 | Type | Main store | Speed | Examples |
 | Gaseous | Atmosphere or ocean | Rather fast, balanced | Carbon, nitrogen, oxygen |
@@ -269,7 +275,7 @@ Air is 78% nitrogen, but the triple bond of its molecule is so strong that most 
 | Ammonification | Dead matter to ammonium | Decomposer bacteria |
 | Nitrification | Ammonium to nitrite, then nitrate | Nitrosomonas, Nitrobacter |
 | Denitrification | Nitrate to N₂ and N₂O | Pseudomonas, soil without oxygen |
-Rhizobium lives in the root nodules of legumes, which is why farmers sow moong or gram between rice and wheat. Fertiliser from the Haber–Bosch process has made food possible for about half of the world’s people, but human beings now add as much nitrogen on land as natural fixation does, or more. The results are nitrate in groundwater, eutrophication of lakes and a rise in nitrous oxide.
+Rhizobium lives in the root nodules of legumes, which is why farmers sow a pulse such as moong or gram between cereal crops. Fertiliser from the Haber–Bosch process has made food possible for about half of the world’s people, but human beings now add as much nitrogen on land as natural fixation does, or more. The results are nitrate in groundwater, eutrophication of lakes and a rise in nitrous oxide.
 ## Oxygen cycle
 The oxygen of the air (about 21%) is mainly the gift of photosynthesis. Respiration, combustion and the oxidation of minerals such as iron reduce it. This cycle mirrors that of carbon: where CO₂ falls in one, O₂ rises in the other. Rocks hold far more oxygen than the air does, but it is bound. In the upper air O₂ gives rise to ozone.
 It is misleading to call the Amazon ‘the lungs of the Earth’: a mature forest uses about as much oxygen in respiration and decay as it makes. Its real importance lies in its store of carbon, its rain and its biodiversity.
@@ -285,7 +291,8 @@ Question 1. Which bacterium turns nitrite into nitrate? Answer: Nitrobacter.
 Question 2. Why is a sedimentary cycle less secure? Answer: the element is locked in the sea floor and takes millions of years to return.`},
 
 /* 4. खाद्य शृंखला, खाद्य जाल एवं पारिस्थितिक पिरामिड */
-{hi:`खाद्य शृंखला वह सीधा क्रम है जिसमें एक जीव दूसरे को खाता है और ऊर्जा आगे बढ़ती है। वास्तविक प्रकृति में ऐसी अकेली शृंखला कम मिलती है; अनेक शृंखलाएँ आपस में गुँथकर खाद्य जाल बनाती हैं। पिरामिड इन्हीं संबंधों को संख्या, भार या ऊर्जा के रूप में दिखाता है।
+{hi:`## परिचय
+खाद्य शृंखला वह सीधा क्रम है जिसमें एक जीव दूसरे को खाता है और ऊर्जा आगे बढ़ती है, जैसे घास, टिड्डा, मेंढक और साँप। प्रकृति में ऐसी अकेली शृंखला कम मिलती है; अनेक शृंखलाएँ आपस में गुँथकर खाद्य जाल बनाती हैं। पारिस्थितिक पिरामिड इन्हीं संबंधों को संख्या, भार या ऊर्जा के रूप में चित्र से दिखाता है। इन तीनों को समझने से यह भी पता चलता है कि एक जीव के घटने या खेत में विष डालने का असर दूर तक क्यों पहुँचता है।
 ## खाद्य शृंखला के प्रकार
 | प्रकार | आरंभ | उदाहरण |
 | चराई | हरे पौधे | घास → टिड्डा → मेंढक → साँप → मोर |
@@ -325,7 +332,8 @@ Question 2. Why is a sedimentary cycle less secure? Answer: the element is locke
 ## अभ्यास
 प्रश्न 1. तालाब में जैवभार का पिरामिड उलटा क्यों हो सकता है? उत्तर: प्लवक का भार एक क्षण में कम होता है, पर वे बहुत तेज़ी से बनते हैं।
 प्रश्न 2. जैव-आवर्धन के लिए विष में कौन-से गुण चाहिए? उत्तर: स्थायी हो, वसा में घुले और शरीर से न निकले।`,
-en:`A food chain is the straight order in which one organism eats another and energy moves on. A single chain of this kind is rare in nature; many chains interlock to make a food web. A pyramid shows these relations as numbers, weight or energy.
+en:`## Introduction
+A food chain is the straight order in which one organism eats another and energy moves on, as from grass to grasshopper, frog and snake. A single chain of this kind is rare in nature; many chains interlock to make a food web. An ecological pyramid pictures these relations as numbers, weight or energy. To understand the three is also to see why the decline of one organism, or a poison put on a field, has effects that reach so far.
 ## Types of food chain
 | Type | Beginning | Example |
 | Grazing | Green plants | Grass → grasshopper → frog → snake → peacock |
@@ -368,7 +376,8 @@ Question 1. Why may the biomass pyramid of a pond be inverted? Answer: the weigh
 Question 2. What properties must a poison have for biomagnification? Answer: it must be lasting, soluble in fat and not leave the body.`},
 
 /* 5. मानव की अंतःक्रिया एवं प्रभाव */
-{hi:`मनुष्य और पर्यावरण का संबंध दोतरफ़ा है। पर्यावरण जीविका के अवसर और सीमाएँ देता है, और मनुष्य उन्हें तकनीक तथा संगठन से बदलता है। यह बदलाव हमेशा हुआ है; नया है उसका आकार और उसकी गति।
+{hi:`## परिचय
+मनुष्य और पर्यावरण का संबंध दोतरफ़ा है। पर्यावरण जीविका के अवसर और सीमाएँ देता है, और मनुष्य उन्हें तकनीक तथा संगठन से बदलता है। पहाड़ का सीढ़ीदार खेत इसका अच्छा उदाहरण है: ढाल ने खेती कठिन बनाई और मनुष्य ने ढाल को ही बदल दिया। यह बदलाव हमेशा हुआ है; नया है उसका आकार और उसकी गति। आगे इस संबंध का इतिहास, प्रभाव को मापने के तरीके और साझा संसाधनों को बचाने के उपाय देखेंगे।
 ## संबंध का इतिहास
 | अवस्था | ऊर्जा का आधार | पर्यावरण पर प्रभाव |
 | आखेट और संग्रह | मानव श्रम, आग | स्थानीय; कुछ बड़े जीवों का घटना |
@@ -404,7 +413,8 @@ Question 2. What properties must a poison have for biomagnification? Answer: it 
 ## अभ्यास
 प्रश्न 1. IPAT में तकनीक प्रभाव घटा भी सकती है? उत्तर: हाँ, स्वच्छ तकनीक T का मान घटाती है।
 प्रश्न 2. EIA परियोजना के किस चरण में होनी चाहिए? उत्तर: स्वीकृति से पहले, योजना के चरण में।`,
-en:`The relation of people and environment runs both ways. The environment offers opportunities and limits for livelihood, and people change them through technology and organisation. Such change has always occurred; what is new is its size and speed.
+en:`## Introduction
+The relation of people and environment runs both ways. The environment offers opportunities and limits for livelihood, and people change them through technology and organisation. The terraced field of the hills is a good example: the slope made farming hard, and people altered the slope itself. Such change has always occurred; what is new is its size and speed. We shall look at the history of this relation, ways of measuring impact and means of saving common resources.
 ## History of the relation
 | Stage | Basis of energy | Effect on environment |
 | Hunting and gathering | Human labour, fire | Local; decline of some large animals |

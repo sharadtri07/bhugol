@@ -1,11 +1,12 @@
-/* NET इकाई 2 (जलवायु विज्ञान): अध्ययन नोट्स, टॉपिक 1–5। मौलिक लेखन; हर टॉपिक हर भाषा में लगभग 700 शब्द।
+/* NET इकाई 2 (जलवायु विज्ञान): अध्ययन नोट्स, टॉपिक 1–5। मौलिक लेखन; हर टॉपिक हर भाषा में 50–100 शब्द का परिचय और उसके बाद अधिकतम 700 शब्द।
  * चिह्न और बनावट net-u1-notes-1.js जैसी: BHUGOL.NET_NOTES[इकाई-क्रम][टॉपिक-क्रम] = {hi, en}; क्रम net.js के items जैसा। */
 window.BHUGOL = window.BHUGOL || {};
 BHUGOL.NET_NOTES = BHUGOL.NET_NOTES || {};
 BHUGOL.NET_NOTES[1] = [
 
 /* 1. वायुमंडल का संघटन एवं संरचना */
-{hi:`वायुमंडल गैसों, जलवाष्प और महीन कणों का वह आवरण है जिसे पृथ्वी का गुरुत्व थामे रखता है। यह बहुत पतला है: इसका लगभग आधा द्रव्यमान नीचे के 5.5 किमी में और लगभग 99% नीचे के 30 किमी में है। मौसम, जीवन और ताप-संतुलन तीनों इसी पर टिके हैं।
+{hi:`## परिचय
+वायुमंडल गैसों, जलवाष्प और महीन कणों का वह आवरण है जिसे पृथ्वी का गुरुत्व थामे रखता है। पृथ्वी के आकार के सामने यह बहुत पतला है: इसका लगभग आधा द्रव्यमान नीचे के 5.5 किमी में और लगभग 99% नीचे के 30 किमी में है। फिर भी मौसम, जीवन और ताप-संतुलन तीनों इसी पर टिके हैं। यह हमें साँस देता है, सूर्य की हानिकारक किरणें रोकता है और रात में पृथ्वी को बहुत ठंडा नहीं होने देता। आगे देखेंगे कि यह किससे बना है और इसकी परतें कैसे पहचानी जाती हैं।
 ## संघटन
 वायुमंडल के घटक तीन प्रकार के हैं: स्थायी गैसें, परिवर्ती गैसें और निलंबित कण।
 | घटक | शुष्क वायु में आयतन | मुख्य भूमिका |
@@ -44,7 +45,8 @@ BHUGOL.NET_NOTES[1] = [
 ## अभ्यास
 प्रश्न 1. अभिकथन: विषुवत रेखा पर क्षोभसीमा सबसे ऊँची है। कारण: वहाँ संवहन प्रबल है। उत्तर: दोनों सही हैं और कारण सही व्याख्या है।
 प्रश्न 2. जेट विमान निचले समतापमंडल में उड़ना क्यों पसंद करते हैं? उत्तर: वहाँ वायु स्थिर है और बादल बहुत कम हैं।`,
-en:`The atmosphere is the envelope of gases, water vapour and fine particles held to the Earth by gravity. It is very thin: about half of its mass lies in the lowest 5.5 km and about 99% in the lowest 30 km. Weather, life and the heat balance all depend on it.
+en:`## Introduction
+The atmosphere is the envelope of gases, water vapour and fine particles held to the Earth by gravity. Beside the size of the Earth it is very thin: about half of its mass lies in the lowest 5.5 km and about 99% in the lowest 30 km. Yet weather, life and the heat balance all depend on it. It gives us breath, stops harmful rays of the Sun and keeps the nights from becoming very cold. We shall see what it is made of and how its layers are recognised.
 ## Composition
 Its constituents are of three kinds: permanent gases, variable gases and suspended particles.
 | Constituent | Volume in dry air | Main role |
@@ -85,7 +87,8 @@ Question 1. Assertion: the tropopause is highest at the equator. Reason: convect
 Question 2. Why do jet aircraft prefer the lower stratosphere? Answer: the air is stable there and clouds are very few.`},
 
 /* 2. सूर्यातप */
-{hi:`सूर्यातप वह सौर विकिरण है जो पृथ्वी तक पहुँचता है। पृथ्वी की सतह के लगभग सभी प्राकृतिक प्रक्रमों, जैसे पवन, वर्षा, धाराएँ और पौधों की वृद्धि, की ऊर्जा यहीं से आती है। भूगर्भ से आने वाली ऊष्मा इसकी तुलना में नगण्य है।
+{hi:`## परिचय
+सूर्यातप वह सौर विकिरण है जो पृथ्वी तक पहुँचता है। पवन, वर्षा, धाराएँ और पौधों की वृद्धि, सतह के लगभग सभी प्राकृतिक प्रक्रम इसी ऊर्जा से चलते हैं; भूगर्भ से आने वाली ऊष्मा इसकी तुलना में नगण्य है। पर सूर्यातप हर जगह और हर समय बराबर नहीं मिलता। दोपहर की सीधी किरणें तेज़ लगती हैं और शाम की तिरछी किरणें हल्की; यही अंतर बड़े पैमाने पर विषुवत प्रदेश को गर्म और ध्रुवों को ठंडा रखता है। इस टॉपिक में इसी असमान वितरण के कारण समझेंगे।
 ## सौर विकिरण के मूल नियम
 - सौर स्थिरांक: पृथ्वी की औसत दूरी पर, वायुमंडल के ऊपर, सूर्य की किरणों के लंबवत तल पर लगभग 1361 वाट प्रति वर्ग मीटर। यह पूरी तरह स्थिर नहीं है; 11 वर्षीय सौर कलंक चक्र में लगभग 0.1% बदलता है।
 - स्टीफ़न-बोल्ट्ज़मान नियम: पिंड से निकली ऊर्जा उसके परम ताप के चौथे घात के अनुपात में होती है।
@@ -115,18 +118,18 @@ Question 2. Why do jet aircraft prefer the lower stratosphere? Answer: the air i
 - वायुमंडल के ऊपर वार्षिक योग विषुवत रेखा पर अधिकतम है और ध्रुवों पर उसका लगभग 40% रह जाता है।
 - सतह पर अधिकतम विषुवत रेखा पर नहीं, बल्कि लगभग 20°–30° अक्षांश के मेघरहित मरुस्थलों में मिलता है, क्योंकि विषुवतीय बादल बहुत विकिरण लौटा देते हैं।
 - 21 जून के आसपास वायुमंडल के ऊपर एक दिन का सर्वाधिक सूर्यातप उत्तर ध्रुव पर होता है, क्योंकि वहाँ दिन 24 घंटे का है। फिर भी ध्रुव ठंडा रहता है: हिम अधिकांश ऊर्जा लौटा देता है और शेष पिघलाने में खर्च होती है।
-ऋतुगत अंतर विषुवत रेखा पर सबसे कम और ध्रुवों की ओर सबसे अधिक है।
 ## अधिकतम ताप में विलंब
 दिन का अधिकतम सूर्यातप दोपहर 12 बजे होता है, पर अधिकतम ताप प्रायः 2 से 4 बजे। इसका कारण है कि जब तक आने वाली ऊर्जा जाने वाली से अधिक है, ताप बढ़ता रहता है। इसी तरह वर्ष में स्थल पर ताप का चरम अयनांत के लगभग एक महीने बाद और महासागर पर लगभग दो महीने बाद आता है।
 ## भारत का संदर्भ
-पश्चिमी राजस्थान और लद्दाख में सूर्यातप बहुत अधिक है: एक जगह बादल कम हैं, दूसरी जगह ऊँचाई पर वायु विरल और स्वच्छ है। पूर्वोत्तर में बादलों से यह कम रहता है। राष्ट्रीय सौर मिशन के बड़े संयंत्र इसी कारण भड़ला (राजस्थान) जैसे स्थानों पर बने।
+पश्चिमी राजस्थान और लद्दाख में सूर्यातप बहुत अधिक है: एक जगह बादल कम हैं, दूसरी जगह ऊँचाई पर वायु विरल और स्वच्छ है। राष्ट्रीय सौर मिशन के बड़े संयंत्र इसी कारण भड़ला (राजस्थान) जैसे स्थानों पर बने।
 ## परीक्षा बिंदु
 - सूर्यातप और ताप एक नहीं हैं; पहला ऊर्जा की प्राप्ति है, दूसरा उसका एक परिणाम।
 - सौर स्थिरांक का मान लंबवत तल के लिए है। पूरी गोल पृथ्वी पर औसत उसका चौथाई, लगभग 340 वाट प्रति वर्ग मीटर, है।
 ## अभ्यास
 प्रश्न 1. जनवरी में पृथ्वी सूर्य के निकट है, फिर उत्तर भारत में शीत क्यों? उत्तर: किरणें तिरछी और दिन छोटे होते हैं; झुकाव का प्रभाव दूरी से बड़ा है।
 प्रश्न 2. सतह पर अधिकतम सूर्यातप उपोष्ण मरुस्थलों में क्यों है? उत्तर: वहाँ बादल और जलवाष्प कम हैं।`,
-en:`Insolation is the solar radiation that reaches the Earth. It supplies the energy for almost every natural process at the surface, such as winds, rain, currents and plant growth. Heat from the Earth’s interior is negligible in comparison.
+en:`## Introduction
+Insolation is the solar radiation that reaches the Earth. Winds, rain, currents and plant growth, in fact almost every natural process at the surface, run on this energy; heat from the Earth’s interior is negligible in comparison. But insolation is not equal at all places and times. The direct rays of noon feel strong and the slanting rays of evening weak. On a large scale the same difference keeps the equatorial lands warm and the poles cold. This topic explains the causes of that unequal distribution.
 ## Basic laws of solar radiation
 - Solar constant: about 1361 watts per square metre on a surface at right angles to the rays, above the atmosphere, at the Earth’s mean distance. It is not perfectly constant; it varies by about 0.1% in the 11-year sunspot cycle.
 - Stefan–Boltzmann law: the energy given out by a body is proportional to the fourth power of its absolute temperature.
@@ -156,11 +159,10 @@ Radiation arrives at the surface in two forms, direct and diffuse. Their sum is 
 - Above the atmosphere the annual total is greatest at the equator, and the poles get about 40% of it.
 - At the surface the maximum is not at the equator but in the cloudless deserts at about 20°–30° latitude, because equatorial clouds send back much radiation.
 - Around 21 June the greatest insolation for a single day above the atmosphere is at the North Pole, where the day lasts 24 hours. The pole stays cold all the same: snow reflects most of the energy and melting uses up the rest.
-Seasonal contrast is least at the equator and greatest towards the poles.
 ## Lag of maximum temperature
 Insolation is greatest at noon, but temperature usually peaks between 2 and 4 p.m. Temperature goes on rising as long as incoming energy exceeds outgoing energy. In the same way the yearly peak comes about one month after the solstice over land and about two months after it over oceans.
 ## The Indian context
-Insolation is very high in western Rajasthan and Ladakh: one has few clouds, the other has thin, clean air at high altitude. In the north-east clouds keep it lower. This is why large plants of the National Solar Mission stand at places such as Bhadla in Rajasthan.
+Insolation is very high in western Rajasthan and Ladakh: one has few clouds, the other has thin, clean air at high altitude. This is why large plants of the National Solar Mission stand at places such as Bhadla in Rajasthan.
 ## Exam points
 - Insolation and temperature are not the same; the first is receipt of energy, the second one of its results.
 - The solar constant refers to a surface at right angles to the rays. Averaged over the whole globe it is one quarter of that, about 340 watts per square metre.
@@ -169,7 +171,8 @@ Question 1. The Earth is nearest the Sun in January, so why is north India cold?
 Question 2. Why is surface insolation greatest in subtropical deserts? Answer: clouds and water vapour are scarce there.`},
 
 /* 3. पृथ्वी का ऊष्मा बजट */
-{hi:`पृथ्वी जितनी ऊर्जा सूर्य से पाती है, लंबे समय में लगभग उतनी ही अंतरिक्ष को लौटा देती है। इस आय-व्यय के हिसाब को ऊष्मा बजट कहते हैं। बजट संतुलित रहे तो औसत ताप स्थिर रहता है; असंतुलन हो तो ग्रह गर्म या ठंडा होने लगता है।
+{hi:`## परिचय
+पृथ्वी जितनी ऊर्जा सूर्य से पाती है, लंबे समय में लगभग उतनी ही अंतरिक्ष को लौटा देती है। इसे घर के आय-व्यय की तरह समझें: आय सूर्य की लघु तरंगें हैं और व्यय पृथ्वी की दीर्घ तरंगें। इसी हिसाब को ऊष्मा बजट कहते हैं। बजट संतुलित रहे तो औसत ताप स्थिर रहता है; आय अधिक हो तो ग्रह गर्म होने लगता है, कम हो तो ठंडा। पवन, महासागरीय धाराएँ और आज का जलवायु परिवर्तन, तीनों को समझने की कुंजी यही बजट है।
 ## 100 इकाई का हिसाब
 पाठ्यपुस्तकों में आने वाले विकिरण को 100 इकाई मानकर समझाया जाता है।
 | मद | इकाई |
@@ -178,7 +181,7 @@ Question 2. Why is surface insolation greatest in subtropical deserts? Answer: c
 | भूतल द्वारा अवशोषित | 51 |
 भूतल की 51 इकाइयाँ इस तरह लौटती हैं:
 - 17 इकाई दीर्घ तरंग के रूप में सीधे अंतरिक्ष में।
-- 34 इकाई वायुमंडल को: वाष्पीकरण की गुप्त ऊष्मा से 19, संवहन और विक्षोभ से 9 और विकिरण के अवशोषण से 6।
+- 34 इकाई वायुमंडल को: वाष्पीकरण की गुप्त ऊष्मा (भाप में छिपी ऊष्मा) से 19, संवहन और विक्षोभ से 9 और विकिरण के अवशोषण से 6।
 वायुमंडल के पास अब 14 + 34 = 48 इकाइयाँ हैं, जिन्हें वह अंतरिक्ष में छोड़ देता है। कुल वापसी 35 + 17 + 48 = 100 हुई।
 ## आधुनिक उपग्रह मान
 उपग्रहों ने इन अंकों को सुधारा है। ट्रेनबर्थ और सहयोगियों (2009) के अनुसार वायुमंडल के ऊपर औसत आय लगभग 341 वाट प्रति वर्ग मीटर है।
@@ -218,7 +221,8 @@ Question 2. Why is surface insolation greatest in subtropical deserts? Answer: c
 ## अभ्यास
 प्रश्न 1. वायुमंडल से अंतरिक्ष में कितनी इकाइयाँ जाती हैं? उत्तर: 48, यानी 14 और 34 का योग।
 प्रश्न 2. मेघयुक्त रातें गर्म क्यों होती हैं? उत्तर: बादल दीर्घ तरंगें सोखकर सतह की ओर लौटाते हैं।`,
-en:`Over a long period the Earth returns to space about as much energy as it gets from the Sun. The account of this income and expenditure is the heat budget. If it balances, mean temperature stays steady; if not, the planet begins to warm or cool.
+en:`## Introduction
+Over a long period the Earth returns to space about as much energy as it gets from the Sun. Think of it as household accounts: the income is the short waves of the Sun and the expenditure the long waves of the Earth. This account is the heat budget. If it balances, mean temperature stays steady; if income is greater the planet begins to warm, and if it is less, to cool. The budget is the key to winds, ocean currents and present climate change alike.
 ## The account in 100 units
 Textbooks explain it by taking incoming radiation as 100 units.
 | Item | Units |
@@ -227,7 +231,7 @@ Textbooks explain it by taking incoming radiation as 100 units.
 | Absorbed by the ground | 51 |
 The 51 units of the ground are returned in this way:
 - 17 units as long waves straight to space.
-- 34 units to the atmosphere: 19 as latent heat of evaporation, 9 by convection and turbulence and 6 by absorption of radiation.
+- 34 units to the atmosphere: 19 as latent heat of evaporation (heat hidden in the vapour), 9 by convection and turbulence and 6 by absorption of radiation.
 The atmosphere now has 14 + 34 = 48 units, which it sends to space. The total return is 35 + 17 + 48 = 100.
 ## Modern satellite values
 Satellites have improved these figures. According to Trenberth and others (2009) mean income at the top of the atmosphere is about 341 watts per square metre.
@@ -270,7 +274,8 @@ Question 1. How many units go from the atmosphere to space? Answer: 48, the sum 
 Question 2. Why are cloudy nights warm? Answer: clouds absorb long waves and send them back to the surface.`},
 
 /* 4. तापमान, वायुदाब एवं पवनें */
-{hi:`तापमान, वायुदाब और पवन एक ही शृंखला की कड़ियाँ हैं। असमान तापन से दाब में अंतर बनता है और दाब का अंतर पवन चलाता है। इसलिए इन्हें अलग-अलग याद करने के बजाय कारण और परिणाम के रूप में पढ़ना अच्छा है।
+{hi:`## परिचय
+तापमान, वायुदाब और पवन एक ही शृंखला की तीन कड़ियाँ हैं। सूर्य सतह को असमान रूप से गर्म करता है; गर्म वायु फैलकर हल्की होती है और ठंडी वायु भारी, इसलिए दाब में अंतर बनता है। वायु उच्च दाब से निम्न दाब की ओर चलती है, और यही चलती वायु पवन है। समुद्र तट पर दिन में समुद्र से और रात में स्थल से आने वाली हवा इसका छोटा उदाहरण है। इसलिए इन्हें अलग-अलग याद करने के बजाय कारण और परिणाम के रूप में पढ़ना अच्छा है।
 ## तापमान के नियंत्रक
 - अक्षांश: सूर्य की किरणों का कोण।
 - ऊँचाई: औसतन 6.5°C प्रति किमी की कमी।
@@ -289,7 +294,7 @@ Question 2. Why are cloudy nights warm? Answer: clouds absorb long waves and sen
 | ध्रुवीय उच्च | 90° के पास | तापीय |
 उपोष्ण उच्च दाब को अश्व अक्षांश भी कहते हैं। पेटियाँ सूर्य के साथ 5°–10° खिसकती हैं। भूमध्यसागरीय जलवायु की शीतकालीन वर्षा इसी खिसकाव का परिणाम है। वास्तव में स्थल और जल के अंतर से ये पेटियाँ टूटकर कोशिकाओं में बँट जाती हैं, जैसे शीतकाल का साइबेरियाई उच्च दाब।
 ## पवन पर लगने वाले बल
-1. दाब प्रवणता बल: समदाब रेखाओं के समकोण पर, उच्च से निम्न की ओर। रेखाएँ जितनी पास, पवन उतनी तेज़।
+1. दाब प्रवणता बल: समदाब रेखाओं (समान दाब वाले स्थानों को जोड़ने वाली रेखाएँ) के समकोण पर, उच्च से निम्न की ओर। रेखाएँ जितनी पास, पवन उतनी तेज़।
 2. कोरिऑलिस बल: पृथ्वी के घूर्णन से; उत्तरी गोलार्ध में दाईं और दक्षिणी में बाईं ओर मोड़ता है। विषुवत रेखा पर शून्य और ध्रुवों पर अधिकतम। यह केवल दिशा बदलता है, चाल नहीं।
 3. घर्षण: लगभग 1 किमी की ऊँचाई तक; चाल घटाता है।
 4. अभिकेंद्री प्रभाव: जहाँ समदाब रेखाएँ वक्र हों।
@@ -318,7 +323,8 @@ Question 2. Why are cloudy nights warm? Answer: clouds absorb long waves and sen
 ## अभ्यास
 प्रश्न 1. ऊपरी वायु में पवन समदाब रेखाओं के समांतर क्यों चलती है? उत्तर: घर्षण नहीं होता और दो बल एक-दूसरे को संतुलित करते हैं।
 प्रश्न 2. कौन-सी दाब पेटियाँ गतिक हैं? उत्तर: उपोष्ण उच्च और उप-ध्रुवीय निम्न।`,
-en:`Temperature, pressure and wind are links of one chain. Unequal heating creates differences of pressure, and pressure differences drive the wind. It is better to read them as cause and effect than to memorise them apart.
+en:`## Introduction
+Temperature, pressure and wind are three links of one chain. The Sun heats the surface unequally; warm air expands and becomes light while cold air is heavy, so differences of pressure arise. Air moves from high to low pressure, and this moving air is wind. The breeze that blows on a coast from the sea by day and from the land by night is a small example. It is therefore better to read the three as cause and effect than to memorise them apart.
 ## Controls of temperature
 - Latitude: the angle of the Sun’s rays.
 - Altitude: an average fall of 6.5°C per km.
@@ -337,7 +343,7 @@ Standard pressure at sea level is 1013.25 millibars (hectopascals). It falls qui
 | Polar high | Near 90° | Thermal |
 The subtropical highs are also called the horse latitudes. The belts shift 5°–10° with the Sun. The winter rain of the Mediterranean climate results from this shift. In reality contrasts of land and sea break the belts into cells, such as the Siberian high of winter.
 ## Forces acting on wind
-1. Pressure-gradient force: at right angles to isobars, from high to low. The closer the lines, the stronger the wind.
+1. Pressure-gradient force: at right angles to isobars (lines joining places of equal pressure), from high to low. The closer the lines, the stronger the wind.
 2. Coriolis force: due to the Earth’s rotation; it turns wind to the right in the northern and to the left in the southern hemisphere. It is zero at the equator and greatest at the poles. It changes direction only, not speed.
 3. Friction: up to a height of about 1 km; it reduces speed.
 4. Centripetal effect: where isobars are curved.
@@ -368,7 +374,8 @@ Question 1. Why does wind in the upper air blow parallel to isobars? Answer: the
 Question 2. Which pressure belts are dynamic? Answer: the subtropical high and the sub-polar low.`},
 
 /* 5. वायुमंडलीय परिसंचरण */
-{hi:`वायुमंडलीय परिसंचरण वायु की वह विश्वव्यापी गति है जो निम्न अक्षांशों की अतिरिक्त ऊष्मा को ध्रुवों की ओर ले जाती है। इसमें कोशिकाएँ, जेट धाराएँ, वायुराशियाँ, वाताग्र और घूमते हुए तंत्र सब एक-दूसरे से जुड़े हैं।
+{hi:`## परिचय
+वायुमंडलीय परिसंचरण वायु की वह विश्वव्यापी गति है जो निम्न अक्षांशों की अतिरिक्त ऊष्मा को ध्रुवों की ओर ले जाती है। यह न हो तो विषुवत प्रदेश लगातार गर्म और ध्रुव लगातार ठंडे होते जाएँगे। यह काम कई स्तरों पर होता है: विशाल कोशिकाएँ, ऊपर की जेट धाराएँ, वायुराशियाँ, उनके बीच के वाताग्र, और चक्रवात जैसे घूमते हुए तंत्र। ये सब एक-दूसरे से जुड़े हैं। भारत की शीतकालीन वर्षा और बंगाल की खाड़ी के चक्रवात इसी व्यवस्था के भाग हैं।
 ## त्रि-कोशिकीय मॉडल
 | कोशिका | अक्षांश | स्वरूप |
 | हैडली | 0°–30° | तापीय; विषुवत रेखा पर उत्थान, उपोष्ण में अवतलन |
@@ -420,7 +427,8 @@ Question 2. Which pressure belts are dynamic? Answer: the subtropical high and t
 ## अभ्यास
 प्रश्न 1. स्थल पर पहुँचकर उष्णकटिबंधीय चक्रवात क्यों कमज़ोर होता है? उत्तर: जलवाष्प की आपूर्ति कटती है और घर्षण बढ़ता है।
 प्रश्न 2. लंबी, हल्की वर्षा किस वाताग्र की पहचान है? उत्तर: उष्ण वाताग्र।`,
-en:`Atmospheric circulation is the worldwide movement of air that carries the surplus heat of low latitudes towards the poles. Cells, jet streams, air masses, fronts and rotating systems are all parts of it.
+en:`## Introduction
+Atmospheric circulation is the worldwide movement of air that carries the surplus heat of low latitudes towards the poles. Without it the equatorial lands would grow steadily hotter and the poles steadily colder. The work is done at several levels: vast cells, jet streams aloft, air masses, the fronts between them, and rotating systems such as cyclones. All are parts of one whole. The winter rain of north India and the cyclones of the Bay of Bengal belong to the same arrangement.
 ## The three-cell model
 | Cell | Latitude | Nature |
 | Hadley | 0°–30° | Thermal; air rises at the equator and sinks in the subtropics |

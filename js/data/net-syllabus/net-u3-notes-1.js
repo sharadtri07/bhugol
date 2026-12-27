@@ -1,11 +1,12 @@
-/* NET इकाई 3 (समुद्र विज्ञान): अध्ययन नोट्स, टॉपिक 1–4। मौलिक लेखन; हर टॉपिक हर भाषा में लगभग 700 शब्द।
+/* NET इकाई 3 (समुद्र विज्ञान): अध्ययन नोट्स, टॉपिक 1–4। मौलिक लेखन; हर टॉपिक हर भाषा में 50–100 शब्द का परिचय और उसके बाद अधिकतम 700 शब्द।
  * चिह्न और बनावट net-u1-notes-1.js जैसी: BHUGOL.NET_NOTES[इकाई-क्रम][टॉपिक-क्रम] = {hi, en}; क्रम net.js के items जैसा। */
 window.BHUGOL = window.BHUGOL || {};
 BHUGOL.NET_NOTES = BHUGOL.NET_NOTES || {};
 BHUGOL.NET_NOTES[2] = [
 
 /* 1. महासागरों का उच्चावच */
-{hi:`पृथ्वी की सतह का लगभग 71% भाग महासागरों से ढका है और उनकी औसत गहराई लगभग 3,700 मीटर है। उनका नितल समतल थाली नहीं है; वहाँ स्थल से भी लंबी पर्वत शृंखलाएँ, गहरी खाइयाँ और विशाल मैदान हैं। गहराई और ऊँचाई के क्षेत्रफल-वितरण को उच्चतादर्शी (हिप्सोग्राफ़िक) वक्र से दिखाते हैं।
+{hi:`## परिचय
+पृथ्वी की सतह का लगभग 71% भाग महासागरों से ढका है और उनकी औसत गहराई लगभग 3,700 मीटर है। यदि यह सारा जल हटा दिया जाए, तो नीचे समतल थाली नहीं, बल्कि स्थल से भी लंबी पर्वत शृंखलाएँ, गहरी खाइयाँ और विशाल मैदान दिखेंगे। गहराई और ऊँचाई के क्षेत्रफल-वितरण को उच्चतादर्शी (हिप्सोग्राफ़िक) वक्र से दिखाते हैं। इस टॉपिक में तट से गहरे सागर की ओर चलते हुए नितल के हर भाग को, फिर तीनों बड़े महासागरों को और उन पर जमा निक्षेपों को समझेंगे।
 ## नितल कैसे मापा जाता है
 पहले रस्सी में भार बाँधकर गहराई नापी जाती थी। चैलेंजर अभियान (1872–76) ने इसी विधि से पहला विश्वव्यापी चित्र दिया। बीसवीं सदी में प्रतिध्वनि मापन आया: ध्वनि जल में लगभग 1,500 मीटर प्रति सेकंड चलती है, इसलिए लौटने के समय से गहराई निकल आती है। आज बहु-किरण सोनार और उपग्रह तुंगतामापी साथ काम करते हैं। मैरी थार्प और ब्रूस हीज़ेन के मानचित्रों ने मध्य-महासागरीय कटक की भ्रंश घाटी को उजागर किया।
 ## महाद्वीपीय उपांत
@@ -18,7 +19,7 @@ BHUGOL.NET_NOTES[2] = [
 ## गहन सागर के रूप
 - वितलीय मैदान: 3,000–6,000 मीटर पर; पृथ्वी के सबसे समतल भाग, क्योंकि महीन अवसाद ने असमानताएँ ढक दी हैं।
 - मध्य-महासागरीय कटक: लगभग 65,000 किमी लंबा तंत्र; यहीं नया नितल बनता है। आइसलैंड इसका जल के ऊपर आया भाग है।
-- गर्त या खाई: अधोगमन क्षेत्र में; मारियाना की चैलेंजर डीप लगभग 10,900 मीटर गहरी है।
+- गर्त या खाई: अधोगमन क्षेत्र में, जहाँ एक प्लेट दूसरी के नीचे जाती है; मारियाना की चैलेंजर डीप लगभग 10,900 मीटर गहरी है।
 - समुद्री पर्वत और गयोट: ज्वालामुखी पर्वत 1,000 मीटर से ऊँचे हों तो समुद्री पर्वत; लहरों से कटकर सपाट शिखर वाले गयोट कहलाते हैं, जिन्हें हेस (1946) ने पहचाना।
 ## तीन महासागरों की तुलना
 | महासागर | पहचान | मुख्य कटक | प्रमुख गर्त |
@@ -39,7 +40,8 @@ BHUGOL.NET_NOTES[2] = [
 ## अभ्यास
 प्रश्न 1. प्रशांत के तट पर मग्नतट सँकरे क्यों हैं? उत्तर: वहाँ सक्रिय उपांत है और खाई महाद्वीप के बहुत पास है।
 प्रश्न 2. गयोट का शिखर सपाट क्यों होता है? उत्तर: समुद्र तल के पास रहते समय लहरों ने उसे काटा, फिर वह धँस गया।`,
-en:`Oceans cover about 71% of the Earth’s surface and their mean depth is about 3,700 metres. Their floor is not a flat plate; it has mountain chains longer than any on land, deep trenches and vast plains. The distribution of area by depth and height is shown by the hypsographic curve.
+en:`## Introduction
+Oceans cover about 71% of the Earth’s surface and their mean depth is about 3,700 metres. If all this water were removed we should see not a flat plate but mountain chains longer than any on land, deep trenches and vast plains. The distribution of area by depth and height is shown by the hypsographic curve. In this topic we go from the coast to the deep sea part by part, and then look at the three great oceans and the deposits that lie on their floor.
 ## How the floor is measured
 Depth was once found by lowering a weight on a rope. The Challenger expedition (1872–76) gave the first worldwide picture in this way. Echo sounding came in the twentieth century: sound travels about 1,500 metres per second in water, so depth follows from the time of return. Today multibeam sonar and satellite altimeters work together. The maps of Marie Tharp and Bruce Heezen brought out the rift valley of the mid-ocean ridge.
 ## Continental margin
@@ -52,7 +54,7 @@ Submarine canyons cut deeply into the slope. Rivers made the upper part of some 
 ## Features of the deep sea
 - Abyssal plains: at 3,000–6,000 metres; the flattest parts of the Earth, because fine sediment has buried the irregularities.
 - Mid-ocean ridges: a system about 65,000 km long where new floor is made. Iceland is a part that rises above the water.
-- Trenches: in zones of subduction; the Challenger Deep in the Mariana Trench is about 10,900 metres deep.
+- Trenches: in zones of subduction, where one plate sinks below another; the Challenger Deep in the Mariana Trench is about 10,900 metres deep.
 - Seamounts and guyots: volcanic mountains higher than 1,000 metres are seamounts; those cut flat by waves are guyots, recognised by Hess (1946).
 ## Three oceans compared
 | Ocean | Mark | Main ridge | Chief trenches |
@@ -75,7 +77,8 @@ Question 1. Why are shelves narrow around the Pacific? Answer: the margin is act
 Question 2. Why is the top of a guyot flat? Answer: waves cut it while it stood near sea level, and it then sank.`},
 
 /* 2. संघटन: तापमान, घनत्व एवं लवणता */
-{hi:`समुद्री जल के तीन गुण, तापमान, लवणता और घनत्व, मिलकर तय करते हैं कि जल कहाँ डूबेगा, कहाँ उठेगा और किस जीव को पोषण मिलेगा। पहले दो कारण हैं और घनत्व उनका परिणाम।
+{hi:`## परिचय
+समुद्र का जल हर जगह एक-सा नहीं है। कहीं वह गर्म है, कहीं ठंडा; कहीं अधिक खारा, कहीं कम। तापमान और लवणता मिलकर उसका घनत्व, यानी भारीपन, तय करते हैं: ठंडा और खारा जल भारी होकर डूबता है, गर्म और कम खारा जल ऊपर रहता है। इस तरह पहले दो गुण कारण हैं और तीसरा उनका परिणाम। जल कहाँ डूबेगा, कहाँ उठेगा और किस जीव को पोषण मिलेगा, यह सब इन्हीं तीन गुणों से निकलता है।
 ## तापमान
 सतह का औसत ताप लगभग 17–18°C है, पर पूरे महासागर का औसत केवल लगभग 4°C, क्योंकि अधिकांश जल गहरा और ठंडा है।
 | परत | गहराई | स्वभाव |
@@ -117,7 +120,8 @@ CTD यंत्र चालकता, ताप और गहराई एक 
 ## अभ्यास
 प्रश्न 1. बाल्टिक की लवणता कम क्यों है? उत्तर: नदियों का जल अधिक, वाष्पीकरण कम और अटलांटिक से जल का आदान-प्रदान सीमित है।
 प्रश्न 2. ध्रुवीय सागर में थर्मोक्लाइन क्यों नहीं बनती? उत्तर: सतह और गहराई दोनों का जल लगभग समान रूप से ठंडा है।`,
-en:`Three properties of sea water, temperature, salinity and density, together decide where water sinks, where it rises and which life is fed. The first two are causes and density is their result.
+en:`## Introduction
+Sea water is not the same everywhere. In places it is warm, in places cold; here more salty, there less. Temperature and salinity together decide its density, that is, how heavy it is: cold, salty water is heavy and sinks, while warm, less salty water stays on top. The first two properties are thus causes and the third is their result. Where water sinks, where it rises and which life is fed all follow from these three properties.
 ## Temperature
 The mean temperature of the surface is about 17–18°C, but that of the whole ocean is only about 4°C, because most of the water is deep and cold.
 | Layer | Depth | Nature |
@@ -161,12 +165,13 @@ Question 1. Why is the salinity of the Baltic low? Answer: river water is plenti
 Question 2. Why is there no thermocline in a polar sea? Answer: water at the surface and at depth is almost equally cold.`},
 
 /* 3. परिसंचरण: गर्म एवं ठंडी धाराएँ */
-{hi:`महासागर का जल दो स्तरों पर चलता है। ऊपर की धाराएँ मुख्यतः पवन से चलती हैं और कुल जल का लगभग दसवाँ भाग ही हैं; नीचे का धीमा परिसंचरण घनत्व के अंतर से चलता है। दोनों मिलकर ऊष्मा, लवण, कार्बन और पोषक तत्व बाँटते हैं।
+{hi:`## परिचय
+महासागर का जल कभी स्थिर नहीं रहता; वह नदियों की तरह निश्चित दिशाओं में बहता है। यह गति दो स्तरों पर होती है। ऊपर की धाराएँ मुख्यतः पवन से चलती हैं और कुल जल का लगभग दसवाँ भाग ही हैं; नीचे का धीमा परिसंचरण घनत्व के अंतर से चलता है। दोनों मिलकर ऊष्मा, लवण, कार्बन और पोषक तत्व पूरे संसार में बाँटते हैं। इसी कारण नॉर्वे के बंदरगाह जाड़े में खुले रहते हैं और पेरू के तट पर मछलियाँ भरपूर मिलती हैं।
 ## धाराओं के कारण
 - प्राथमिक बल: प्रचलित पवनें, सूर्य का तापन और घनत्व का अंतर।
 - द्वितीयक प्रभाव: कोरिऑलिस बल, तटों का आकार और नितल का उच्चावच।
 वी. डब्ल्यू. एकमैन (1905) ने दिखाया कि पवन से चली सतही परत उत्तरी गोलार्ध में पवन से लगभग 45° दाईं ओर मुड़ती है और हर नीचे की परत और मुड़ती जाती है। पूरी परत का औसत परिवहन पवन के समकोण पर होता है। दक्षिणी गोलार्ध में मोड़ बाईं ओर है।
-इसी से उपोष्ण क्षेत्र में जल बीच में जमा होता है और उसके चारों ओर विशाल वलय (जायर) घूमते हैं: उत्तर में घड़ी की दिशा में, दक्षिण में उलटे। उत्तर अटलांटिक के वलय के भीतर शांत सारगैसो सागर है।
+इसी से उपोष्ण क्षेत्र में जल बीच में जमा होता है और उसके चारों ओर विशाल गोलाकार जल-प्रवाह, यानी वलय (जायर), घूमते हैं: उत्तर में घड़ी की दिशा में, दक्षिण में उलटे। उत्तर अटलांटिक के वलय के भीतर शांत सारगैसो सागर है।
 पश्चिमी किनारे की धाराएँ, जैसे गल्फ स्ट्रीम और क्यूरोशियो, सँकरी, गहरी और तेज़ होती हैं; पूर्वी किनारे की चौड़ी और धीमी। हेनरी स्टॉमेल (1948) ने बताया कि इसका कारण अक्षांश के साथ कोरिऑलिस प्रभाव का बदलना है।
 ## प्रमुख धाराएँ
 | महासागर | गर्म धाराएँ | ठंडी धाराएँ |
@@ -195,12 +200,13 @@ Question 2. Why is there no thermocline in a polar sea? Answer: water at the sur
 ## अभ्यास
 प्रश्न 1. पश्चिमी तटीय मरुस्थलों के पास कैसी धारा बहती है? उत्तर: ठंडी, जैसे हम्बोल्ट और बेंगुएला।
 प्रश्न 2. किस महासागर की धाराएँ ऋतु के साथ उलटती हैं? उत्तर: उत्तरी हिंद महासागर की।`,
-en:`Ocean water moves at two levels. The currents above are driven mainly by wind and hold only about a tenth of all the water; the slow circulation below is driven by differences of density. Together they distribute heat, salt, carbon and nutrients.
+en:`## Introduction
+Ocean water is never still; like rivers it flows in definite directions. The movement takes place at two levels. The currents above are driven mainly by wind and hold only about a tenth of all the water; the slow circulation below is driven by differences of density. Together they distribute heat, salt, carbon and nutrients over the whole world. This is why the ports of Norway stay open in winter and why fish are so plentiful off the coast of Peru.
 ## Causes of currents
 - Primary forces: prevailing winds, heating by the Sun and differences of density.
 - Secondary effects: the Coriolis force, the shape of coasts and the relief of the floor.
 V. W. Ekman (1905) showed that a surface layer driven by wind turns about 45° to the right of the wind in the northern hemisphere, and that each layer below turns farther. The mean transport of the whole layer is at right angles to the wind. In the southern hemisphere the turn is to the left.
-As a result water piles up in the middle of the subtropics and huge gyres circle round it: clockwise in the north, the opposite in the south. The calm Sargasso Sea lies within the gyre of the North Atlantic.
+As a result water piles up in the middle of the subtropics and gyres, huge circular flows, move round it: clockwise in the north, the opposite in the south. The calm Sargasso Sea lies within the gyre of the North Atlantic.
 Currents of the western side, such as the Gulf Stream and the Kuroshio, are narrow, deep and fast; those of the eastern side are broad and slow. Henry Stommel (1948) explained that the cause is the change of the Coriolis effect with latitude.
 ## Main currents
 | Ocean | Warm currents | Cold currents |
@@ -231,7 +237,8 @@ Question 1. What kind of current flows beside west-coast deserts? Answer: a cold
 Question 2. In which ocean do currents reverse with the season? Answer: the northern Indian Ocean.`},
 
 /* 4. तरंगें */
-{hi:`तरंग समुद्र की सतह पर ऊर्जा का चलना है, जल का नहीं। लहर आगे बढ़ती है, पर खुले सागर में जल का कण लगभग गोल घेरे में घूमकर अपने स्थान के पास लौट आता है। इसीलिए तैरती बोतल लहरों पर ऊपर-नीचे होती है, उनके साथ तेज़ी से तट की ओर नहीं भागती।
+{hi:`## परिचय
+तरंग समुद्र की सतह पर ऊर्जा का चलना है, जल का नहीं। लहर आगे बढ़ती है, पर खुले सागर में जल का कण लगभग गोल घेरे में घूमकर अपने स्थान के पास लौट आता है। इसीलिए तैरती बोतल लहरों पर ऊपर-नीचे होती है, उनके साथ तेज़ी से तट की ओर नहीं भागती। अधिकतर तरंगें पवन से बनती हैं और तट पर टूटकर अपनी ऊर्जा छोड़ती हैं। यही ऊर्जा कहीं चट्टान काटती है और कहीं रेत जमाकर पुलिन (बीच) बनाती है।
 ## तरंग के अंग
 - शीर्ष और गर्त: सबसे ऊँचा और सबसे नीचा भाग।
 - ऊँचाई: शीर्ष और गर्त के बीच का लंबवत अंतर; आयाम इसका आधा।
@@ -273,7 +280,8 @@ Question 2. In which ocean do currents reverse with the season? Answer: the nort
 ## अभ्यास
 प्रश्न 1. तरंगदैर्ध्य 100 मीटर हो तो तरंग आधार कितनी गहराई पर है? उत्तर: लगभग 50 मीटर पर।
 प्रश्न 2. अंतरीप पर अपरदन अधिक क्यों होता है? उत्तर: अपवर्तन से तरंग ऊर्जा वहाँ सिमट जाती है।`,
-en:`A wave is the movement of energy over the surface of the sea, not of water. The wave advances, but in the open sea a particle of water circles and comes back close to its place. That is why a floating bottle bobs up and down and does not race to the shore with the waves.
+en:`## Introduction
+A wave is the movement of energy over the surface of the sea, not of water. The wave advances, but in the open sea a particle of water circles and comes back close to its place. That is why a floating bottle bobs up and down and does not race to the shore with the waves. Most waves are made by wind and give up their energy when they break on the coast. There this energy cuts rock in one place and piles sand into a beach in another.
 ## Parts of a wave
 - Crest and trough: the highest and lowest parts.
 - Height: the vertical distance between crest and trough; amplitude is half of it.
