@@ -1,4 +1,4 @@
-/* NET इकाई 3 (समुद्र विज्ञान): अध्ययन नोट्स, टॉपिक 1–4। मौलिक लेखन; हर टॉपिक हर भाषा में 50–100 शब्द का परिचय और उसके बाद अधिकतम 700 शब्द।
+/* NET इकाई 3 (समुद्र विज्ञान): अध्ययन नोट्स, टॉपिक 1–4। मौलिक लेखन; हर टॉपिक हर भाषा में कम से कम 150 शब्द का परिचय और उसके बाद अधिकतम 700 शब्द।
  * चिह्न और बनावट net-u1-notes-1.js जैसी: BHUGOL.NET_NOTES[इकाई-क्रम][टॉपिक-क्रम] = {hi, en}; क्रम net.js के items जैसा। */
 window.BHUGOL = window.BHUGOL || {};
 BHUGOL.NET_NOTES = BHUGOL.NET_NOTES || {};
@@ -7,6 +7,7 @@ BHUGOL.NET_NOTES[2] = [
 /* 1. महासागरों का उच्चावच */
 {hi:`## परिचय
 पृथ्वी की सतह का लगभग 71% भाग महासागरों से ढका है और उनकी औसत गहराई लगभग 3,700 मीटर है। यदि यह सारा जल हटा दिया जाए, तो नीचे समतल थाली नहीं, बल्कि स्थल से भी लंबी पर्वत शृंखलाएँ, गहरी खाइयाँ और विशाल मैदान दिखेंगे। गहराई और ऊँचाई के क्षेत्रफल-वितरण को उच्चतादर्शी (हिप्सोग्राफ़िक) वक्र से दिखाते हैं। इस टॉपिक में तट से गहरे सागर की ओर चलते हुए नितल के हर भाग को, फिर तीनों बड़े महासागरों को और उन पर जमा निक्षेपों को समझेंगे।
+गहरे सागर में प्रकाश नहीं पहुँचता और दाब बहुत अधिक है, इसलिए लंबे समय तक मनुष्य नितल के बारे में बहुत कम जानता था। ध्वनि और उपग्रह की मदद से जब उसका मानचित्र बना, तब पता चला कि पृथ्वी की सबसे लंबी पर्वत शृंखला जल के नीचे है। इसी मानचित्र ने प्लेट विवर्तनिकी के लिए बड़ा प्रमाण भी दिया। नितल का आकार आज भी हमारे जीवन से जुड़ा है: उथले मग्नतट पर मछली और पेट्रोलियम मिलते हैं, इंटरनेट की केबलें नितल पर बिछी हैं और खाइयों के पास बड़े भूकंप आते हैं।
 ## नितल कैसे मापा जाता है
 पहले रस्सी में भार बाँधकर गहराई नापी जाती थी। चैलेंजर अभियान (1872–76) ने इसी विधि से पहला विश्वव्यापी चित्र दिया। बीसवीं सदी में प्रतिध्वनि मापन आया: ध्वनि जल में लगभग 1,500 मीटर प्रति सेकंड चलती है, इसलिए लौटने के समय से गहराई निकल आती है। आज बहु-किरण सोनार और उपग्रह तुंगतामापी साथ काम करते हैं। मैरी थार्प और ब्रूस हीज़ेन के मानचित्रों ने मध्य-महासागरीय कटक की भ्रंश घाटी को उजागर किया।
 ## महाद्वीपीय उपांत
@@ -42,6 +43,7 @@ BHUGOL.NET_NOTES[2] = [
 प्रश्न 2. गयोट का शिखर सपाट क्यों होता है? उत्तर: समुद्र तल के पास रहते समय लहरों ने उसे काटा, फिर वह धँस गया।`,
 en:`## Introduction
 Oceans cover about 71% of the Earth’s surface and their mean depth is about 3,700 metres. If all this water were removed we should see not a flat plate but mountain chains longer than any on land, deep trenches and vast plains. The distribution of area by depth and height is shown by the hypsographic curve. In this topic we go from the coast to the deep sea part by part, and then look at the three great oceans and the deposits that lie on their floor.
+No light reaches the deep sea and the pressure there is enormous, so for a long time people knew very little about the floor. When it was mapped with the help of sound and satellites, it was found that the longest mountain chain of the Earth lies under water. The same map also gave strong evidence for plate tectonics. The shape of the floor still touches our lives: fish and petroleum come from the shallow shelf, internet cables lie on the bottom, and great earthquakes occur near the trenches.
 ## How the floor is measured
 Depth was once found by lowering a weight on a rope. The Challenger expedition (1872–76) gave the first worldwide picture in this way. Echo sounding came in the twentieth century: sound travels about 1,500 metres per second in water, so depth follows from the time of return. Today multibeam sonar and satellite altimeters work together. The maps of Marie Tharp and Bruce Heezen brought out the rift valley of the mid-ocean ridge.
 ## Continental margin
@@ -79,6 +81,7 @@ Question 2. Why is the top of a guyot flat? Answer: waves cut it while it stood 
 /* 2. संघटन: तापमान, घनत्व एवं लवणता */
 {hi:`## परिचय
 समुद्र का जल हर जगह एक-सा नहीं है। कहीं वह गर्म है, कहीं ठंडा; कहीं अधिक खारा, कहीं कम। तापमान और लवणता मिलकर उसका घनत्व, यानी भारीपन, तय करते हैं: ठंडा और खारा जल भारी होकर डूबता है, गर्म और कम खारा जल ऊपर रहता है। इस तरह पहले दो गुण कारण हैं और तीसरा उनका परिणाम। जल कहाँ डूबेगा, कहाँ उठेगा और किस जीव को पोषण मिलेगा, यह सब इन्हीं तीन गुणों से निकलता है।
+रसोई में इसका छोटा प्रयोग हो सकता है। एक गिलास सादे जल में रंगीन, नमक-मिला ठंडा जल धीरे से डालें, तो वह नीचे बैठ जाता है। महासागर में यही क्रिया विशाल पैमाने पर होती है और गहरे जल को चलाती है। भारत के दोनों ओर के समुद्र भी अलग हैं: बंगाल की खाड़ी में बड़ी नदियाँ मीठा जल लाती हैं, इसलिए वह कम खारी है, जबकि अरब सागर अधिक खारा है। आगे पहले तापमान, फिर लवणता और अंत में घनत्व को, उनकी परतों और मापने के तरीकों के साथ समझेंगे।
 ## तापमान
 सतह का औसत ताप लगभग 17–18°C है, पर पूरे महासागर का औसत केवल लगभग 4°C, क्योंकि अधिकांश जल गहरा और ठंडा है।
 | परत | गहराई | स्वभाव |
@@ -122,6 +125,7 @@ CTD यंत्र चालकता, ताप और गहराई एक 
 प्रश्न 2. ध्रुवीय सागर में थर्मोक्लाइन क्यों नहीं बनती? उत्तर: सतह और गहराई दोनों का जल लगभग समान रूप से ठंडा है।`,
 en:`## Introduction
 Sea water is not the same everywhere. In places it is warm, in places cold; here more salty, there less. Temperature and salinity together decide its density, that is, how heavy it is: cold, salty water is heavy and sinks, while warm, less salty water stays on top. The first two properties are thus causes and the third is their result. Where water sinks, where it rises and which life is fed all follow from these three properties.
+A small experiment can be done in the kitchen. Pour coloured, salty, cold water gently into a glass of plain water and it settles at the bottom. In the ocean the same thing happens on a vast scale and keeps the deep water moving. The seas on the two sides of India also differ: great rivers bring fresh water to the Bay of Bengal, so it is less salty, while the Arabian Sea is saltier. We shall take temperature first, then salinity and finally density, with their layers and the ways of measuring them.
 ## Temperature
 The mean temperature of the surface is about 17–18°C, but that of the whole ocean is only about 4°C, because most of the water is deep and cold.
 | Layer | Depth | Nature |
@@ -167,6 +171,7 @@ Question 2. Why is there no thermocline in a polar sea? Answer: water at the sur
 /* 3. परिसंचरण: गर्म एवं ठंडी धाराएँ */
 {hi:`## परिचय
 महासागर का जल कभी स्थिर नहीं रहता; वह नदियों की तरह निश्चित दिशाओं में बहता है। यह गति दो स्तरों पर होती है। ऊपर की धाराएँ मुख्यतः पवन से चलती हैं और कुल जल का लगभग दसवाँ भाग ही हैं; नीचे का धीमा परिसंचरण घनत्व के अंतर से चलता है। दोनों मिलकर ऊष्मा, लवण, कार्बन और पोषक तत्व पूरे संसार में बाँटते हैं। इसी कारण नॉर्वे के बंदरगाह जाड़े में खुले रहते हैं और पेरू के तट पर मछलियाँ भरपूर मिलती हैं।
+धाराएँ पृथ्वी की ताप-व्यवस्था का भाग हैं। वे गर्म प्रदेशों की ऊष्मा ठंडे प्रदेशों तक ले जाती हैं और लौटते हुए ठंडा जल लाती हैं, जैसे घर में पाइपों से गर्म और ठंडा जल घूमता है। पुराने नाविक इन्हें अच्छी तरह पहचानते थे, क्योंकि अनुकूल धारा यात्रा के कई दिन बचा देती थी। आज इनका महत्व और बढ़ गया है, क्योंकि समुद्र ऊष्मा और कार्बन का बड़ा भाग सोख रहा है। आगे धाराओं के कारण, उनके नाम, हिंद महासागर की विशेष स्थिति, गहरा परिसंचरण और उनके प्रभाव क्रम से पढ़ेंगे।
 ## धाराओं के कारण
 - प्राथमिक बल: प्रचलित पवनें, सूर्य का तापन और घनत्व का अंतर।
 - द्वितीयक प्रभाव: कोरिऑलिस बल, तटों का आकार और नितल का उच्चावच।
@@ -202,6 +207,7 @@ Question 2. Why is there no thermocline in a polar sea? Answer: water at the sur
 प्रश्न 2. किस महासागर की धाराएँ ऋतु के साथ उलटती हैं? उत्तर: उत्तरी हिंद महासागर की।`,
 en:`## Introduction
 Ocean water is never still; like rivers it flows in definite directions. The movement takes place at two levels. The currents above are driven mainly by wind and hold only about a tenth of all the water; the slow circulation below is driven by differences of density. Together they distribute heat, salt, carbon and nutrients over the whole world. This is why the ports of Norway stay open in winter and why fish are so plentiful off the coast of Peru.
+Currents are part of the Earth’s heating system. They carry the heat of warm regions to cold ones and bring back cold water, much as hot and cold water circulates through the pipes of a house. Sailors of old knew them well, because a favourable current could save many days of a voyage. Their importance has grown today, since the sea is taking up a large share of heat and carbon. We shall study in order the causes of currents, their names, the special case of the Indian Ocean, the deep circulation and their effects.
 ## Causes of currents
 - Primary forces: prevailing winds, heating by the Sun and differences of density.
 - Secondary effects: the Coriolis force, the shape of coasts and the relief of the floor.
@@ -239,6 +245,7 @@ Question 2. In which ocean do currents reverse with the season? Answer: the nort
 /* 4. तरंगें */
 {hi:`## परिचय
 तरंग समुद्र की सतह पर ऊर्जा का चलना है, जल का नहीं। लहर आगे बढ़ती है, पर खुले सागर में जल का कण लगभग गोल घेरे में घूमकर अपने स्थान के पास लौट आता है। इसीलिए तैरती बोतल लहरों पर ऊपर-नीचे होती है, उनके साथ तेज़ी से तट की ओर नहीं भागती। अधिकतर तरंगें पवन से बनती हैं और तट पर टूटकर अपनी ऊर्जा छोड़ती हैं। यही ऊर्जा कहीं चट्टान काटती है और कहीं रेत जमाकर पुलिन (बीच) बनाती है।
+खेत में हवा से लहराती गेहूँ की बालियाँ इसका अच्छा चित्र हैं: लहर पूरे खेत को पार कर जाती है, पर हर पौधा अपनी जगह खड़ा रहता है। समुद्र की लहर का आकार तीन बातों से तय होता है: पवन कितनी तेज़ है, कितनी देर चली और कितनी दूरी तक चली। तट के पास पहुँचते ही उसका व्यवहार बदल जाता है, क्योंकि नीचे की भूमि उसे रोकने लगती है। नाव चलाने, बंदरगाह बनाने, तट बचाने और समुद्र में सुरक्षित नहाने के लिए यह ज्ञान काम आता है। आगे तरंग के अंगों से शुरू करेंगे।
 ## तरंग के अंग
 - शीर्ष और गर्त: सबसे ऊँचा और सबसे नीचा भाग।
 - ऊँचाई: शीर्ष और गर्त के बीच का लंबवत अंतर; आयाम इसका आधा।
@@ -282,6 +289,7 @@ Question 2. In which ocean do currents reverse with the season? Answer: the nort
 प्रश्न 2. अंतरीप पर अपरदन अधिक क्यों होता है? उत्तर: अपवर्तन से तरंग ऊर्जा वहाँ सिमट जाती है।`,
 en:`## Introduction
 A wave is the movement of energy over the surface of the sea, not of water. The wave advances, but in the open sea a particle of water circles and comes back close to its place. That is why a floating bottle bobs up and down and does not race to the shore with the waves. Most waves are made by wind and give up their energy when they break on the coast. There this energy cuts rock in one place and piles sand into a beach in another.
+Ears of wheat swaying in the wind give a good picture: the wave crosses the whole field, but every plant stays in its place. The size of a sea wave is decided by three things: how strong the wind is, how long it blows and over what distance. As soon as a wave comes near the coast its behaviour changes, because the ground below begins to hold it back. This knowledge is useful in sailing boats, building harbours, protecting coasts and bathing safely in the sea. We shall begin with the parts of a wave.
 ## Parts of a wave
 - Crest and trough: the highest and lowest parts.
 - Height: the vertical distance between crest and trough; amplitude is half of it.

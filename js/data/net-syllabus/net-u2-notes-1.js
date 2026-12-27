@@ -1,4 +1,4 @@
-/* NET इकाई 2 (जलवायु विज्ञान): अध्ययन नोट्स, टॉपिक 1–5। मौलिक लेखन; हर टॉपिक हर भाषा में 50–100 शब्द का परिचय और उसके बाद अधिकतम 700 शब्द।
+/* NET इकाई 2 (जलवायु विज्ञान): अध्ययन नोट्स, टॉपिक 1–5। मौलिक लेखन; हर टॉपिक हर भाषा में कम से कम 150 शब्द का परिचय और उसके बाद अधिकतम 700 शब्द।
  * चिह्न और बनावट net-u1-notes-1.js जैसी: BHUGOL.NET_NOTES[इकाई-क्रम][टॉपिक-क्रम] = {hi, en}; क्रम net.js के items जैसा। */
 window.BHUGOL = window.BHUGOL || {};
 BHUGOL.NET_NOTES = BHUGOL.NET_NOTES || {};
@@ -7,6 +7,7 @@ BHUGOL.NET_NOTES[1] = [
 /* 1. वायुमंडल का संघटन एवं संरचना */
 {hi:`## परिचय
 वायुमंडल गैसों, जलवाष्प और महीन कणों का वह आवरण है जिसे पृथ्वी का गुरुत्व थामे रखता है। पृथ्वी के आकार के सामने यह बहुत पतला है: इसका लगभग आधा द्रव्यमान नीचे के 5.5 किमी में और लगभग 99% नीचे के 30 किमी में है। फिर भी मौसम, जीवन और ताप-संतुलन तीनों इसी पर टिके हैं। यह हमें साँस देता है, सूर्य की हानिकारक किरणें रोकता है और रात में पृथ्वी को बहुत ठंडा नहीं होने देता। आगे देखेंगे कि यह किससे बना है और इसकी परतें कैसे पहचानी जाती हैं।
+यदि पृथ्वी को एक सेब मानें, तो वायुमंडल का सघन भाग उसके छिलके जितना ही मोटा होगा। इसी पतली परत में बादल बनते हैं, विमान उड़ते हैं और उल्काएँ जलती हैं। इसकी गैसें मात्रा में बराबर नहीं हैं, और यह भी रोचक है कि मौसम पर सबसे अधिक असर उन्हीं का है जो सबसे कम हैं, जैसे जलवाष्प और कार्बन डाइऑक्साइड। ऊँचाई के साथ ताप कहीं घटता और कहीं बढ़ता है; इसी बदलाव से परतों की सीमा तय होती है। जलवायु विज्ञान के आगे के सभी टॉपिक इसी जानकारी पर खड़े हैं।
 ## संघटन
 वायुमंडल के घटक तीन प्रकार के हैं: स्थायी गैसें, परिवर्ती गैसें और निलंबित कण।
 | घटक | शुष्क वायु में आयतन | मुख्य भूमिका |
@@ -47,6 +48,7 @@ BHUGOL.NET_NOTES[1] = [
 प्रश्न 2. जेट विमान निचले समतापमंडल में उड़ना क्यों पसंद करते हैं? उत्तर: वहाँ वायु स्थिर है और बादल बहुत कम हैं।`,
 en:`## Introduction
 The atmosphere is the envelope of gases, water vapour and fine particles held to the Earth by gravity. Beside the size of the Earth it is very thin: about half of its mass lies in the lowest 5.5 km and about 99% in the lowest 30 km. Yet weather, life and the heat balance all depend on it. It gives us breath, stops harmful rays of the Sun and keeps the nights from becoming very cold. We shall see what it is made of and how its layers are recognised.
+If the Earth were an apple, the dense part of the atmosphere would be about as thick as its skin. Within this thin layer clouds form, aircraft fly and meteors burn. Its gases are not equal in amount, and it is interesting that those which affect weather most, such as water vapour and carbon dioxide, are among the scarcest. With height temperature falls in some parts and rises in others, and these changes mark the limits of the layers. All the later topics of climatology stand on this knowledge.
 ## Composition
 Its constituents are of three kinds: permanent gases, variable gases and suspended particles.
 | Constituent | Volume in dry air | Main role |
@@ -89,6 +91,7 @@ Question 2. Why do jet aircraft prefer the lower stratosphere? Answer: the air i
 /* 2. सूर्यातप */
 {hi:`## परिचय
 सूर्यातप वह सौर विकिरण है जो पृथ्वी तक पहुँचता है। पवन, वर्षा, धाराएँ और पौधों की वृद्धि, सतह के लगभग सभी प्राकृतिक प्रक्रम इसी ऊर्जा से चलते हैं; भूगर्भ से आने वाली ऊष्मा इसकी तुलना में नगण्य है। पर सूर्यातप हर जगह और हर समय बराबर नहीं मिलता। दोपहर की सीधी किरणें तेज़ लगती हैं और शाम की तिरछी किरणें हल्की; यही अंतर बड़े पैमाने पर विषुवत प्रदेश को गर्म और ध्रुवों को ठंडा रखता है। इस टॉपिक में इसी असमान वितरण के कारण समझेंगे।
+टॉर्च से इसे स्वयं देख सकते हैं। टॉर्च को काग़ज़ के ठीक ऊपर सीधा पकड़ें तो छोटा और चमकीला घेरा बनता है; तिरछा करें तो वही प्रकाश बड़े भाग पर फैलकर धुँधला हो जाता है। पृथ्वी गोल है, इसलिए ध्रुवों की ओर किरणें अपने-आप तिरछी होती जाती हैं। पृथ्वी की धुरी झुकी होने से यह कोण ऋतुओं के साथ भी बदलता है। इसी से दिन की लंबाई, फ़सलों का समय और सौर ऊर्जा की संभावना तय होती है। ध्यान रहे, सूर्यातप ऊर्जा का आना है, तापमान उसका एक परिणाम।
 ## सौर विकिरण के मूल नियम
 - सौर स्थिरांक: पृथ्वी की औसत दूरी पर, वायुमंडल के ऊपर, सूर्य की किरणों के लंबवत तल पर लगभग 1361 वाट प्रति वर्ग मीटर। यह पूरी तरह स्थिर नहीं है; 11 वर्षीय सौर कलंक चक्र में लगभग 0.1% बदलता है।
 - स्टीफ़न-बोल्ट्ज़मान नियम: पिंड से निकली ऊर्जा उसके परम ताप के चौथे घात के अनुपात में होती है।
@@ -130,6 +133,7 @@ Question 2. Why do jet aircraft prefer the lower stratosphere? Answer: the air i
 प्रश्न 2. सतह पर अधिकतम सूर्यातप उपोष्ण मरुस्थलों में क्यों है? उत्तर: वहाँ बादल और जलवाष्प कम हैं।`,
 en:`## Introduction
 Insolation is the solar radiation that reaches the Earth. Winds, rain, currents and plant growth, in fact almost every natural process at the surface, run on this energy; heat from the Earth’s interior is negligible in comparison. But insolation is not equal at all places and times. The direct rays of noon feel strong and the slanting rays of evening weak. On a large scale the same difference keeps the equatorial lands warm and the poles cold. This topic explains the causes of that unequal distribution.
+You can see this for yourself with a torch. Held straight above a sheet of paper it makes a small, bright circle; tilt it and the same light spreads over a larger patch and grows dim. Because the Earth is round, the rays become more slanting towards the poles. Because its axis is tilted, the angle also changes with the seasons. The length of the day, the time of crops and the scope for solar power all follow from this. Remember that insolation is the arrival of energy, while temperature is one of its results.
 ## Basic laws of solar radiation
 - Solar constant: about 1361 watts per square metre on a surface at right angles to the rays, above the atmosphere, at the Earth’s mean distance. It is not perfectly constant; it varies by about 0.1% in the 11-year sunspot cycle.
 - Stefan–Boltzmann law: the energy given out by a body is proportional to the fourth power of its absolute temperature.
@@ -173,6 +177,7 @@ Question 2. Why is surface insolation greatest in subtropical deserts? Answer: c
 /* 3. पृथ्वी का ऊष्मा बजट */
 {hi:`## परिचय
 पृथ्वी जितनी ऊर्जा सूर्य से पाती है, लंबे समय में लगभग उतनी ही अंतरिक्ष को लौटा देती है। इसे घर के आय-व्यय की तरह समझें: आय सूर्य की लघु तरंगें हैं और व्यय पृथ्वी की दीर्घ तरंगें। इसी हिसाब को ऊष्मा बजट कहते हैं। बजट संतुलित रहे तो औसत ताप स्थिर रहता है; आय अधिक हो तो ग्रह गर्म होने लगता है, कम हो तो ठंडा। पवन, महासागरीय धाराएँ और आज का जलवायु परिवर्तन, तीनों को समझने की कुंजी यही बजट है।
+पृथ्वी को मिली पूरी ऊर्जा सतह तक नहीं पहुँचती। कुछ भाग बादल और हिम तुरंत लौटा देते हैं, कुछ वायु सोख लेती है और लगभग आधा भाग भूमि तथा समुद्र को गर्म करता है। गर्म हुई सतह फिर यह ऊर्जा वायु को देती है; इसलिए हमारी वायु ऊपर से नहीं, मुख्यतः नीचे से गर्म होती है। यही कारण है कि पहाड़ सूर्य के अधिक पास होकर भी ठंडे हैं। आगे इस लेन-देन को पहले 100 इकाइयों के सरल हिसाब से और फिर उपग्रह से मिले नए मानों से समझेंगे।
 ## 100 इकाई का हिसाब
 पाठ्यपुस्तकों में आने वाले विकिरण को 100 इकाई मानकर समझाया जाता है।
 | मद | इकाई |
@@ -223,6 +228,7 @@ Question 2. Why is surface insolation greatest in subtropical deserts? Answer: c
 प्रश्न 2. मेघयुक्त रातें गर्म क्यों होती हैं? उत्तर: बादल दीर्घ तरंगें सोखकर सतह की ओर लौटाते हैं।`,
 en:`## Introduction
 Over a long period the Earth returns to space about as much energy as it gets from the Sun. Think of it as household accounts: the income is the short waves of the Sun and the expenditure the long waves of the Earth. This account is the heat budget. If it balances, mean temperature stays steady; if income is greater the planet begins to warm, and if it is less, to cool. The budget is the key to winds, ocean currents and present climate change alike.
+Not all the energy that comes to the Earth reaches the surface. Clouds and snow send some back at once, the air absorbs some, and about half warms the land and sea. The heated surface then passes this energy to the air; so our air is warmed mainly from below, not from above. This is why mountains are cold although they stand nearer the Sun. We shall follow these exchanges first through a simple account of 100 units and then through newer values obtained from satellites.
 ## The account in 100 units
 Textbooks explain it by taking incoming radiation as 100 units.
 | Item | Units |
@@ -276,6 +282,7 @@ Question 2. Why are cloudy nights warm? Answer: clouds absorb long waves and sen
 /* 4. तापमान, वायुदाब एवं पवनें */
 {hi:`## परिचय
 तापमान, वायुदाब और पवन एक ही शृंखला की तीन कड़ियाँ हैं। सूर्य सतह को असमान रूप से गर्म करता है; गर्म वायु फैलकर हल्की होती है और ठंडी वायु भारी, इसलिए दाब में अंतर बनता है। वायु उच्च दाब से निम्न दाब की ओर चलती है, और यही चलती वायु पवन है। समुद्र तट पर दिन में समुद्र से और रात में स्थल से आने वाली हवा इसका छोटा उदाहरण है। इसलिए इन्हें अलग-अलग याद करने के बजाय कारण और परिणाम के रूप में पढ़ना अच्छा है।
+साइकिल के पंप या गुब्बारे से दाब का अनुभव हर किसी को है: गुब्बारे का मुँह खोलें तो वायु अधिक दाब से कम दाब की ओर तेज़ी से निकलती है। पृथ्वी पर भी यही होता है, केवल पैमाना हज़ारों किलोमीटर का है। एक अंतर और है: पृथ्वी घूम रही है, इसलिए पवन सीधी न चलकर मुड़ जाती है। इसी मोड़ से व्यापारिक और पछुआ पवनों की दिशा बनती है। मानसून, लू और पहाड़ की शाम की ठंडी हवा, सब इन्हीं नियमों के उदाहरण हैं, जिन्हें आगे एक-एक करके देखेंगे।
 ## तापमान के नियंत्रक
 - अक्षांश: सूर्य की किरणों का कोण।
 - ऊँचाई: औसतन 6.5°C प्रति किमी की कमी।
@@ -325,6 +332,7 @@ Question 2. Why are cloudy nights warm? Answer: clouds absorb long waves and sen
 प्रश्न 2. कौन-सी दाब पेटियाँ गतिक हैं? उत्तर: उपोष्ण उच्च और उप-ध्रुवीय निम्न।`,
 en:`## Introduction
 Temperature, pressure and wind are three links of one chain. The Sun heats the surface unequally; warm air expands and becomes light while cold air is heavy, so differences of pressure arise. Air moves from high to low pressure, and this moving air is wind. The breeze that blows on a coast from the sea by day and from the land by night is a small example. It is therefore better to read the three as cause and effect than to memorise them apart.
+Everyone has felt pressure in a bicycle pump or a balloon: open the mouth of a balloon and air rushes out from higher to lower pressure. The same happens on the Earth, only on a scale of thousands of kilometres. There is one more difference: the Earth is rotating, so wind does not blow straight but is turned aside. This turning gives the trade winds and westerlies their direction. The monsoon, the loo and the cool evening breeze of the hills are all examples of these rules, which we now take one by one.
 ## Controls of temperature
 - Latitude: the angle of the Sun’s rays.
 - Altitude: an average fall of 6.5°C per km.
@@ -376,6 +384,7 @@ Question 2. Which pressure belts are dynamic? Answer: the subtropical high and t
 /* 5. वायुमंडलीय परिसंचरण */
 {hi:`## परिचय
 वायुमंडलीय परिसंचरण वायु की वह विश्वव्यापी गति है जो निम्न अक्षांशों की अतिरिक्त ऊष्मा को ध्रुवों की ओर ले जाती है। यह न हो तो विषुवत प्रदेश लगातार गर्म और ध्रुव लगातार ठंडे होते जाएँगे। यह काम कई स्तरों पर होता है: विशाल कोशिकाएँ, ऊपर की जेट धाराएँ, वायुराशियाँ, उनके बीच के वाताग्र, और चक्रवात जैसे घूमते हुए तंत्र। ये सब एक-दूसरे से जुड़े हैं। भारत की शीतकालीन वर्षा और बंगाल की खाड़ी के चक्रवात इसी व्यवस्था के भाग हैं।
+कमरे में हीटर जलाएँ तो गर्म वायु ऊपर उठती है, छत के पास फैलती है और ठंडी होकर नीचे आती है। पृथ्वी पर विषुवत रेखा हीटर का और ध्रुव ठंडी दीवार का काम करते हैं। पर पृथ्वी के घूमने और स्थल-समुद्र के बँटवारे से यह सरल चक्र कई भागों में टूट जाता है। इसलिए विद्वानों ने तीन कोशिकाओं का मॉडल बनाया, जो औसत दशा दिखाता है, हर दिन की नहीं। मौसम का पूर्वानुमान करने वाले इन्हीं वाताग्रों, जेट धाराओं और चक्रवातों पर नज़र रखते हैं। आगे हम बड़े तंत्र से छोटे तंत्र की ओर चलेंगे।
 ## त्रि-कोशिकीय मॉडल
 | कोशिका | अक्षांश | स्वरूप |
 | हैडली | 0°–30° | तापीय; विषुवत रेखा पर उत्थान, उपोष्ण में अवतलन |
@@ -429,6 +438,7 @@ Question 2. Which pressure belts are dynamic? Answer: the subtropical high and t
 प्रश्न 2. लंबी, हल्की वर्षा किस वाताग्र की पहचान है? उत्तर: उष्ण वाताग्र।`,
 en:`## Introduction
 Atmospheric circulation is the worldwide movement of air that carries the surplus heat of low latitudes towards the poles. Without it the equatorial lands would grow steadily hotter and the poles steadily colder. The work is done at several levels: vast cells, jet streams aloft, air masses, the fronts between them, and rotating systems such as cyclones. All are parts of one whole. The winter rain of north India and the cyclones of the Bay of Bengal belong to the same arrangement.
+Light a heater in a room and warm air rises, spreads near the ceiling, cools and comes down. On the Earth the equator acts as the heater and the poles as the cold wall. But the rotation of the Earth and the arrangement of land and sea break this simple circuit into several parts. Scholars therefore made a model of three cells, which shows the average state and not that of every day. Weather forecasters keep watch on these fronts, jet streams and cyclones. We shall go from the large systems to the smaller ones.
 ## The three-cell model
 | Cell | Latitude | Nature |
 | Hadley | 0°–30° | Thermal; air rises at the equator and sinks in the subtropics |

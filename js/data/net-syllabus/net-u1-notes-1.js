@@ -8,6 +8,7 @@ BHUGOL.NET_NOTES[0] = [
 /* 1. महाद्वीपीय विस्थापन */
 {hi:`## परिचय
 महाद्वीपीय विस्थापन का अर्थ है कि महाद्वीप एक जगह स्थिर नहीं हैं; वे भूवैज्ञानिक काल में एक-दूसरे के सापेक्ष बहुत धीरे-धीरे खिसके हैं। इस विचार को पहली बार पूरे सिद्धांत का रूप जर्मन मौसम वैज्ञानिक अल्फ्रेड वेगनर ने दिया। उन्होंने इसे 1912 में व्याख्यान में रखा और 1915 में अपनी पुस्तक ‘महाद्वीपों और महासागरों की उत्पत्ति’ में विस्तार दिया। उनका मूल प्रश्न सरल था: ठंडे प्रदेशों में कोयला और गर्म प्रदेशों में हिमानी निक्षेप कैसे मिलते हैं? आगे हम इस सिद्धांत के प्रमाण, इसकी कमियाँ और प्लेट विवर्तनिकी तक इसकी यात्रा देखेंगे।
+उस समय अधिकांश विद्वान मानते थे कि महाद्वीप और महासागर सदा से अपनी जगह पर हैं। वेगनर ने अलग-अलग विषयों के प्रमाण एक साथ रखकर इस धारणा को चुनौती दी: तटों का आकार, शैलें, जीवाश्म और पुरानी जलवायु। इसे फटे हुए अख़बार के टुकड़े जोड़ने जैसा समझें; किनारे मिलें और छपी पंक्तियाँ भी मिल जाएँ, तो टुकड़े एक ही पन्ने के हैं। उनके जीवनकाल में यह विचार स्वीकार नहीं हुआ, पर इसी ने आगे की खोज का रास्ता खोला। इसलिए यह टॉपिक विज्ञान के बदलने की कहानी भी है।
 ## पूर्ववर्ती विचार
 - फ्रांसिस बेकन (1620): अटलांटिक के दोनों ओर के तटों की समानता की ओर ध्यान दिलाया।
 - एंटोनियो स्नाइडर-पेलेग्रिनी (1858): जुड़े हुए महाद्वीपों का मानचित्र बनाया।
@@ -53,6 +54,7 @@ BHUGOL.NET_NOTES[0] = [
 प्रश्न 2. महाद्वीपों का सर्वोत्तम मेल किस पर मिलता है? उत्तर: महाद्वीपीय ढाल पर, लगभग 500 फैदम की समगहराई रेखा पर।`,
 en:`## Introduction
 Continental drift means that the continents are not fixed in one place; through geological time they have shifted very slowly relative to one another. The German meteorologist Alfred Wegener was the first to turn the idea into a full theory. He presented it in lectures in 1912 and developed it in his book ‘The Origin of Continents and Oceans’ in 1915. His starting question was simple: why is coal found in cold lands and glacial debris in hot ones? We shall look at the evidence, the weaknesses and the path from this theory to plate tectonics.
+At that time most scholars believed that continents and oceans had always been where they are. Wegener challenged this by placing evidence from different subjects side by side: the shape of coasts, rocks, fossils and past climate. Think of joining the pieces of a torn newspaper: if the edges fit and the printed lines also match, the pieces belong to one page. The idea was not accepted in his lifetime, yet it opened the way to later discovery. The topic is thus also a story of how science changes.
 ## Forerunners
 - Francis Bacon (1620) drew attention to the similar shape of the two Atlantic coasts.
 - Antonio Snider-Pellegrini (1858) drew a map of the continents joined together.
@@ -100,6 +102,7 @@ Question 2. Where do the continents fit best? Answer: on the continental slope, 
 /* 2. प्लेट विवर्तनिकी */
 {hi:`## परिचय
 पृथ्वी का बाहरी कठोर खोल, यानी स्थलमंडल, एक टुकड़ा नहीं है। वह कई बड़ी-छोटी प्लेटों में बँटा है, जो नीचे के गर्म और नमनीय दुर्बलतामंडल पर साल में कुछ सेंटीमीटर खिसकती हैं। इसी विचार को प्लेट विवर्तनिकी कहते हैं। प्लेटें जहाँ अलग होती, टकराती या रगड़ खाती हैं, वहीं अधिकतर भूकंप, ज्वालामुखी, वलित पर्वत और गर्त बनते हैं। यह सिद्धांत महाद्वीपीय विस्थापन और सागर-नितल प्रसरण को एक ढाँचे में जोड़ता है, इसलिए आज के भू-आकृति विज्ञान का आधार माना जाता है।
+इसे उबलते दूध पर जमी मलाई की तरह सोच सकते हैं: नीचे की गर्मी से ऊपर की परत के टुकड़े धीरे-धीरे सरकते हैं। अंतर यह है कि प्लेटों की चाल नाखून बढ़ने जितनी धीमी है, इसलिए हमें दिखती नहीं। फिर भी करोड़ों वर्षों में इसी चाल ने महासागर खोले और बंद किए तथा हिमालय जैसे पर्वत खड़े किए। भारत के लिए यह विषय विशेष है, क्योंकि हमारी प्लेट आज भी यूरेशिया को धकेल रही है। आगे प्लेटों के प्रकार, उनकी सीमाएँ, प्रमाण और उन्हें चलाने वाले बल क्रम से पढ़ेंगे।
 ## विकास के चरण
 - हैरी हेस (1960–62): मध्य-महासागरीय कटक पर नया नितल बनता है, दोनों ओर फैलता है और गर्तों में लौट जाता है। ‘सागर-नितल प्रसरण’ नाम रॉबर्ट डीट्ज़ (1961) ने दिया।
 - वाइन और मैथ्यूज़ (1963): कटक के दोनों ओर चुंबकीय पट्टियाँ सममित हैं, इसलिए नितल फैल रहा है।
@@ -154,6 +157,7 @@ Question 2. Where do the continents fit best? Answer: on the continental slope, 
 प्रश्न 2. महासागरीय नितल महाद्वीपों से नया क्यों है? उत्तर: वह कटकों पर लगातार बनता और गर्तों में नष्ट होता रहता है।`,
 en:`## Introduction
 The hard outer shell of the Earth, the lithosphere, is not one piece. It is broken into large and small plates that move a few centimetres a year over the hot, ductile asthenosphere below. This idea is called plate tectonics. Where plates separate, collide or rub past each other, most earthquakes, volcanoes, fold mountains and trenches are formed. The theory joins continental drift and sea-floor spreading in one framework, and is therefore treated as the foundation of modern geomorphology.
+Think of the skin on boiling milk: heat from below makes pieces of the upper layer slide slowly. The difference is that plates move only about as fast as fingernails grow, so we do not see it. Yet over many millions of years this movement has opened and closed oceans and raised mountains such as the Himalaya. The subject matters especially to India, because our plate is still pushing against Eurasia. We shall study in order the kinds of plates, their boundaries, the evidence and the forces that drive them.
 ## Stages of development
 - Harry Hess (1960–62): new sea floor forms at mid-ocean ridges, spreads to both sides and returns at trenches. Robert Dietz (1961) coined ‘sea-floor spreading’.
 - Vine and Matthews (1963): magnetic stripes are symmetrical on the two sides of a ridge, so the floor is spreading.
@@ -210,6 +214,7 @@ Question 2. Why is the ocean floor younger than the continents? Answer: it is co
 /* 3. अंतर्जात एवं बहिर्जात बल */
 {hi:`## परिचय
 पृथ्वी की सतह दो विरोधी बल-समूहों के बीच चलने वाली खींचतान का परिणाम है। अंतर्जात बल पृथ्वी के भीतर से उठते हैं; वे भूमि को उठाते, धँसाते, मोड़ते और तोड़ते हैं, जिससे सतह ऊबड़-खाबड़ बनती है। बहिर्जात बल, जैसे नदी, हिमनद और पवन, बाहर से काम करते हैं; वे ऊँचे भाग को घिसते और नीचे भाग को भरते हैं। इसलिए आज का उच्चावच किसी एक का नहीं, दोनों की गति के अंतर का फल है। हिमालय और अरावली की तुलना से यह बात साफ़ दिखती है।
+हिमालय युवा है और अभी उठ रहा है, इसलिए नदियों की तेज़ कटाई के बाद भी ऊँचा है। अरावली बहुत पुरानी है; उसे उठाने वाले बल शांत हो चुके हैं, इसलिए घिसते-घिसते नीची रह गई। दोनों बल-समूहों की ऊर्जा भी अलग जगह से आती है: भीतर वाले बलों को पृथ्वी की अपनी गर्मी चलाती है और बाहर वालों को मुख्यतः सूर्य। भू-आकृति विज्ञान के लगभग सभी टॉपिक इन्हीं दो में से किसी एक के अंतर्गत आते हैं, इसलिए यह वर्गीकरण पूरे विषय का नक्शा है। आगे दोनों के प्रकार और आपसी संबंध देखेंगे।
 ## तुलना
 | आधार | अंतर्जात बल | बहिर्जात बल |
 | ऊर्जा का स्रोत | रेडियोधर्मी क्षय और पृथ्वी की आदिम ऊष्मा | सौर ऊर्जा; गुरुत्व सहायक |
@@ -261,6 +266,7 @@ Question 2. Why is the ocean floor younger than the continents? Answer: it is co
 प्रश्न 2. अभिकथन: बहिर्जात क्रिया से भूमि उठ भी सकती है। कारण: अपरदन से भार घटता है और समस्थितिक समायोजन होता है। उत्तर: दोनों सही हैं और कारण सही व्याख्या है।`,
 en:`## Introduction
 The Earth’s surface is the result of a contest between two opposed groups of forces. Endogenetic forces rise from within the Earth; they lift, lower, bend and break the land and so make it uneven. Exogenetic forces, such as rivers, glaciers and wind, work from outside; they wear down the high parts and fill the low ones. Present relief is therefore the product of neither alone but of the difference between their rates. A comparison of the Himalaya with the Aravalli shows this plainly.
+The Himalaya is young and still rising, so it stays high in spite of rapid cutting by rivers. The Aravalli is very old; the forces that raised it are quiet now, and long wear has left it low. The two groups also draw energy from different places: the inner forces run on the Earth’s own heat and the outer ones mainly on the Sun. Almost every topic of geomorphology falls under one or the other, so this classification is a map of the whole subject. We shall see the kinds of each and how they are related.
 ## Comparison
 | Basis | Endogenetic forces | Exogenetic forces |
 | Energy source | Radioactive decay and primordial heat of the Earth | Solar energy, aided by gravity |
@@ -314,6 +320,7 @@ Question 2. Assertion: exogenetic work can also lead to uplift. Reason: erosion 
 /* 4. अनाच्छादन एवं अपक्षय */
 {hi:`## परिचय
 अनाच्छादन उन सभी प्रक्रियाओं का सामूहिक नाम है जो भूमि की सतह को घिसकर नीचा करती हैं: अपक्षय, बृहत् संचलन, अपरदन और परिवहन। अपक्षय इसका पहला चरण है। इसमें शैल अपने ही स्थान पर (इन सीटू) टूटती या सड़ती है, जैसे खुले में रखा लोहा वहीं पड़े-पड़े जंग खाता है। अपरदन में टूटा हुआ पदार्थ नदी, पवन या हिमनद उठाकर ले जाते हैं। अपक्षय से ही मृदा का कच्चा माल बनता है, इसलिए यह खेती और जीवन दोनों के लिए आवश्यक प्रक्रिया है।
+अपने आसपास इसके उदाहरण सहज मिल जाते हैं: पुरानी दीवार का झड़ता पलस्तर, पत्थर की दरार में उगता पीपल, या पहाड़ी सड़क के किनारे जमा टूटे पत्थर। शैल तीन तरह से कमज़ोर होती है: टूटकर, रासायनिक रूप से बदलकर, और जीवों के काम से। कौन-सा तरीका प्रमुख होगा, यह सबसे अधिक जलवायु पर निर्भर है; गर्म और नम प्रदेश में शैल सड़ती है, ठंडे प्रदेश में पाले से फटती है। आगे इन प्रक्रियाओं को, उन्हें नियंत्रित करने वाले कारकों को और उनसे बनी भू-आकृतियों को क्रम से समझेंगे।
 ## अपक्षय और अपरदन में अंतर
 | आधार | अपक्षय | अपरदन |
 | स्थान | अपने स्थान पर | पदार्थ हटाया जाता है |
@@ -364,6 +371,7 @@ Question 2. Assertion: exogenetic work can also lead to uplift. Reason: erosion 
 प्रश्न 2. अभिकथन: मरुस्थल में रासायनिक अपक्षय धीमा है। कारण: वहाँ ताप कम रहता है। उत्तर: अभिकथन सही, कारण गलत; सीमा जल की कमी है।`,
 en:`## Introduction
 Denudation is the collective name for all processes that wear down and lower the land surface: weathering, mass wasting, erosion and transport. Weathering is the first stage. Rock breaks or decays in its own place (in situ), much as iron left in the open rusts where it lies. In erosion the broken material is picked up and carried away by rivers, wind or glaciers. Weathering also produces the raw material of soil, so both farming and life depend on it.
+Examples are easy to find around us: plaster flaking from an old wall, a peepal growing in the crack of a stone, or broken rock lying beside a hill road. Rock is weakened in three ways: by breaking, by chemical change and by the work of living things. Which of them leads depends above all on climate; in hot, wet lands rock decays, while in cold lands it is split by frost. We shall take in order these processes, the factors that control them and the landforms they produce.
 ## Weathering and erosion compared
 | Basis | Weathering | Erosion |
 | Place | In situ | Material is removed |

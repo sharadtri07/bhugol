@@ -1,4 +1,4 @@
-/* NET इकाई 4 (पर्यावरण भूगोल): अध्ययन नोट्स, टॉपिक 1–5। मौलिक लेखन; हर टॉपिक हर भाषा में 50–100 शब्द का परिचय और उसके बाद अधिकतम 700 शब्द।
+/* NET इकाई 4 (पर्यावरण भूगोल): अध्ययन नोट्स, टॉपिक 1–5। मौलिक लेखन; हर टॉपिक हर भाषा में कम से कम 150 शब्द का परिचय और उसके बाद अधिकतम 700 शब्द।
  * चिह्न और बनावट net-u1-notes-1.js जैसी: BHUGOL.NET_NOTES[इकाई-क्रम][टॉपिक-क्रम] = {hi, en}; क्रम net.js के items जैसा। */
 window.BHUGOL = window.BHUGOL || {};
 BHUGOL.NET_NOTES = BHUGOL.NET_NOTES || {};
@@ -7,6 +7,7 @@ BHUGOL.NET_NOTES[3] = [
 /* 1. घटक: पारिस्थितिकी तंत्र (भौगोलिक वर्गीकरण) एवं मानव पारिस्थितिकी */
 {hi:`## परिचय
 तालाब को ध्यान से देखें: पौधे, मछली, कीट, जल, धूप और कीचड़ सब एक-दूसरे पर निर्भर हैं। ऐसी इकाई, जिसमें जीव आपस में और अपने भौतिक परिवेश के साथ ऊर्जा तथा पदार्थ का आदान-प्रदान करते हैं, पारिस्थितिकी तंत्र है। अर्न्स्ट हेकल (1866) ने ‘पारिस्थितिकी’ शब्द दिया और ए. जी. टान्सले (1935) ने ‘पारिस्थितिकी तंत्र’। टान्सले का आग्रह था कि जीव और निर्जीव परिवेश को अलग करके नहीं समझा जा सकता। मनुष्य भी इसी तंत्र का भाग है; उसके संबंध का अध्ययन मानव पारिस्थितिकी है।
+भूगोल की विशेष रुचि इसमें है कि ये तंत्र पृथ्वी पर कहाँ और क्यों मिलते हैं। राजस्थान में मरुस्थल, केरल में वर्षा वन और ऊँचे हिमालय में घास के बुग्याल संयोग से नहीं हैं; ताप, वर्षा और ऊँचाई मिलकर इन्हें तय करते हैं। इसी आधार पर संसार को बड़े जीव-मंडलों, यानी बायोम, में बाँटा जाता है। फिर प्रश्न आता है कि मनुष्य इनमें कैसे रहता है और इन्हें कैसे बदलता है। आगे पहले तंत्र के घटक, फिर उनका भौगोलिक वर्गीकरण और अंत में मानव पारिस्थितिकी के मुख्य विचार पढ़ेंगे।
 ## घटक
 | वर्ग | उदाहरण | कार्य |
 | अजैविक: जलवायु | प्रकाश, ताप, वर्षा | वृद्धि की सीमा तय करना |
@@ -50,6 +51,7 @@ BHUGOL.NET_NOTES[3] = [
 प्रश्न 2. भूगोल को मानव पारिस्थितिकी किसने कहा? उत्तर: एच. एच. बैरोज़ ने।`,
 en:`## Introduction
 Look closely at a pond: plants, fish, insects, water, sunlight and mud all depend on one another. Such a unit, in which living things exchange energy and matter with one another and with their physical surroundings, is an ecosystem. Ernst Haeckel (1866) coined the word ‘ecology’ and A. G. Tansley (1935) the word ‘ecosystem’. Tansley insisted that organisms cannot be understood apart from their non-living surroundings. People are part of the system too, and the study of their place in it is human ecology.
+Geography is specially interested in where on the Earth these systems occur, and why. The desert of Rajasthan, the rain forest of Kerala and the alpine meadows of the high Himalaya are not there by chance; temperature, rainfall and altitude together decide them. On this basis the world is divided into great living regions, or biomes. Then comes the question of how people live in them and how they alter them. We shall study first the components of a system, then its geographic classification and finally the main ideas of human ecology.
 ## Components
 | Class | Examples | Function |
 | Abiotic: climate | Light, temperature, rain | Sets limits to growth |
@@ -95,6 +97,7 @@ Question 2. Who called geography human ecology? Answer: H. H. Barrows.`},
 /* 2. कार्य: पोषण स्तर, ऊर्जा प्रवाह */
 {hi:`## परिचय
 पारिस्थितिकी तंत्र दो बड़े काम करता है: ऊर्जा का प्रवाह और पोषक तत्वों का चक्रण। दोनों में मूल अंतर है। ऊर्जा एक दिशा में चलती है और अंत में ऊष्मा बनकर निकल जाती है, जबकि पदार्थ बार-बार उपयोग में आता है। इसलिए तंत्र को सूर्य से लगातार नई ऊर्जा चाहिए, नया पदार्थ नहीं। घास से हिरण और हिरण से बाघ तक जाते हुए ऊर्जा हर कदम पर बहुत घट जाती है। इसी एक बात से समझ आता है कि वन में हिरण बहुत और बाघ थोड़े क्यों होते हैं।
+किसी गाँव की अर्थव्यवस्था से तुलना करें: धन हाथ बदलता हुआ गाँव में ही घूमता रह सकता है, पर लकड़ी एक बार जल गई तो उसकी गर्मी लौटकर नहीं आती। पोषक तत्व धन की तरह घूमते हैं और ऊर्जा लकड़ी की गर्मी की तरह निकल जाती है। यह समझ व्यावहारिक भी है। इसी से पता चलता है कि कोई भूमि या सागर कितने जीवों को पाल सकता है, मछली कितनी पकड़ी जाए और भोजन की आदत का भूमि पर क्या असर पड़ता है। आगे पोषण स्तर, उत्पादकता और ऊर्जा के नियम क्रम से पढ़ेंगे।
 ## पोषण स्तर
 भोजन पाने के क्रम में जीव का स्थान उसका पोषण स्तर है।
 | स्तर | नाम | उदाहरण |
@@ -149,6 +152,7 @@ Question 2. Who called geography human ecology? Answer: H. H. Barrows.`},
 प्रश्न 2. खाद्य शृंखला छोटी क्यों होती है? उत्तर: हर स्तर पर लगभग 90% ऊर्जा घट जाती है।`,
 en:`## Introduction
 An ecosystem does two great jobs: it passes energy along and it recycles nutrients. There is a basic difference. Energy moves in one direction and finally leaves as heat, while matter is used again and again. The system therefore needs a constant supply of new energy from the Sun but not of new matter. From grass to deer and from deer to tiger, energy falls greatly at every step. This one fact explains why a forest has many deer and only a few tigers.
+Compare it with the economy of a village: money can go on passing from hand to hand within the village, but once wood is burnt its heat does not come back. Nutrients circulate like the money, and energy leaves like the heat of the wood. The idea is practical too. It tells us how many living things a land or a sea can support, how many fish may be caught and how our habits of eating affect the land. We shall study in order the trophic levels, productivity and the laws of energy.
 ## Trophic levels
 The place of an organism in the order of obtaining food is its trophic level.
 | Level | Name | Examples |
@@ -205,6 +209,7 @@ Question 2. Why are food chains short? Answer: about 90% of the energy is lost a
 /* 3. चक्र (भू-रासायनिक, कार्बन, नाइट्रोजन एवं ऑक्सीजन) */
 {hi:`## परिचय
 जैव-भू-रासायनिक चक्र वह मार्ग है जिससे कोई तत्व वायु, जल, शैल, मृदा और जीवों के बीच घूमता रहता है। हमारी साँस का कार्बन कभी किसी वृक्ष में था और आगे समुद्र में हो सकता है। पृथ्वी को सूर्य से ऊर्जा तो मिलती रहती है, पर पदार्थ लगभग उतना ही है जितना था; जीवन इसी सीमित भंडार के पुनः उपयोग पर टिका है। व्लादिमीर वर्नाद्स्की (1926) ने जैवमंडल की कल्पना इसी भू-रासायनिक शक्ति के रूप में की। मानव ने आज इन चक्रों की गति बदल दी है।
+हर चक्र में दो बातें देखें: तत्व कहाँ जमा है और एक जगह से दूसरी जगह कितनी तेज़ी से जाता है। कार्बन शैल में करोड़ों वर्ष बंद रह सकता है, जबकि पत्ती में कुछ ही महीने। कोयला जलाकर हम उस कार्बन को कुछ क्षणों में वायु में पहुँचा देते हैं जिसे जमने में बहुत लंबा समय लगा था; आज की जलवायु समस्या की जड़ यही है। इसी तरह खेत में अधिक यूरिया डालने से नाइट्रोजन का चक्र बिगड़ता है। आगे चक्रों के प्रकार, फिर कार्बन, नाइट्रोजन और ऑक्सीजन को अलग-अलग तथा अंत में उनका आपसी संबंध देखेंगे।
 ## चक्रों के प्रकार
 | प्रकार | मुख्य भंडार | गति | उदाहरण |
 | गैसीय | वायुमंडल या महासागर | अपेक्षाकृत तेज़, संतुलित | कार्बन, नाइट्रोजन, ऑक्सीजन |
@@ -248,6 +253,7 @@ Question 2. Why are food chains short? Answer: about 90% of the energy is lost a
 प्रश्न 2. अवसादी चक्र अधिक असुरक्षित क्यों है? उत्तर: तत्व समुद्र की तली में बंद हो जाता है और लौटने में करोड़ों वर्ष लगते हैं।`,
 en:`## Introduction
 A biogeochemical cycle is the path by which an element circulates among air, water, rock, soil and living things. The carbon in our breath was once in some tree and may next be in the sea. The Earth keeps receiving energy from the Sun, but its matter remains nearly the same; life rests on reusing this limited store. Vladimir Vernadsky (1926) pictured the biosphere as just such a geochemical force. Today human beings have changed the speed of these cycles.
+In every cycle look for two things: where the element is stored and how fast it passes from one place to another. Carbon may stay locked in rock for many millions of years, but in a leaf for only a few months. By burning coal we send into the air within moments carbon that took a very long time to be laid down; this is the root of the present climate problem. In the same way too much urea on a field upsets the nitrogen cycle. We shall see the types of cycle, then carbon, nitrogen and oxygen separately, and finally the links between them.
 ## Types of cycle
 | Type | Main store | Speed | Examples |
 | Gaseous | Atmosphere or ocean | Rather fast, balanced | Carbon, nitrogen, oxygen |
@@ -293,6 +299,7 @@ Question 2. Why is a sedimentary cycle less secure? Answer: the element is locke
 /* 4. खाद्य शृंखला, खाद्य जाल एवं पारिस्थितिक पिरामिड */
 {hi:`## परिचय
 खाद्य शृंखला वह सीधा क्रम है जिसमें एक जीव दूसरे को खाता है और ऊर्जा आगे बढ़ती है, जैसे घास, टिड्डा, मेंढक और साँप। प्रकृति में ऐसी अकेली शृंखला कम मिलती है; अनेक शृंखलाएँ आपस में गुँथकर खाद्य जाल बनाती हैं। पारिस्थितिक पिरामिड इन्हीं संबंधों को संख्या, भार या ऊर्जा के रूप में चित्र से दिखाता है। इन तीनों को समझने से यह भी पता चलता है कि एक जीव के घटने या खेत में विष डालने का असर दूर तक क्यों पहुँचता है।
+जाल शब्द यहाँ बहुत सटीक है। मकड़ी के जाले का एक धागा छूने पर पूरा जाला हिलता है; वैसे ही एक जीव के लुप्त होने का असर कई दूसरे जीवों पर पड़ता है। गिद्ध इसका भारतीय उदाहरण हैं: उनके घटने से मृत पशु पड़े रहने लगे और गाँवों में नई समस्याएँ पैदा हुईं। यह विषय परीक्षा में प्रायः पिरामिड के सीधे या उलटे होने के रूप में पूछा जाता है, पर उसका कारण समझ लें तो रटना नहीं पड़ता। आगे शृंखला के प्रकार, जाल, पिरामिड और विष के संचय को क्रम से पढ़ेंगे।
 ## खाद्य शृंखला के प्रकार
 | प्रकार | आरंभ | उदाहरण |
 | चराई | हरे पौधे | घास → टिड्डा → मेंढक → साँप → मोर |
@@ -334,6 +341,7 @@ Question 2. Why is a sedimentary cycle less secure? Answer: the element is locke
 प्रश्न 2. जैव-आवर्धन के लिए विष में कौन-से गुण चाहिए? उत्तर: स्थायी हो, वसा में घुले और शरीर से न निकले।`,
 en:`## Introduction
 A food chain is the straight order in which one organism eats another and energy moves on, as from grass to grasshopper, frog and snake. A single chain of this kind is rare in nature; many chains interlock to make a food web. An ecological pyramid pictures these relations as numbers, weight or energy. To understand the three is also to see why the decline of one organism, or a poison put on a field, has effects that reach so far.
+The word web is very exact here. Touch one thread of a spider’s web and the whole web trembles; in the same way the loss of one organism is felt by many others. Vultures are an Indian example: when they declined, dead cattle were left lying and new problems arose in the villages. In examinations the subject is often asked in the form of which pyramid is upright or inverted, but if the reason is understood there is nothing to memorise. We shall study in order the types of chain, the web, the pyramids and the build-up of poisons.
 ## Types of food chain
 | Type | Beginning | Example |
 | Grazing | Green plants | Grass → grasshopper → frog → snake → peacock |
@@ -378,6 +386,7 @@ Question 2. What properties must a poison have for biomagnification? Answer: it 
 /* 5. मानव की अंतःक्रिया एवं प्रभाव */
 {hi:`## परिचय
 मनुष्य और पर्यावरण का संबंध दोतरफ़ा है। पर्यावरण जीविका के अवसर और सीमाएँ देता है, और मनुष्य उन्हें तकनीक तथा संगठन से बदलता है। पहाड़ का सीढ़ीदार खेत इसका अच्छा उदाहरण है: ढाल ने खेती कठिन बनाई और मनुष्य ने ढाल को ही बदल दिया। यह बदलाव हमेशा हुआ है; नया है उसका आकार और उसकी गति। आगे इस संबंध का इतिहास, प्रभाव को मापने के तरीके और साझा संसाधनों को बचाने के उपाय देखेंगे।
+पहले मनुष्य का प्रभाव अपने गाँव या घाटी तक सीमित था; आज एक देश का धुआँ दूसरे देश की जलवायु बदल सकता है। प्रभाव केवल जनसंख्या से तय नहीं होता। हम कितना उपभोग करते हैं और किस तकनीक से, यह भी उतना ही महत्वपूर्ण है। इसलिए कम लोगों वाला धनी समाज भी पृथ्वी पर भारी बोझ डाल सकता है। अच्छी बात यह है कि संबंध सुधारा भी जा सकता है; उत्तराखंड की वन पंचायतें और गाँवों के पुराने तालाब बताते हैं कि समझदारी से उपयोग और संरक्षण साथ चल सकते हैं।
 ## संबंध का इतिहास
 | अवस्था | ऊर्जा का आधार | पर्यावरण पर प्रभाव |
 | आखेट और संग्रह | मानव श्रम, आग | स्थानीय; कुछ बड़े जीवों का घटना |
@@ -415,6 +424,7 @@ Question 2. What properties must a poison have for biomagnification? Answer: it 
 प्रश्न 2. EIA परियोजना के किस चरण में होनी चाहिए? उत्तर: स्वीकृति से पहले, योजना के चरण में।`,
 en:`## Introduction
 The relation of people and environment runs both ways. The environment offers opportunities and limits for livelihood, and people change them through technology and organisation. The terraced field of the hills is a good example: the slope made farming hard, and people altered the slope itself. Such change has always occurred; what is new is its size and speed. We shall look at the history of this relation, ways of measuring impact and means of saving common resources.
+Human influence was once limited to a village or a valley; today the smoke of one country can change the climate of another. Impact is not decided by population alone. How much we consume, and by what technology, matters just as much, so that a rich society of few people may also lay a heavy burden on the Earth. The good news is that the relation can be mended. The van panchayats of Uttarakhand and the old village tanks show that wise use and conservation can go together.
 ## History of the relation
 | Stage | Basis of energy | Effect on environment |
 | Hunting and gathering | Human labour, fire | Local; decline of some large animals |

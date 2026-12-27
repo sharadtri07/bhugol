@@ -4,6 +4,7 @@ BHUGOL.NET_NOTES[0].push(
 /* 5. भू-आकृतिक चक्र */
 {hi:`## परिचय
 भू-आकृतिक चक्र यह विचार है कि कोई भूखंड उत्थान के बाद एक पहचाने जाने वाले क्रम से बदलता है और अंत में लगभग समतल हो जाता है। इसके दो प्रमुख रूप हैं। अमेरिकी विद्वान विलियम मॉरिस डेविस के लिए मुख्य बात यह थी कि कितना समय बीता; जर्मन विद्वान वाल्थर पेंक के लिए यह कि उत्थान कितनी तेज़ी से हुआ। एक ही पहाड़ी को दोनों अलग ढंग से पढ़ते हैं। दोनों को साथ पढ़ना अच्छा है, क्योंकि अधिकतर प्रश्न इनके अंतर पर आते हैं।
+डेविस ने भूदृश्य की तुलना जीवन की अवस्थाओं से की: युवा, प्रौढ़ और वृद्ध। यह चित्र इतना सरल था कि लंबे समय तक पढ़ाने में इसी का बोलबाला रहा। पेंक को आपत्ति थी कि भूमि पहले पूरी उठे और फिर कटे, ऐसा प्रकृति में प्रायः नहीं होता; उठना और कटना साथ चलते हैं। बाद में किंग, हैक और शुम ने इस बहस को आगे बढ़ाया। आज कोई इन मॉडलों को पूरा सच नहीं मानता, पर भूदृश्य को समय के साथ देखने की आदत इन्हीं से आई है। इसलिए इन्हें समझना आवश्यक है।
 ## डेविस का भौगोलिक चक्र (1899)
 डेविस का सूत्र है: स्थलरूप संरचना, प्रक्रम और अवस्था का फल है।
 - संरचना: शैल का प्रकार और उसका विन्यास।
@@ -65,6 +66,7 @@ BHUGOL.NET_NOTES[0].push(
 प्रश्न 2. अभिकथन: पेंक ने डेविस की ‘अवस्था’ को अस्वीकार किया। कारण: उनके अनुसार रूप उत्थान और निम्नीकरण की सापेक्ष दरों से बनता है। उत्तर: दोनों सही हैं और कारण सही व्याख्या है।`,
 en:`## Introduction
 The geomorphic cycle is the idea that a land mass, once uplifted, changes through a recognisable sequence until it is almost level. It has two leading versions. For the American W. M. Davis the main thing was how much time had passed; for the German Walther Penck it was how fast the land had risen. The two would read the same hill in different ways. It is best to study them together, because most questions turn on their differences.
+Davis compared a landscape with the stages of life: youth, maturity and old age. The picture was so simple that it ruled teaching for a long time. Penck objected that in nature land seldom rises completely first and is cut only afterwards; rising and cutting go on together. Later King, Hack and Schumm carried the debate further. No one today takes these models as the whole truth, but the habit of seeing a landscape through time comes from them. That is why they must be understood.
 ## Davis’s geographical cycle (1899)
 Davis’s formula is that landscape is a product of structure, process and stage.
 - Structure: the kind of rock and its arrangement.
@@ -128,6 +130,7 @@ Question 2. Assertion: Penck rejected Davis’s ‘stage’. Reason: he held tha
 /* 6. ढाल विकास */
 {hi:`## परिचय
 ढाल भूमि की वह झुकी हुई सतह है जो ऊँचे विभाजक को घाटी के तल से जोड़ती है। पहाड़ी, घाटी और कगार सब ढालों से ही बने हैं, इसलिए ढाल का अध्ययन भू-आकृति विज्ञान का केंद्र है। दो प्रश्न मुख्य हैं: ढाल का रूप कैसा है, और समय के साथ वह कैसे बदलता है? डेविस, पेंक और किंग ने दूसरे प्रश्न के तीन अलग उत्तर दिए। यह ज्ञान व्यवहार में भी काम आता है, क्योंकि भूस्खलन, सड़क और भवन तीनों का संबंध ढाल की स्थिरता से है।
+ढाल को देखने का सरल तरीका है कि उसे ऊपर से नीचे तक चार भागों में बाँटें: गोल शिखर, खड़ी चट्टान, मलबे की ढाल और नीचे का हल्का ढलान। हर भाग में अलग प्रक्रिया काम करती है; कहीं मिट्टी धीरे सरकती है, कहीं पत्थर गिरते हैं और कहीं जल मलबा बहाता है। ढाल का भविष्य इस पर टिका है कि मलबा कितनी तेज़ी से बनता है और कितनी तेज़ी से हटता है। यही एक विचार तीनों सिद्धांतों के बीच की कड़ी है। आगे पहले रूप, फिर सिद्धांत, फिर प्रक्रियाएँ और स्थिरता देखेंगे।
 ## ढाल परिच्छेदिका के तत्व
 ए. वुड (1942) और एल. सी. किंग ने पूर्ण विकसित ढाल में चार भाग बताए:
 | तत्व | रूप | प्रधान क्रिया |
@@ -183,6 +186,7 @@ Question 2. Assertion: Penck rejected Davis’s ‘stage’. Reason: he held tha
 प्रश्न 2. कालक्रम बताएँ: वुड, पेंक, किंग, डेलरिम्पल। उत्तर: पेंक (1924), वुड (1942), किंग (1953), डेलरिम्पल (1968)।`,
 en:`## Introduction
 A slope is an inclined land surface that joins a high divide to the valley floor. Hills, valleys and scarps are all made of slopes, so their study is central to geomorphology. Two questions matter: what form does a slope have, and how does it change through time? Davis, Penck and King gave three different answers to the second. The knowledge is practical as well, since landslides, roads and buildings all depend on the stability of slopes.
+A simple way to look at a slope is to divide it from top to bottom into four parts: a rounded crest, a steep rock face, a slope of debris and a gentle foot. A different process works in each; here soil creeps slowly, there stones fall, and elsewhere water washes debris away. The future of a slope rests on how fast debris is made and how fast it is removed. This one idea links the three theories. We shall look first at form, then at the theories, and then at processes and stability.
 ## Elements of a slope profile
 A. Wood (1942) and L. C. King recognised four parts in a fully developed slope:
 | Element | Form | Dominant action |
@@ -240,6 +244,7 @@ Question 2. Arrange in time: Wood, Penck, King, Dalrymple. Answer: Penck (1924),
 /* 7. भू-संचलन */
 {hi:`## परिचय
 भू-संचलन पृथ्वी के आंतरिक बलों से भूपर्पटी में होने वाली हलचल है। धीमी हलचल लाखों वर्षों में शैलों को मोड़ती (वलन) या तोड़कर खिसकाती है (भ्रंशन); तेज़ हलचल क्षणों या दिनों में भूकंप और ज्वालामुखी के रूप में दिखती है। शैल कब मुड़ेगी और कब टूटेगी, यह दशा पर निर्भर है। गहराई में, ऊँचे ताप-दाब और धीमे बल पर वह मुड़ती है; सतह के पास ठंडी और भंगुर होने से टूट जाती है। ये चारों विषय अलग नहीं हैं, अधिकतर एक ही प्लेट-गति के अलग रूप हैं।
+एक पतली छड़ी से इसे समझ सकते हैं। हरी टहनी को धीरे दबाएँ तो वह मुड़ती है, सूखी टहनी झटके से टूट जाती है; टूटते समय जो कंपन हाथ में लगता है, वही बड़े पैमाने पर भूकंप है। मुड़ी और टूटी हुई शैलों में तेल, गैस, कोयला और खनिज भी मिलते हैं, इसलिए इनकी पहचान का आर्थिक महत्व है। भारत में हिमालय वलन और भ्रंशन का, नर्मदा घाटी भ्रंश का तथा दक्कन का पठार प्राचीन ज्वालामुखीयता का उदाहरण है। आगे चारों को अलग-अलग परिभाषा, प्रकार और उदाहरण के साथ पढ़ेंगे।
 ## भूकंपीयता
 भूकंप संचित विकृति-ऊर्जा के अचानक मुक्त होने से उत्पन्न कंपन है। एच. एफ. रीड ने 1906 के सैन फ्रांसिस्को भूकंप के अध्ययन से प्रत्यास्थ प्रतिक्षेप सिद्धांत दिया: भ्रंश के दोनों ओर शैल धीरे-धीरे मुड़ती है, सीमा पार होते ही खिसककर अपना आकार वापस लेती है।
 | तरंग | माध्यम | विशेषता |
@@ -297,6 +302,7 @@ Question 2. Arrange in time: Wood, Penck, King, Dalrymple. Answer: Penck (1924),
 प्रश्न 2. परिमाण 5 की तुलना में 7 में ऊर्जा लगभग कितनी गुनी है? उत्तर: 32 × 32, लगभग 1000 गुनी।`,
 en:`## Introduction
 Earth movements are disturbances of the crust caused by internal forces. Slow movement, over millions of years, bends rock (folding) or breaks and shifts it (faulting); fast movement appears within moments or days as earthquakes and volcanoes. Whether rock bends or breaks depends on conditions. At depth, under high temperature and pressure and slow force, it bends; near the surface, where it is cold and brittle, it breaks. The four subjects are not separate; most are different faces of the same plate motion.
+A thin stick makes this clear. Press a green twig slowly and it bends; a dry twig snaps, and the jar felt in the hand as it breaks is, on a vast scale, an earthquake. Oil, gas, coal and minerals are often found in bent and broken rock, so recognising such structures has economic value. In India the Himalaya is an example of folding and faulting, the Narmada valley of faulting and the Deccan plateau of ancient vulcanicity. We shall study each of the four with its definition, types and examples.
 ## Seismicity
 An earthquake is vibration caused by the sudden release of stored strain energy. From his study of the 1906 San Francisco earthquake H. F. Reid gave the elastic rebound theory: rock on both sides of a fault bends slowly, and when the limit is passed it slips and springs back to its shape.
 | Wave | Medium | Character |
@@ -356,6 +362,7 @@ Question 2. About how many times more energy does magnitude 7 release than magni
 /* 8. भू-आकृतिक संकट */
 {hi:`## परिचय
 जब कोई भू-आकृतिक प्रक्रिया लोगों, संपत्ति या पर्यावरण के लिए ख़तरा बने, तो वह भू-आकृतिक संकट है। निर्जन पर्वत पर गिरी चट्टान केवल एक प्रक्रिया है; वही चट्टान सड़क या गाँव के ऊपर हो तो संकट है, और भारी क्षति हो जाए तो आपदा। इसे सूत्र में लिखते हैं: जोखिम = संकट × अनावृति (एक्सपोज़र) × भेद्यता। प्रक्रिया को रोकना प्रायः संभव नहीं, पर अनावृति और भेद्यता घटाई जा सकती है। आगे भूकंप, ज्वालामुखी, भूस्खलन और हिमस्खलन को इसी दृष्टि से देखेंगे।
+इस सूत्र का अर्थ एक उदाहरण से साफ़ होता है। बराबर तीव्रता का भूकंप निर्जन मरुस्थल में आए तो किसी को हानि नहीं; वही घनी बस्ती में, जहाँ मकान कमज़ोर हैं, हज़ारों जान ले सकता है। अर्थात आपदा केवल प्रकृति नहीं बनाती, हमारी बसावट और निर्माण भी बनाते हैं। उत्तराखंड जैसे पर्वतीय राज्य में यह विषय रोज़ के जीवन से जुड़ा है, क्योंकि यहाँ भूकंप, भूस्खलन और हिमस्खलन तीनों का जोखिम है। इसलिए हर संकट के कारण के साथ उसके स्थान और बचाव के उपाय पर भी ध्यान दें।
 ## स्थलरूपों की उपस्थिति और संकट का संबंध
 संकट संयोग से नहीं, विशेष स्थलरूपों और संरचनाओं के साथ मिलते हैं।
 | स्थलरूप या स्थिति | संभावित संकट | उदाहरण |
@@ -411,6 +418,7 @@ Question 2. About how many times more energy does magnitude 7 release than magni
 प्रश्न 2. वर्षा स्खलन को कैसे प्रेरित करती है? उत्तर: छिद्र जल-दाब और भार बढ़ाकर, जिससे अपरूपण सामर्थ्य घटती है।`,
 en:`## Introduction
 A geomorphic process becomes a geomorphic hazard when it threatens people, property or the environment. A rock falling on an empty mountain is only a process; the same rock above a road or village is a hazard, and if heavy loss follows it is a disaster. As a formula: risk = hazard × exposure × vulnerability. The process usually cannot be stopped, but exposure and vulnerability can be reduced. Earthquakes, volcanoes, landslides and avalanches are examined below from this point of view.
+An example makes the formula clear. If an earthquake strikes an empty desert no one is harmed; one of equal strength in a crowded town with weak houses may kill thousands. A disaster, then, is made not by nature alone but also by where we settle and how we build. In a mountain State such as Uttarakhand the subject is part of daily life, because earthquakes, landslides and avalanches are all possible there. For each hazard, therefore, note not only the cause but also where it occurs and how people can be protected.
 ## Landform occurrence and hazards
 Hazards do not occur at random; they go with particular landforms and structures.
 | Landform or setting | Likely hazard | Example |

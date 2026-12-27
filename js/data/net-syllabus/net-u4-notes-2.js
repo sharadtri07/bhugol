@@ -1,4 +1,4 @@
-/* NET इकाई 4 (पर्यावरण भूगोल): अध्ययन नोट्स, टॉपिक 6–10। मौलिक लेखन; हर टॉपिक हर भाषा में 50–100 शब्द का परिचय और उसके बाद अधिकतम 700 शब्द।
+/* NET इकाई 4 (पर्यावरण भूगोल): अध्ययन नोट्स, टॉपिक 6–10। मौलिक लेखन; हर टॉपिक हर भाषा में कम से कम 150 शब्द का परिचय और उसके बाद अधिकतम 700 शब्द।
  * चिह्न और बनावट net-u1-notes-1.js जैसी: BHUGOL.NET_NOTES[इकाई-क्रम][टॉपिक-क्रम] = {hi, en}; क्रम net.js के items जैसा। */
 window.BHUGOL = window.BHUGOL || {};
 BHUGOL.NET_NOTES = BHUGOL.NET_NOTES || {};
@@ -7,6 +7,7 @@ BHUGOL.NET_NOTES[3] = (BHUGOL.NET_NOTES[3] || []).concat([
 /* 6. पर्यावरणीय नैतिकता एवं गहन पारिस्थितिकी */
 {hi:`## परिचय
 पर्यावरणीय नैतिकता यह पूछती है कि प्रकृति के प्रति मनुष्य का कर्तव्य क्या है और क्यों। विज्ञान बता सकता है कि वन कटने से क्या होगा; वन काटना उचित है या नहीं, यह मूल्य का प्रश्न है। क्या पेड़ केवल इसलिए मूल्यवान है कि वह लकड़ी देता है, या अपने होने मात्र से भी? इसी प्रश्न के अलग-अलग उत्तरों से अलग-अलग विचारधाराएँ बनीं, जिनमें गहन पारिस्थितिकी सबसे चर्चित है। बीसवीं सदी के उत्तरार्ध में यह दर्शन की एक अलग शाखा बनी।
+यह प्रश्न केवल पुस्तकों का नहीं है। बाँध बने या घाटी बचे, सड़क चौड़ी हो या देवदार खड़े रहें, बाघ का क्षेत्र बढ़े या गाँव वहीं रहे, ऐसे हर निर्णय के पीछे कोई नैतिक मान्यता होती है, चाहे हम उसे बोलें या नहीं। नैतिकता का अध्ययन इन छिपी मान्यताओं को सामने लाता है, जिससे बहस साफ़ होती है। भारतीय परंपरा में भी वृक्ष, नदी और जीवों के सम्मान के अनेक उदाहरण हैं। आगे मूल्य के दो प्रकार, मुख्य दृष्टिकोण, गहन पारिस्थितिकी, उसकी आलोचना और प्रकृति के अधिकारों की चर्चा करेंगे।
 ## दो प्रकार के मूल्य
 - साधन मूल्य: किसी वस्तु का मूल्य इसलिए कि वह किसी के काम आती है, जैसे लकड़ी के लिए वृक्ष।
 - आंतरिक मूल्य: अपने अस्तित्व के कारण मूल्य, चाहे वह मनुष्य के काम आए या नहीं।
@@ -46,6 +47,7 @@ BHUGOL.NET_NOTES[3] = (BHUGOL.NET_NOTES[3] || []).concat([
 प्रश्न 2. गुहा की मुख्य आपत्ति क्या है? उत्तर: निर्जन संरक्षण स्थानीय गरीबों की जीविका और अधिकार की अनदेखी करता है।`,
 en:`## Introduction
 Environmental ethics asks what duty people owe to nature, and why. Science can tell what will follow if a forest is cut; whether it is right to cut it is a question of value. Is a tree valuable only because it gives timber, or also simply because it exists? Different answers to this question have produced different schools of thought, of which deep ecology is the most discussed. The subject became a separate branch of philosophy in the later twentieth century.
+The question does not belong to books alone. Whether a dam is built or a valley saved, a road widened or the deodars left standing, a tiger reserve enlarged or a village allowed to stay, some moral belief lies behind every such decision, spoken or unspoken. The study of ethics brings these hidden beliefs into the open and so makes the debate clearer. Indian tradition too has many examples of respect for trees, rivers and animals. We shall discuss the two kinds of value, the main positions, deep ecology, its critics and the rights of nature.
 ## Two kinds of value
 - Instrumental value: a thing is valued because it is of use to someone, as a tree for its timber.
 - Intrinsic value: value because of its own existence, whether or not it is of use to people.
@@ -87,6 +89,7 @@ Question 2. What is Guha’s main objection? Answer: wilderness protection overl
 /* 7. पर्यावरणीय संकट एवं आपदाएँ (वैश्विक तापन, नगरीय ऊष्मा द्वीप, वायु प्रदूषण, जल प्रदूषण, भूमि निम्नीकरण) */
 {hi:`## परिचय
 पर्यावरणीय संकट वह दशा है जो जीवन, स्वास्थ्य या संसाधन को हानि पहुँचा सकती है। भूकंप अचानक आता है, पर यहाँ के पाँचों विषय प्रायः धीरे बढ़ते हैं: वैश्विक तापन, नगरीय ऊष्मा द्वीप, वायु प्रदूषण, जल प्रदूषण और भूमि निम्नीकरण। धीमे होने से लोग इनके अभ्यस्त हो जाते हैं और बचाव टलता रहता है। पर कभी ये अचानक आपदा भी बनते हैं, जैसे 1984 की भोपाल गैस त्रासदी। हर संकट के लिए कारण, प्रभाव और उपाय को साथ जोड़कर पढ़ें।
+इन पाँचों की जड़ एक-दूसरे से मिली हुई है: ऊर्जा के लिए ईंधन जलाना, नगरों का बिना योजना फैलना और भूमि-जल का अधिक दोहन। इसलिए एक संकट को अलग रखकर हल करना कठिन है। इनका असर भी सब पर बराबर नहीं पड़ता; जिनके पास साधन कम हैं, वे अधिक सहते हैं। अच्छी बात यह है कि ये मनुष्य के बनाए हुए हैं, इसलिए मनुष्य इन्हें घटा भी सकता है। लंदन का घातक कोयला-धुआँ और ओज़ोन परत की क्षति, दोनों पर ठोस नियमों से काफ़ी हद तक काबू पाया गया।
 ## 1. वैश्विक तापन
 ग्रीनहाउस गैसों के बढ़ने से पृथ्वी का औसत ताप बढ़ना वैश्विक तापन है; जलवायु परिवर्तन इससे व्यापक शब्द है, जिसमें वर्षा, हिम और समुद्र के बदलाव भी आते हैं। 2011–2020 का दशक 1850–1900 से लगभग 1.1°C गर्म था। संकट के रूप में इसका अर्थ है लंबी लू, तीव्र वर्षा, हिमनदों का घटना और डेंगू जैसे रोगों का ऊँचे क्षेत्रों तक पहुँचना। यह दूसरे संकटों को बढ़ाने वाला गुणक भी है।
 ## 2. नगरीय ऊष्मा द्वीप
@@ -131,6 +134,7 @@ PM2.5 सबसे घातक है, क्योंकि ये कण फ�
 प्रश्न 2. सुपोषण से मछलियाँ क्यों मरती हैं? उत्तर: मृत शैवाल के अपघटन में जल की ऑक्सीजन समाप्त हो जाती है।`,
 en:`## Introduction
 An environmental hazard is a condition that can harm life, health or resources. An earthquake comes suddenly, but the five subjects here usually grow slowly: global warming, the urban heat island, air pollution, water pollution and land degradation. Because they are slow, people become used to them and protection is put off. Yet they may turn into sudden disaster, as in the Bhopal gas tragedy of 1984. For each hazard read cause, effect and remedy together.
+The roots of the five are joined: burning fuel for energy, the unplanned spread of cities and the overuse of land and water. It is therefore hard to solve one hazard by itself. Nor do they affect everyone equally; those with fewer means suffer more. The hopeful side is that they are made by people, and people can also reduce them. The deadly coal smoke of London and the damage to the ozone layer were both brought largely under control by firm rules, which shows that action does work.
 ## 1. Global warming
 Global warming is the rise of the Earth’s mean temperature as greenhouse gases increase; climate change is a wider term that includes changes in rain, ice and sea. The decade 2011–2020 was about 1.1°C warmer than 1850–1900. As a hazard it means longer heat waves, heavier rain, shrinking glaciers and the spread of diseases such as dengue to higher areas. It is also a multiplier that makes other hazards worse.
 ## 2. Urban heat island
@@ -177,6 +181,7 @@ Question 2. Why do fish die in eutrophication? Answer: the decay of dead algae u
 /* 8. राष्ट्रीय कार्यक्रम एवं नीतियाँ: कानूनी ढाँचा, पर्यावरण नीति */
 {hi:`## परिचय
 भारत में नदी, वन और वायु की रक्षा केवल इच्छा पर नहीं छोड़ी गई है; इसके लिए कानून हैं। पर्यावरण कानून तीन स्तरों पर बना है: संविधान, संसद के अधिनियम और न्यायालयों के निर्णय। इनके साथ नीतियाँ और कार्यक्रम दिशा तथा धन देते हैं। अंतर याद रखें: अधिनियम लागू कराए जा सकते हैं और उल्लंघन पर दंड है; नीति दिशा बताती है, पर स्वयं दंड नहीं देती। आगे यही क्रम रहेगा: पहले संविधान, फिर अधिनियम, न्यायालय, नीतियाँ, कार्यक्रम और अंत में कमियाँ।
+यह व्यवस्था एक दिन में नहीं बनी। 1972 के स्टॉकहोम सम्मेलन के बाद भारत ने संविधान में पर्यावरण को स्थान दिया और एक के बाद एक कानून बनाए; भोपाल की त्रासदी के बाद एक व्यापक कानून आया। न्यायालयों ने भी स्वच्छ वायु और जल को जीवन के अधिकार से जोड़कर बड़ी भूमिका निभाई। याद रखने का सरल तरीका है कि हर कानून को उसके वर्ष, विषय और लागू करने वाली संस्था के साथ पढ़ें। साथ ही यह भी सोचें कि अच्छे कानूनों के बाद भी नदी और वायु गंदी क्यों रह जाती हैं।
 ## संवैधानिक आधार
 - अनुच्छेद 48A (42वाँ संशोधन, 1976): राज्य पर्यावरण, वन और वन्यजीव की रक्षा करेगा।
 - अनुच्छेद 51A(g): हर नागरिक का मूल कर्तव्य है कि वह वन, झील, नदी और वन्यजीव की रक्षा करे।
@@ -225,6 +230,7 @@ NAPCC के आठ मिशन हैं: सौर, ऊर्जा दक्
 प्रश्न 2. NGT किस वर्ष के अधिनियम से बना? उत्तर: 2010।`,
 en:`## Introduction
 In India the protection of rivers, forests and air is not left to goodwill; there are laws for it. Environmental law stands on three levels: the Constitution, Acts of Parliament and decisions of the courts. Along with them policies and programmes give direction and money. Remember the difference: an Act can be enforced and its breach is punished; a policy shows direction but does not itself punish. The same order is followed below: the Constitution, Acts, courts, policies, programmes and finally weaknesses.
+This system was not made in a day. After the Stockholm conference of 1972 India gave the environment a place in its Constitution and passed one law after another; the Bhopal tragedy was followed by a comprehensive Act. The courts too played a large part by linking clean air and water with the right to life. An easy way to remember is to read each law with its year, its subject and the body that enforces it. Ask yourself also why rivers and air often stay dirty in spite of good laws.
 ## Constitutional basis
 - Article 48A (42nd Amendment, 1976): the State shall protect the environment, forests and wildlife.
 - Article 51A(g): it is a fundamental duty of every citizen to protect forests, lakes, rivers and wildlife.
@@ -275,6 +281,7 @@ Question 2. By the Act of which year was the NGT created? Answer: 2010.`},
 /* 9. अंतरराष्ट्रीय संधियाँ */
 {hi:`## परिचय
 प्रदूषित वायु, प्रवासी पक्षी और समुद्र किसी देश की सीमा नहीं मानते। एक देश अकेला अपनी ओज़ोन परत या अपनी जलवायु नहीं बचा सकता, इसलिए राष्ट्र आपस में संधियाँ करते हैं। संधि, अभिसमय और प्रोटोकॉल तीनों कानूनी समझौते हैं; घोषणा और एजेंडा प्रायः बाध्यकारी नहीं होते। संधियों की सूची लंबी है, इसलिए उन्हें विषय से जोड़कर याद करें: प्रकृति और जीव, वायु और जलवायु, रसायन और अपशिष्ट, तथा समुद्र। आगे इसी क्रम में हर संधि का वर्ष और उद्देश्य दिया है।
+संधि एक तरह का लिखित वचन है, जिसे देश अपनी इच्छा से स्वीकार करते हैं। संसार में कोई ऐसी सरकार नहीं है जो सब देशों को आदेश दे सके, इसलिए पालन भरोसे, नियमित रिपोर्ट और आपसी दबाव पर टिका रहता है। फिर भी संधियों ने बड़े काम किए हैं; ओज़ोन परत का धीरे-धीरे सुधरना सबसे अच्छा उदाहरण है। परीक्षा में प्रायः संधि का नाम, नगर, वर्ष और विषय मिलाने को कहा जाता है। नाम अधिकतर उस नगर का होता है जहाँ समझौता हुआ, इसलिए मानचित्र पर उन नगरों को देखना याद रखने में सहायक है।
 ## संधि बनती कैसे है
 1. वार्ता और पाठ का अंगीकरण।
 2. हस्ताक्षर: सिद्धांत में सहमति।
@@ -328,6 +335,7 @@ UNFCCC, CBD और UNCCD को रियो की तीन संधिया
 प्रश्न 2. ई-कचरे को दूसरे देश भेजने पर कौन-सी संधि लागू होती है? उत्तर: बेसल अभिसमय।`,
 en:`## Introduction
 Polluted air, migratory birds and the sea respect no national boundary. No country can save its own ozone layer or its own climate alone, so nations make treaties with one another. Treaty, convention and protocol are all legal agreements; a declaration or an agenda is usually not binding. The list of treaties is long, so learn them by subject: nature and wildlife, air and climate, chemicals and waste, and the sea. The year and purpose of each treaty are given below in this order.
+A treaty is a kind of written promise that countries accept of their own will. The world has no government that can give orders to all nations, so compliance rests on trust, regular reports and mutual pressure. Treaties have done great things all the same; the slow recovery of the ozone layer is the best example. Examinations often ask candidates to match the name, city, year and subject of a treaty. The name is mostly that of the city where it was agreed, so finding those cities on a map is a help to memory.
 ## How a treaty is made
 1. Negotiation and adoption of the text.
 2. Signature: agreement in principle.
@@ -383,6 +391,7 @@ Question 2. Which treaty applies to sending e-waste to another country? Answer: 
 /* 10. अंतरराष्ट्रीय कार्यक्रम एवं नीतियाँ (ब्रंटलैंड आयोग, क्योटो प्रोटोकॉल, एजेंडा 21, सतत विकास लक्ष्य, पेरिस समझौता) */
 {hi:`## परिचय
 पर्यावरण पर विश्व की सहयोग-यात्रा पचास वर्ष से कुछ अधिक पुरानी है। यह 1972 में स्टॉकहोम से शुरू हुई और रियो, क्योटो तथा पेरिस से होती हुई आज तक पहुँची है। इसका मूल प्रश्न एक ही रहा है: गरीबी मिटाते हुए पृथ्वी की सीमाओं के भीतर कैसे रहा जाए, और किस देश की कितनी ज़िम्मेदारी हो। हर सम्मेलन ने पिछले की कमी से सीखा। इसलिए इन्हें अलग-अलग नामों की तरह नहीं, एक चलती हुई कहानी की तरह पढ़ें।
+धनी देश कहते हैं कि सबको उत्सर्जन घटाना चाहिए; विकासशील देश पूछते हैं कि जिन्होंने अधिक प्रदूषण किया, वे पहले और अधिक क्यों न करें। अधिकांश वार्ताएँ इसी खींचतान के बीच आगे बढ़ती हैं। भारत का तर्क है कि विकास का अधिकार और पर्यावरण की रक्षा साथ चलने चाहिए। ‘सतत विकास’ इसी संतुलन का नाम है: आज की ज़रूरत पूरी हो, पर आने वाली पीढ़ी का हिस्सा न छिने। आगे हर पड़ाव के लिए वर्ष, स्थान, मुख्य निर्णय और उसकी कमी, ये चार बातें नोट करते चलें।
 ## पृष्ठभूमि
 - स्टॉकहोम सम्मेलन (1972): मानव पर्यावरण पर पहला बड़ा संयुक्त राष्ट्र सम्मेलन। इससे UNEP बना, जिसका मुख्यालय नैरोबी में है, और 5 जून विश्व पर्यावरण दिवस हुआ। इंदिरा गांधी ने वहाँ गरीबी और पर्यावरण का संबंध उठाया।
 - क्लब ऑफ़ रोम की रिपोर्ट ‘द लिमिट्स टू ग्रोथ’ (1972): असीम वृद्धि सीमित ग्रह पर संभव नहीं।
@@ -429,6 +438,7 @@ Question 2. Which treaty applies to sending e-waste to another country? Answer: 
 प्रश्न 2. CDM किस समझौते का भाग था? उत्तर: क्योटो प्रोटोकॉल का।`,
 en:`## Introduction
 The world’s journey of cooperation on environment is a little over fifty years old. It began at Stockholm in 1972 and has come by way of Rio, Kyoto and Paris to the present. Its basic question has remained the same: how to live within the limits of the Earth while ending poverty, and how much responsibility each country should bear. Each conference learned from the shortcomings of the last. Read them, therefore, not as separate names but as one continuing story.
+Rich countries say that everyone must cut emissions; developing countries ask why those who polluted more should not act first and do more. Most negotiations move forward within this tug of war. India argues that the right to development and the protection of the environment must go together. ‘Sustainable development’ is the name of this balance: the needs of today are met, but the share of the next generation is not taken away. For every stage of the journey note four things: the year, the place, the main decision and its shortcoming.
 ## Background
 - Stockholm Conference (1972): the first great United Nations conference on the human environment. It led to UNEP, with its headquarters at Nairobi, and to World Environment Day on 5 June. Indira Gandhi raised there the link between poverty and environment.
 - The Club of Rome’s report The Limits to Growth (1972): endless growth is not possible on a finite planet.
