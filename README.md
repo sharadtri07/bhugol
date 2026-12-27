@@ -42,8 +42,16 @@ js/data/net-syllabus/net-u4-mcq.js  NET इकाई 4 के हर टॉप�
 js/data/net-syllabus/net-u4-figs.js  NET इकाई 4 के चित्र
 js/data/net-syllabus/net-u5-notes-1/2/3.js  NET इकाई 5 (जनसंख्या एवं अधिवास भूगोल) के 22 टॉपिक के अध्ययन नोट्स (पेज #net-5)
 js/data/net-syllabus/net-u5-figs.js  NET इकाई 5 के चित्र और आरेख के औज़ार (BHUGOL.FN)
+js/data/net-syllabus/net-u5-mcq.js  NET इकाई 5 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न
 js/data/net-syllabus/net-u6-notes-1…4.js  NET इकाई 6 (आर्थिक क्रियाओं का भूगोल एवं प्रादेशिक विकास) के 31 टॉपिक के अध्ययन नोट्स (पेज #net-6)
 js/data/net-syllabus/net-u6-figs.js  NET इकाई 6 के चित्र (net-u5-figs.js के बाद लोड हों)
+js/data/net-syllabus/net-u6-mcq.js  NET इकाई 6 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न
+js/data/net-syllabus/net-u7-notes-1/2/3.js  NET इकाई 7 (सांस्कृतिक, सामाजिक एवं राजनीतिक भूगोल) के 25 टॉपिक के अध्ययन नोट्स (पेज #net-7)
+js/data/net-syllabus/net-u7-figs.js  NET इकाई 7 के चित्र और भारत के मानचित्र (net-u5-figs.js के बाद लोड हों)
+js/data/net-syllabus/net-u7-mcq.js  NET इकाई 7 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न
+js/data/net-syllabus/net-u8-notes-1.js  NET इकाई 8 (भौगोलिक चिंतन) के 8 टॉपिक के अध्ययन नोट्स (पेज #net-8)
+js/data/net-syllabus/net-u8-figs.js  NET इकाई 8 के चित्र (net-u5-figs.js के बाद लोड हों)
+js/data/net-syllabus/net-u8-mcq.js  NET इकाई 8 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न
 js/data/references.js      संदर्भ: विद्वानों के मूल ग्रंथ (टॉपिक के नीचे अपने-आप) और हर पेपर की मानक पाठ्यपुस्तकें
 js/data/topics.js          टॉपिक-वार नोट्स: भौतिक भूगोल, भू-आकृति विज्ञान, मानव भूगोल
 js/data/topics-ukd.js      टॉपिक-वार नोट्स: उत्तराखंड की सामाजिक एवं सांस्कृतिक विविधता (18)
