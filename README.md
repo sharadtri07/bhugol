@@ -52,6 +52,12 @@ js/data/net-syllabus/net-u7-mcq.js  NET इकाई 7 के हर टॉप�
 js/data/net-syllabus/net-u8-notes-1.js  NET इकाई 8 (भौगोलिक चिंतन) के 8 टॉपिक के अध्ययन नोट्स (पेज #net-8)
 js/data/net-syllabus/net-u8-figs.js  NET इकाई 8 के चित्र (net-u5-figs.js के बाद लोड हों)
 js/data/net-syllabus/net-u8-mcq.js  NET इकाई 8 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न
+js/data/net-syllabus/net-u9-notes-1.js … net-u9-notes-3.js  NET इकाई 9 (भौगोलिक तकनीकें) के 21 टॉपिक के अध्ययन नोट्स (पेज #net-9)
+js/data/net-syllabus/net-u9-figs.js  NET इकाई 9 के चित्र (net-u5-figs.js के बाद लोड हों)
+js/data/net-syllabus/net-u9-mcq.js  NET इकाई 9 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न
+js/data/net-syllabus/net-u10-notes-1.js … net-u10-notes-3.js  NET इकाई 10 (भारत का भूगोल) के 24 टॉपिक के अध्ययन नोट्स (पेज #net-10)
+js/data/net-syllabus/net-u10-figs.js  NET इकाई 10 के चित्र और मानचित्र (maps-ind.js और net-u5-figs.js के बाद लोड हों)
+js/data/net-syllabus/net-u10-mcq.js  NET इकाई 10 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न
 js/data/references.js      संदर्भ: विद्वानों के मूल ग्रंथ (टॉपिक के नीचे अपने-आप) और हर पेपर की मानक पाठ्यपुस्तकें
 js/data/topics.js          टॉपिक-वार नोट्स: भौतिक भूगोल, भू-आकृति विज्ञान, मानव भूगोल
 js/data/topics-ukd.js      टॉपिक-वार नोट्स: उत्तराखंड की सामाजिक एवं सांस्कृतिक विविधता (18)
