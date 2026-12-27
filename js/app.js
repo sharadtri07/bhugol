@@ -552,7 +552,63 @@ function render(scrollTop){
     if (el) el.scrollIntoView();
   }
 }
-document.getElementById('langbtn').addEventListener('click', function(){ lang = lang === 'hi' ? 'en' : 'hi'; render(false); });
+/* Language button: the reader stays where they were. Both languages build the page in the same order, so open topics and question lists
+ * are matched by position; the scroll place is found again from the headings, paragraphs and questions around it. */
+var MARKS = 'h1,h2,h3,h4,summary,svg,.qa>li,.wq>li,.review>li,.branches>li,.topic-acts,.refs', LINES = 'p,li,tr';
+function readLine(){ var hd = document.querySelector('.bar'); return hd ? Math.max(0, hd.getBoundingClientRect().bottom) + 8 : 8; }
+/* Text inside a closed <details> can still report a size, so closed ones are checked by hand. */
+function shown(e){
+  if (!e.getClientRects().length) return false;
+  var d = e.tagName === 'SUMMARY' ? e.parentNode.parentNode.closest('details') : e.closest('details');
+  for (; d; d = d.parentNode.closest('details')) if (!d.open) return false;
+  return true;
+}
+function topsOf(root, sel){
+  return Array.prototype.filter.call(root.querySelectorAll(sel), shown)
+    .map(function(e){ return e.getBoundingClientRect().top; }).sort(function(x, y){ return x - y; });
+}
+/* Block at the reading line: the innermost open <details> there, else the whole page (-1). */
+function blockAt(y){
+  var at = -1;
+  app.querySelectorAll('details').forEach(function(d, i){ var r = d.getBoundingClientRect(); if (r.height && r.top <= y && r.bottom > y) at = i; });
+  return at;
+}
+function blockMap(i){
+  var root = i < 0 ? app : app.querySelectorAll('details')[i], r = root.getBoundingClientRect();
+  return {marks:[r.top].concat(topsOf(root, MARKS), r.bottom), lines:topsOf(root, LINES)};
+}
+/* Place y between the points of list a, moved to the same place between the points of list b. */
+function segment(a, y){ var k = 0; while (k < a.length - 2 && a[k + 1] <= y) k++; return k; }
+function between(a, b, y){
+  var k = segment(a, y), len = a[k + 1] - a[k];
+  return b[k] + (len > 0 ? Math.min(1, Math.max(0, (y - a[k]) / len)) : 0) * (b[k + 1] - b[k]);
+}
+function samePlace(a, b, y){
+  if (a.marks.length !== b.marks.length) return between([a.marks[0], a.marks[a.marks.length - 1]], [b.marks[0], b.marks[b.marks.length - 1]], y);
+  var k = segment(a.marks, y);
+  function part(m){ return [m.marks[k]].concat(m.lines.filter(function(v){ return v > m.marks[k] && v < m.marks[k + 1]; }), m.marks[k + 1]); }
+  var pa = part(a), pb = part(b);
+  return pa.length === pb.length ? between(pa, pb, y) : between([pa[0], pa[pa.length - 1]], [pb[0], pb[pb.length - 1]], y);
+}
+function switchLang(){
+  function all(sel){ return Array.prototype.slice.call(app.querySelectorAll(sel)); }
+  var open = all('details').map(function(d){ return d.open; }), lists = all('.mcq').map(function(m){ return !m.hidden; });
+  var scope = document.getElementById('scope'), scopeV = scope && scope.value;
+  var atTop = window.scrollY < 4, y = readLine(), block = blockAt(y), from = blockMap(block);
+  lang = lang === 'hi' ? 'en' : 'hi';
+  render(false);
+  all('details').forEach(function(d, i){ if (i in open) d.open = open[i]; });
+  all('.mcq').forEach(function(m, i){
+    if (!lists[i]) return;
+    m.hidden = false;
+    var btn = app.querySelector('[aria-controls="' + m.id + '"]'); if (btn) btn.setAttribute('aria-expanded', 'true');
+  });
+  scope = document.getElementById('scope');
+  if (scope && scopeV){ scope.value = scopeV; scope.dispatchEvent(new Event('change')); }
+  if (atTop) window.scrollTo(0, 0);
+  else window.scrollBy(0, samePlace(from, blockMap(block), y) - readLine());
+}
+document.getElementById('langbtn').addEventListener('click', switchLang);
 window.addEventListener('hashchange', function(){ render(); });
 render();
 })();
