@@ -29,7 +29,11 @@ js/data/i18n.js            हिंदी/English UI टेक्स्ट
 js/data/syllabus.js        BA/MA पाठ्यक्रम (पेपर, इकाइयाँ, सेमेस्टर)
 js/data/net-syllabus/net.js  NET बटन: UGC NET भूगोल (कोड 80) का इकाई-वार पाठ्यक्रम, 10 इकाइयाँ
 js/data/net-syllabus/net-u1-notes-1/2.js  NET इकाई 1 (भू-आकृति विज्ञान) के 8 टॉपिक के अध्ययन नोट्स (पेज #net-1)
+js/data/net-syllabus/net-u1-mcq.js  NET इकाई 1 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न ("वस्तुनिष्ठ प्रश्न" बटन)
 js/data/net-syllabus/net-u1-figs.js  NET इकाई 1 के चित्र और भारत का संकट-मानचित्र
+js/data/net-syllabus/net-u2-notes-1/2.js  NET इकाई 2 (जलवायु विज्ञान) के 10 टॉपिक के अध्ययन नोट्स (पेज #net-2)
+js/data/net-syllabus/net-u2-mcq.js  NET इकाई 2 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न
+js/data/net-syllabus/net-u2-figs.js  NET इकाई 2 के चित्र (ENSO नया, बाकी साइट के पुराने सेट से)
 js/data/references.js      संदर्भ: विद्वानों के मूल ग्रंथ (टॉपिक के नीचे अपने-आप) और हर पेपर की मानक पाठ्यपुस्तकें
 js/data/topics.js          टॉपिक-वार नोट्स: भौतिक भूगोल, भू-आकृति विज्ञान, मानव भूगोल
 js/data/topics-ukd.js      टॉपिक-वार नोट्स: उत्तराखंड की सामाजिक एवं सांस्कृतिक विविधता (18)

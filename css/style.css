@@ -289,6 +289,10 @@ figure.map figcaption{font-weight:700;margin-bottom:8px}
 .wq{margin:0 0 8px;padding-left:1.6em;display:grid;gap:12px}
 .wq>li{padding-left:.3em;font-weight:600;overflow-wrap:break-word}
 .wq>li::marker{font-weight:700;color:var(--muted)}
+.mcq{margin-top:16px;padding-top:12px;border-top:1px solid var(--line);scroll-margin-top:72px}
+.mcq-opts{margin:0 0 8px;padding:0;list-style:none;display:grid;gap:4px}
+.mcq-opts li{margin:0;overflow-wrap:break-word}
+@media print{.mcq .close{display:none}}
 .qa-tag{font-size:.85rem;color:var(--ok);white-space:nowrap}
 
 /* Syllabus tagline shown under the header on every page */

@@ -81,31 +81,23 @@ function startQuiz(scope){
   if (location.hash !== '#quiz') location.hash = 'quiz'; else render();
 }
 
-/* A level with its own unit-wise syllabus instead of semesters (NET): one closed box per unit, topics inside.
- * Topics of a unit that has study notes (BHUGOL.NET_NOTES[unit]) link to its page: #net-<unit> or #net-<unit>-<topic>, both from 1. */
+/* A level with its own unit-wise syllabus instead of semesters (NET): a list of units, each opening its page like a paper.
+ * Unit page: #net-<unit> or #net-<unit>-<topic>, both from 1. */
 var ROM = ['I','II','III','IV','V','VI','VII','VIII','IX','X'];
 function netItems(u){ return u.parts.reduce(function(s, p){ return s.concat(p.items); }, []); }
 function netRoute(raw){
   var m = /^net-(\d+)(?:-(\d+))?$/.exec(raw), lv = SYL.levels.filter(function(x){ return x.id === 'net'; })[0];
-  return m && lv && lv.units[m[1] - 1] && D.NET_NOTES && D.NET_NOTES[m[1] - 1] ? {lv:lv, u:m[1] - 1, topic:m[2] ? +m[2] : 0} : null;
+  return m && lv && lv.units[m[1] - 1] ? {lv:lv, u:m[1] - 1, topic:m[2] ? +m[2] : 0} : null;
 }
 function unitSyllabus(lv){
   var L = t();
   return [h('h2', {class:'title'}, lv.title[lang]),
     h('p', {class:'small'}, lv.meta[lang] + ' · ' + L.unitsN(lv.units.length)),
-    lv.units.map(function(u, i){
-      var n = netItems(u).length, k = 0, notes = D.NET_NOTES && D.NET_NOTES[i];
-      return h('details', {class:'paper'},
-        h('summary', null, h('span', {class:'ptitle'}, L.unit + ' ' + ROM[i] + ': ' + u[lang]), h('span', {class:'pmeta'}, L.topicsN(n))),
-        u.parts.map(function(p){
-          return [p[lang] ? h('h3', {class:'unit-part'}, p[lang]) : null,
-            h('ol', {class:'unit-topics'}, p.items.map(function(x){
-              var name = x[lang === 'hi' ? 0 : 1]; k++;
-              return h('li', null, notes && notes[k - 1] ? h('a', {href:'#net-' + (i + 1) + '-' + k}, name) : name);
-            }))];
-        }),
-        notes ? h('p', {class:'prac prac-link'}, h('a', {href:'#net-' + (i + 1)}, L.netNotes + ' →')) : null);
-    }),
+    h('ul', {class:'branches'}, lv.units.map(function(u, i){
+      return h('li', null, h('a', {href:'#net-' + (i + 1)},
+        h('span', {class:'name'}, L.unit + ' ' + ROM[i] + ': ' + u[lang]),
+        h('span', {class:'meta'}, L.topicsN(netItems(u).length) + (D.NET_NOTES && D.NET_NOTES[i] ? '' : ' · ' + L.soon))));
+    })),
     h('p', {class:'syl-note'}, lv.note[lang] + ' ', h('a', {href:lv.src.url, target:'_blank', rel:'noopener noreferrer'}, lv.src[lang]))];
 }
 /* Note text with light marks: "## " sub-heading, "- " or "1. " list, "| a | b |" table (first row = header); anything else is a paragraph. */
@@ -126,16 +118,48 @@ function richText(s){
   });
   return out;
 }
-/* NET unit page: study notes per topic with figures, print and PDF (same block layout as topicNotes). */
+/* Objective questions of one NET topic (BHUGOL.NET_MCQ[unit][topic]): a button for the row under the notes and the list it opens.
+ * All four options are shown with the right one marked, because the NET paper itself is objective. */
+function mcqPart(qs, id){
+  var L = t();
+  function show(on){ box.hidden = !on; btn.setAttribute('aria-expanded', String(on)); }
+  var btn = h('button', {class:'print', type:'button', 'aria-expanded':'false', 'aria-controls':id, onclick:function(){
+    show(box.hidden);
+    if (!box.hidden) box.scrollIntoView({block:'start'});
+  }}, L.mcqBtn);
+  var box = h('div', {class:'mcq', id:id, hidden:''},
+    h('h4', null, L.mcqBtn + ' (' + L.qbCount(qs.length) + ')'),
+    h('ol', {class:'qa'}, qs.map(function(q){
+      var opts = lang === 'hi' ? q[1] : q[3];
+      return h('li', null, h('p', {class:'qa-q'}, lang === 'hi' ? q[0] : q[2]),
+        h('ul', {class:'mcq-opts'}, opts.map(function(o, k){ return h('li', null, '(' + KEYS[lang][k] + ') ' + o); })),
+        h('p', {class:'qa-ans'}, h('span', {class:'qa-tag'}, L.ansTag + ':'), h('span', null, '(' + KEYS[lang][q[4]] + ') ' + opts[q[4]])));
+    })),
+    h('button', {class:'close', type:'button', onclick:function(){ show(false); btn.focus(); }}, L.qbClose));
+  return {btn:btn, box:box};
+}
+/* NET unit page, laid out like a paper page: syllabus box, then every topic in the same serial order with its notes, figures, print and PDF.
+ * A topic without notes yet (none in BHUGOL.NET_NOTES[unit]) says so. */
 function viewNet(rt){
-  var L = t(), u = rt.lv.units[rt.u], items = netItems(u), notes = D.NET_NOTES[rt.u], figs = (D.NET_FIGS || {})[rt.u] || [], maps = (D.NET_MAPS || {})[rt.u] || {};
-  var unitName = L.unit + ' ' + ROM[rt.u] + ': ' + u[lang];
+  var L = t(), u = rt.lv.units[rt.u], items = netItems(u), notes = (D.NET_NOTES || {})[rt.u] || [], figs = (D.NET_FIGS || {})[rt.u] || [], maps = (D.NET_MAPS || {})[rt.u] || {}, mcqs = (D.NET_MCQ || {})[rt.u] || [];
+  var unitName = L.unit + ' ' + ROM[rt.u] + ': ' + u[lang], next = (rt.u + 1) % rt.lv.units.length, heads = {}, k = 0;
   put(h('a', {class:'back', href:'#syllabus-net'}, L.netBack), h('h2', {class:'title'}, unitName),
     h('p', {class:'small'}, 'UGC NET · ' + rt.lv.meta[lang] + ' · ' + L.topicsN(items.length)),
+    h('details', {class:'paper', open:''},
+      h('summary', null, h('span', {class:'ptitle'}, L.sylH), h('span', {class:'pmeta'}, L.topicsN(items.length))),
+      u.parts.map(function(p){
+        var start = k + 1; k += p.items.length;
+        if (p[lang]) heads[start - 1] = p[lang];
+        return [p[lang] ? h('h3', {class:'unit-part'}, p[lang]) : null,
+          h('ol', {class:'unit-topics', start:start}, p.items.map(function(x){ return h('li', null, x[lang === 'hi' ? 0 : 1]); }))];
+      })),
     h('h2', {class:'sec'}, L.notesH), h('p', {class:'small'}, L.tapTopic),
     items.map(function(it, i){
-      if (!notes[i]) return null;
-      var name = it[lang === 'hi' ? 0 : 1], body = notes[i][lang], n = body.replace(/[|#]/g, ' ').split(/\s+/).length;
+      var name = it[lang === 'hi' ? 0 : 1], head = heads[i] ? h('h3', {class:'unit-part'}, heads[i]) : null;
+      if (!notes[i]) return [head, h('details', {class:'topic', id:'topic-' + (i + 1)},
+        h('summary', null, h('span', {class:'tn'}, String(i + 1)), h('span', {class:'tt'}, name), h('span', {class:'tw'}, L.soon)),
+        h('p', {class:'syl-note'}, L.netSoon))];
+      var mcq = mcqs[i] ? mcqPart(mcqs[i], 'mcq-' + (i + 1)) : null, body = notes[i][lang], n = body.replace(/[|#]/g, ' ').split(/\s+/).length;
       var det = h('details', {class:'topic', id:'topic-' + (i + 1)},
         h('summary', null, h('span', {class:'tn'}, String(i + 1)), h('span', {class:'tt'}, name), h('span', {class:'tw'}, L.words(Math.round(n / 10) * 10))),
         h('article', {class:'note rich'},
@@ -147,10 +171,13 @@ function viewNet(rt){
           h('div', {class:'topic-acts'},
             h('button', {class:'print', type:'button', 'aria-label':L.printTopicA(name), onclick:function(){ printBlock(det); }}, '🖨 ' + L.printTopic),
             D.topicPdf ? pdfButton((i + 1) + '. ' + name, name) : null,
-            h('button', {class:'close', type:'button', onclick:function(){ det.open = false; det.scrollIntoView({block:'nearest'}); }}, L.closeTopic))));
+            mcq && mcq.btn,
+            h('button', {class:'close', type:'button', onclick:function(){ det.open = false; det.scrollIntoView({block:'nearest'}); }}, L.closeTopic)),
+          mcq && mcq.box));
       if (rt.topic === i + 1) det.open = true;
-      return det;
-    }));
+      return [head, det];
+    }),
+    h('div', {class:'actions'}, h('a', {class:'btn ghost', href:'#net-' + (next + 1)}, L.nextUnit + ': ' + rt.lv.units[next][lang])));
 }
 function viewHome(){
   var L = t();
@@ -507,6 +534,7 @@ function render(scrollTop){
   document.title = L.app + (lang === 'hi' ? ' | Geography Study' : ' | भूगोल अध्ययन');
   document.getElementById('brand').textContent = L.app;
   document.getElementById('langbtn').textContent = L.other;
+  document.getElementById('credit').textContent = L.credit;
   document.getElementById('foot2').textContent = L.foot;
   document.getElementById('tagline').textContent = L.tag;
   app.replaceChildren();
