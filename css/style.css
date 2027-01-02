@@ -328,3 +328,21 @@ details.qblock:hover{border-color:var(--river)}
 .qb-body>.small{margin-top:8px}
 details.qblock .close{font:inherit;font-size:.9rem;font-weight:600;color:var(--river);background:none;border:0;padding:10px 0 2px;cursor:pointer}
 @media print{details.qblock{break-inside:auto}}
+/* NET page: "Important Question" with the small exam-questions button beside it, on one row at every width */
+.actions.pair{flex-wrap:nowrap;align-items:center}
+.actions.pair .btn{flex:0 1 auto;min-width:0;text-align:center}
+.btn.tiny{padding:4px 12px;font-size:.8rem;line-height:1.35}
+
+/* NET question papers page (#net-pyq) */
+.pyq-nav{scroll-margin-top:72px}
+.pyq-nav>div{display:flex;flex-wrap:wrap;gap:8px}
+.pyq-nav button{font:inherit;font-size:.85rem;color:var(--river);background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;min-height:40px;cursor:pointer}
+.pyq-nav button:hover{border-color:var(--river)}
+.pyq-nav button:focus-visible{outline:2px solid var(--river);outline-offset:3px}
+details.qblock[id^="pyq-"]{scroll-margin-top:72px}
+[id^="pyq-"] .qa-q{white-space:pre-line}
+.qa-fig{display:block;margin:6px 0 10px;max-width:min(100%,460px);background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px}
+.qa-pass{margin:0 0 12px;padding:10px 12px;border-left:3px solid var(--river);background:color-mix(in srgb,var(--river) 7%,var(--surface));white-space:pre-line}
+.qa-ans.open{border:1.5px dashed var(--line);background:none;color:var(--muted);font-weight:600}
+.qa-note{margin:6px 0 0;font-size:.88rem;color:var(--muted)}
+@media print{.pyq-nav{display:none}}

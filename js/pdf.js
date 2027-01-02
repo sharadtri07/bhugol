@@ -60,12 +60,13 @@ function svgSnapshot(svg){
     if (prev == null) root.removeAttribute('data-theme'); else root.setAttribute('data-theme', prev);
   }
 }
-function loadImg(xml){
+function svgUrl(xml){ return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(xml); }
+function loadImg(src){
   return new Promise(function(res, rej){
     var im = new Image();
     im.onload = function(){ res(im); };
     im.onerror = function(){ rej(new Error('figure')); };
-    im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(xml);
+    im.src = src;
   });
 }
 
@@ -167,8 +168,13 @@ D.topicPdf = function(o){
       if (el.tagName === 'OL' && el.classList.contains('qa')){
         [].forEach.call(el.children, function(li, i){
           var q = li.querySelector('.qa-q'), a = li.querySelector('.qa-ans');
+          var fig = li.querySelector('.qa-fig'), pre = li.querySelector('.qa-pass'), nt = li.querySelector('.qa-note');
+          if (pre) items.push({k:'p', t:pre.textContent});
           items.push({k:'q', t:(i + 1) + '. ' + [q ? q.textContent : li.textContent].concat([].map.call(li.querySelectorAll('.mcq-opts li'), function(x){ return x.textContent; })).join(' ').replace(/\s+/g, ' ').trim(),
             a:a ? [].map.call(a.children.length ? a.children : [a], function(c){ return c.textContent; }).join(' ').replace(/\s+/g, ' ').trim() : ''});
+          /* चित्र वाले प्रश्न (NET प्रश्नपत्र): चित्र प्रश्न के ठीक नीचे */
+          if (fig) items.push({k:'pic', src:fig.src});
+          if (nt) items.push({k:'note', t:nt.textContent});
         });
         return;
       }
@@ -202,7 +208,7 @@ D.topicPdf = function(o){
         [].forEach.call(el.querySelectorAll('p'), function(pp){ items.push({k:'note', t:pp.textContent}); });
       }
     });
-    return Promise.all(items.map(function(it){ return it.k === 'svg' ? loadImg(it.s.xml).then(function(im){ it.im = im; }) : null; })).then(function(){ return items; });
+    return Promise.all(items.map(function(it){ return it.k === 'svg' ? loadImg(svgUrl(it.s.xml)).then(function(im){ it.im = im; }) : it.k === 'pic' ? loadImg(it.src).then(function(im){ it.im = im; }) : null; })).then(function(){ return items; });
   }).then(function(items){
     /* 2) पन्ने */
     var P = new Pager(o.footer);
@@ -222,6 +228,7 @@ D.topicPdf = function(o){
         P.room(need); P.text(it.t, BOLD, '#17545b', LH, 0, 22);
       }
       else if (it.k === 'svg') P.image(it.im, it.s.w, it.s.h);
+      else if (it.k === 'pic') P.image(it.im, it.im.naturalWidth, it.im.naturalHeight);
       else if (it.k === 'q'){
         /* प्रश्न और उत्तर एक ही पन्ने पर रहें */
         P.ctx.font = BOLD; var ql = wrap(P.ctx, it.t, CW).length; P.ctx.font = BODY; var al = it.a ? wrap(P.ctx, it.a, CW - 30).length : 0;

@@ -213,6 +213,59 @@ function viewImportant(rt){
     }),
     h('div', {class:'actions'}, h('a', {class:'btn ghost', href:'#net-important-' + (next + 1)}, L.nextUnit + ': ' + units[next][lang])));
 }
+/* "#net-pyq": every question of the NET papers 2009-2018 (js/data/net-pyq), paper by paper and already open. The papers are large,
+ * so their files are fetched only when this page is opened. A question whose answer is not confirmed (-1) says so and shows none. */
+var pyqBusy = false;
+function loadPyq(){
+  pyqBusy = true;
+  return Promise.all(D.NET_PYQ.map(function(p){
+    return D.netPyq[p[0]] ? null : new Promise(function(res, rej){
+      var s = h('script', {src:'js/data/net-pyq/' + p[0] + '.js'});
+      s.onload = function(){ s.remove(); if (D.netPyq[p[0]]) res(); else rej(new Error(p[0])); };
+      s.onerror = function(){ s.remove(); rej(new Error(p[0])); };
+      document.head.append(s);
+    });
+  })).then(function(){ pyqBusy = false; return true; }, function(){ pyqBusy = false; return false; });
+}
+function pyqList(p){
+  var L = t(), set = D.netPyq[p[0]], hi = lang === 'hi', seen = {}, keys = p[0] < '2015' ? ['A','B','C','D'] : ['1','2','3','4'];
+  function passage(i, n){
+    if (i == null || seen[i]) return null;
+    seen[i] = true;
+    var last = n;
+    while (set.q[last] && set.q[last][5] && set.q[last][5].p === i) last++;
+    return h('p', {class:'qa-pass'}, h('strong', null, L.pyqPass + ' (' + n + '–' + last + '): '), set.passages[i][hi ? 0 : 1]);
+  }
+  return h('ol', {class:'qa'}, set.q.map(function(q, i){
+    var x = q[5] || {}, n = i + 1, opts = hi ? q[1] : q[3], ok = q[4] >= 0;
+    return h('li', null, passage(x.p, n), h('p', {class:'qa-q'}, hi ? q[0] : q[2]),
+      x.f ? h('img', {class:'qa-fig', loading:'lazy', src:'assets/net-pyq/' + p[0] + '-' + n + '-' + lang + '.png', alt:L.pyqFig(n)}) : null,
+      h('ul', {class:'mcq-opts'}, opts.map(function(o, k){ return h('li', null, '(' + keys[k] + ') ' + o); })),
+      ok ? h('p', {class:'qa-ans'}, h('span', {class:'qa-tag'}, L.ansTag + ':'), h('span', null, '(' + keys[q[4]] + ') ' + opts[q[4]]))
+        : h('p', {class:'qa-ans open'}, h('span', null, L.pyqNoAns)),
+      x.n ? h('p', {class:'qa-note'}, x.n[hi ? 0 : 1]) : null);
+  }));
+}
+function viewPyq(){
+  var L = t(), papers = D.NET_PYQ, ti = lang === 'hi' ? 1 : 2, total = papers.reduce(function(s, p){ return s + p[4]; }, 0);
+  function open(p){ return D.netPyq[p[0]].q.filter(function(q){ return q[4] < 0; }).length; }
+  function again(ok){ if (location.hash !== '#net-pyq') return; if (ok) render(false); else box.replaceChildren(h('p', null, L.pyqFail), h('button', {class:'btn ghost', type:'button', onclick:start}, L.pyqRetry)); }
+  function start(){ box.replaceChildren(h('p', null, L.pyqLoad)); loadPyq().then(again); }
+  put(h('a', {class:'back', href:'#syllabus-net'}, L.netBack), h('h2', {class:'title'}, L.pyqBtn), h('p', {class:'small'}, L.pyqSum(papers.length, total)));
+  var box = h('div', {class:'pyq-load', role:'status'});
+  if (!papers.every(function(p){ return D.netPyq[p[0]]; })){ app.append(box); if (pyqBusy) box.append(h('p', null, L.pyqLoad)); start(); return; }
+  var no = papers.reduce(function(s, p){ return s + open(p); }, 0);
+  var blocks = papers.map(function(p){
+    var det = qBlock('pyq-' + p[0], p[ti], p[4], L.pyqNote(p[4], open(p)), pyqList(p), 'UGC NET · ' + p[3]);
+    det.open = true;
+    det.querySelector('.blk-acts').append(h('button', {class:'close', type:'button', onclick:function(){ nav.scrollIntoView(); }}, L.pyqTop));
+    return det;
+  });
+  var nav = h('nav', {class:'pyq-nav', 'aria-label':L.pyqJump}, h('p', {class:'small'}, L.pyqJump + ':'), h('div', null, papers.map(function(p, i){
+    return h('button', {type:'button', onclick:function(){ blocks[i].open = true; blocks[i].scrollIntoView(); blocks[i].firstChild.focus({preventScroll:true}); }}, p[ti]);
+  })));
+  put(h('p', {class:'syl-note'}, L.pyqKey(total - no, no)), nav, blocks);
+}
 function viewHome(){
   var L = t();
   var msg = h('p', {class:'flash', role:'status'});
@@ -241,8 +294,9 @@ function viewHome(){
         practicalsOf(lv.id, sm.n).map(function(k){ return h('p', {class:'prac-link'}, h('a', {href:'#practical-' + k}, PRAC[k].link[lang])); })];
     }),
     h('p', {class:'small'}, L.bank(total)),
-    lv.id === 'net' ? h('div', {class:'actions'},
-      h('a', {class:'btn ghost small', href:'#net-important'}, L.impBtn)) : null,
+    lv.id === 'net' ? h('div', {class:'actions pair'},
+      h('a', {class:'btn ghost small', href:'#net-important'}, L.impBtn),
+      h('a', {class:'btn ghost tiny', href:'#net-pyq'}, L.pyqBtn)) : null,
     h('div', {class:'actions'},
       h('button', {class:'btn ghost small', type:'button', onclick:function(){ share(msg); }}, L.share)),
     msg
@@ -427,7 +481,12 @@ function wqList(w){
 /* एक ब्लॉक (टॉपिक या वस्तुनिष्ठ प्रश्न) प्रिंट करना: केवल उसी को चिह्नित करके ब्राउज़र का अपना print डायलॉग खोलते हैं।
  * कोई नई विंडो, बाहरी सेवा, innerHTML या डेटा-भेजना नहीं; CSS (@media print) बाकी पेज छिपाता है। */
 function printBlock(det){
-  var done = false;
+  var done = false, wait = Array.prototype.filter.call(det.querySelectorAll('img'), function(im){ im.loading = 'eager'; return !im.complete; });
+  if (wait.length && !det.printWait){
+    det.printWait = true;
+    Promise.all(wait.map(function(im){ return im.decode().catch(function(){}); })).then(function(){ printBlock(det); det.printWait = false; });
+    return;
+  }
   function clean(){
     if (done) return; done = true;
     document.body.classList.remove('print-one'); det.classList.remove('print-this');
@@ -579,6 +638,7 @@ function render(scrollTop){
   else if (raw.indexOf('practical-') === 0 && PRAC.hasOwnProperty(raw.slice(10))) viewPractical(raw.slice(10));
   else if (netRoute(raw)) viewNet(netRoute(raw));
   else if (importantRoute(raw)) viewImportant(importantRoute(raw));
+  else if (raw === 'net-pyq') viewPyq();
   else if (raw.indexOf('syllabus-') === 0){ curLv = raw.slice(9); viewHome(); }
   else if (raw === 'quiz'){ if (!quiz) viewSetup(); else if (quiz.done) viewResult(); else viewQuestion(); }
   else viewHome();
