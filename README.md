@@ -29,7 +29,7 @@ js/data/i18n.js            हिंदी/English UI टेक्स्ट
 js/data/syllabus.js        BA/MA पाठ्यक्रम (पेपर, इकाइयाँ, सेमेस्टर)
 js/data/net-syllabus/net.js  NET बटन: UGC NET भूगोल (कोड 80) का इकाई-वार पाठ्यक्रम, 10 इकाइयाँ
 js/data/net-syllabus/net-u1-notes-1/2.js  NET इकाई 1 (भू-आकृति विज्ञान) के 8 टॉपिक के अध्ययन नोट्स (पेज #net-1)
-js/data/net-syllabus/net-u1-mcq.js  NET इकाई 1 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न ("वस्तुनिष्ठ प्रश्न" बटन)
+js/data/net-syllabus/net-u1-mcq.js  NET इकाई 1 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न ("वस्तुनिष्ठ प्रश्न" बटन; सभी इकाइयों के ये ही प्रश्न "Important Question" पेज #net-important पर भी)
 js/data/net-syllabus/net-u1-figs.js  NET इकाई 1 के चित्र और भारत का संकट-मानचित्र
 js/data/net-syllabus/net-u2-notes-1/2.js  NET इकाई 2 (जलवायु विज्ञान) के 10 टॉपिक के अध्ययन नोट्स (पेज #net-2)
 js/data/net-syllabus/net-u2-mcq.js  NET इकाई 2 के हर टॉपिक के 20 वस्तुनिष्ठ प्रश्न

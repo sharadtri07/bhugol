@@ -163,11 +163,11 @@ D.topicPdf = function(o){
     var items = [];
     [].forEach.call(o.article.children, function(el){
       if (el.classList.contains('topic-acts') || el.classList.contains('blk-acts') || el.tagName === 'BUTTON') return;
-      /* वस्तुनिष्ठ प्रश्न: हर प्रश्न और उसका सही उत्तर */
+      /* वस्तुनिष्ठ प्रश्न: हर प्रश्न, उसके विकल्प (यदि दिखाए गए हों) और सही उत्तर */
       if (el.tagName === 'OL' && el.classList.contains('qa')){
         [].forEach.call(el.children, function(li, i){
           var q = li.querySelector('.qa-q'), a = li.querySelector('.qa-ans');
-          items.push({k:'q', t:(i + 1) + '. ' + (q ? q.textContent : li.textContent).replace(/\s+/g, ' ').trim(),
+          items.push({k:'q', t:(i + 1) + '. ' + [q ? q.textContent : li.textContent].concat([].map.call(li.querySelectorAll('.mcq-opts li'), function(x){ return x.textContent; })).join(' ').replace(/\s+/g, ' ').trim(),
             a:a ? [].map.call(a.children.length ? a.children : [a], function(c){ return c.textContent; }).join(' ').replace(/\s+/g, ' ').trim() : ''});
         });
         return;

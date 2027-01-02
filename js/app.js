@@ -118,8 +118,17 @@ function richText(s){
   });
   return out;
 }
-/* Objective questions of one NET topic (BHUGOL.NET_MCQ[unit][topic]): a button for the row under the notes and the list it opens.
- * All four options are shown with the right one marked, because the NET paper itself is objective. */
+/* NET objective questions: all four options are shown with the right one marked, because the NET paper itself is objective. */
+function mcqList(qs){
+  var L = t();
+  return h('ol', {class:'qa'}, qs.map(function(q){
+    var opts = lang === 'hi' ? q[1] : q[3];
+    return h('li', null, h('p', {class:'qa-q'}, lang === 'hi' ? q[0] : q[2]),
+      h('ul', {class:'mcq-opts'}, opts.map(function(o, k){ return h('li', null, '(' + KEYS[lang][k] + ') ' + o); })),
+      h('p', {class:'qa-ans'}, h('span', {class:'qa-tag'}, L.ansTag + ':'), h('span', null, '(' + KEYS[lang][q[4]] + ') ' + opts[q[4]])));
+  }));
+}
+/* Objective questions of one NET topic (BHUGOL.NET_MCQ[unit][topic]): a button for the row under the notes and the list it opens. */
 function mcqPart(qs, id){
   var L = t();
   function show(on){ box.hidden = !on; btn.setAttribute('aria-expanded', String(on)); }
@@ -129,12 +138,7 @@ function mcqPart(qs, id){
   }}, L.mcqBtn);
   var box = h('div', {class:'mcq', id:id, hidden:''},
     h('h4', null, L.mcqBtn + ' (' + L.qbCount(qs.length) + ')'),
-    h('ol', {class:'qa'}, qs.map(function(q){
-      var opts = lang === 'hi' ? q[1] : q[3];
-      return h('li', null, h('p', {class:'qa-q'}, lang === 'hi' ? q[0] : q[2]),
-        h('ul', {class:'mcq-opts'}, opts.map(function(o, k){ return h('li', null, '(' + KEYS[lang][k] + ') ' + o); })),
-        h('p', {class:'qa-ans'}, h('span', {class:'qa-tag'}, L.ansTag + ':'), h('span', null, '(' + KEYS[lang][q[4]] + ') ' + opts[q[4]])));
-    })),
+    mcqList(qs),
     h('button', {class:'close', type:'button', onclick:function(){ show(false); btn.focus(); }}, L.qbClose));
   return {btn:btn, box:box};
 }
@@ -179,6 +183,36 @@ function viewNet(rt){
     }),
     h('div', {class:'actions'}, h('a', {class:'btn ghost', href:'#net-' + (next + 1)}, L.nextUnit + ': ' + rt.lv.units[next][lang])));
 }
+/* "Important Question" pages: #net-important lists the units; #net-important-<unit> (from 1) has every objective question of that unit,
+ * topic by topic. Nothing is copied: the questions are the same BHUGOL.NET_MCQ sets that stand at the end of each topic's notes. */
+function importantRoute(raw){
+  var m = /^net-important(?:-(\d+))?$/.exec(raw), lv = SYL.levels.filter(function(x){ return x.id === 'net'; })[0];
+  return m && lv && (!m[1] || lv.units[m[1] - 1]) ? {lv:lv, u:m[1] ? m[1] - 1 : -1} : null;
+}
+function viewImportant(rt){
+  var L = t(), units = rt.lv.units, MCQ = D.NET_MCQ || {};
+  function count(i){ return (MCQ[i] || []).reduce(function(s, qs){ return s + (qs ? qs.length : 0); }, 0); }
+  function unitName(i){ return L.unit + ' ' + ROM[i] + ': ' + units[i][lang]; }
+  if (rt.u < 0){
+    put(h('a', {class:'back', href:'#syllabus-net'}, L.netBack), h('h2', {class:'title'}, L.impBtn),
+      h('p', {class:'small'}, 'UGC NET · ' + L.unitsN(units.length) + ' · ' + L.qcount(units.reduce(function(s, _, i){ return s + count(i); }, 0))),
+      h('p', {class:'small'}, L.impHint),
+      h('ul', {class:'branches'}, units.map(function(_, i){
+        return h('li', null, h('a', {href:'#net-important-' + (i + 1)},
+          h('span', {class:'name'}, unitName(i)), h('span', {class:'meta'}, L.qcount(count(i)))));
+      })));
+    return;
+  }
+  var next = (rt.u + 1) % units.length;
+  put(h('a', {class:'back', href:'#net-important'}, '← ' + L.impBtn), h('h2', {class:'title'}, unitName(rt.u)),
+    h('p', {class:'small'}, 'UGC NET · ' + L.impBtn + ' · ' + L.qcount(count(rt.u))),
+    h('p', {class:'small'}, L.impHint2),
+    netItems(units[rt.u]).map(function(it, i){
+      var qs = (MCQ[rt.u] || [])[i];
+      return qs && qs.length ? qBlock('imp-' + (i + 1), (i + 1) + '. ' + it[lang === 'hi' ? 0 : 1], qs.length, L.qaNote(qs.length), mcqList(qs), 'UGC NET · ' + unitName(rt.u)) : null;
+    }),
+    h('div', {class:'actions'}, h('a', {class:'btn ghost', href:'#net-important-' + (next + 1)}, L.nextUnit + ': ' + units[next][lang])));
+}
 function viewHome(){
   var L = t();
   var msg = h('p', {class:'flash', role:'status'});
@@ -207,6 +241,8 @@ function viewHome(){
         practicalsOf(lv.id, sm.n).map(function(k){ return h('p', {class:'prac-link'}, h('a', {href:'#practical-' + k}, PRAC[k].link[lang])); })];
     }),
     h('p', {class:'small'}, L.bank(total)),
+    lv.id === 'net' ? h('div', {class:'actions'},
+      h('a', {class:'btn ghost small', href:'#net-important'}, L.impBtn)) : null,
     h('div', {class:'actions'},
       h('button', {class:'btn ghost small', type:'button', onclick:function(){ share(msg); }}, L.share)),
     msg
@@ -542,6 +578,7 @@ function render(scrollTop){
   else if (raw.indexOf('notes-') === 0 && PAPER_OF[raw.slice(6)]) viewPaper(PAPER_OF[raw.slice(6)]);
   else if (raw.indexOf('practical-') === 0 && PRAC.hasOwnProperty(raw.slice(10))) viewPractical(raw.slice(10));
   else if (netRoute(raw)) viewNet(netRoute(raw));
+  else if (importantRoute(raw)) viewImportant(importantRoute(raw));
   else if (raw.indexOf('syllabus-') === 0){ curLv = raw.slice(9); viewHome(); }
   else if (raw === 'quiz'){ if (!quiz) viewSetup(); else if (quiz.done) viewResult(); else viewQuestion(); }
   else viewHome();
